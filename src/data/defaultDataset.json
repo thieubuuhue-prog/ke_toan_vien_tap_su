@@ -1,0 +1,3324 @@
+{
+  "companyName": "Công ty TNHH Minh Phát",
+  "companyTaxCode": "0315482910",
+  "companyIndustry": "Thương mại thiết bị văn phòng",
+  "accountingRegime": "Thông tư 99/2025/TT-BTC | Thuế GTGT khấu trừ",
+  "workDate": "12/12/2026",
+  "topic": "Mua hàng, Kho và Công nợ phải trả",
+  "timeLimitMinutes": 30,
+  "teacherPassword": "GV2026",
+  "difficulty": "standard",
+  "stage1QuestionCount": 8,
+  "stage3QuestionCount": 9,
+  "stage5QuestionCount": 3,
+  "accounts": [
+    {
+      "code": "111",
+      "name": "Tiền mặt",
+      "category": "Tài sản"
+    },
+    {
+      "code": "112",
+      "name": "Tiền gửi không kỳ hạn",
+      "category": "Tài sản"
+    },
+    {
+      "code": "131",
+      "name": "Phải thu của khách hàng",
+      "category": "Tài sản"
+    },
+    {
+      "code": "133",
+      "name": "Thuế GTGT được khấu trừ",
+      "category": "Tài sản"
+    },
+    {
+      "code": "1331",
+      "name": "Thuế GTGT được khấu trừ của hàng hóa, dịch vụ",
+      "category": "Tài sản"
+    },
+    {
+      "code": "1332",
+      "name": "Thuế GTGT được khấu trừ của TSCĐ",
+      "category": "Tài sản"
+    },
+    {
+      "code": "1381",
+      "name": "Tài sản thiếu chờ xử lý",
+      "category": "Tài sản"
+    },
+    {
+      "code": "141",
+      "name": "Tạm ứng",
+      "category": "Tài sản"
+    },
+    {
+      "code": "152",
+      "name": "Nguyên liệu, vật liệu",
+      "category": "Tài sản"
+    },
+    {
+      "code": "156",
+      "name": "Hàng hóa",
+      "category": "Tài sản"
+    },
+    {
+      "code": "211",
+      "name": "Tài sản cố định hữu hình",
+      "category": "Tài sản"
+    },
+    {
+      "code": "242",
+      "name": "Chi phí chờ phân bổ",
+      "category": "Tài sản"
+    },
+    {
+      "code": "331",
+      "name": "Phải trả cho người bán",
+      "category": "Nợ phải trả"
+    },
+    {
+      "code": "3331",
+      "name": "Thuế GTGT phải nộp",
+      "category": "Nợ phải trả"
+    },
+    {
+      "code": "33311",
+      "name": "Thuế GTGT đầu ra",
+      "category": "Nợ phải trả"
+    },
+    {
+      "code": "334",
+      "name": "Phải trả người lao động",
+      "category": "Nợ phải trả"
+    },
+    {
+      "code": "3381",
+      "name": "Tài sản thừa chờ giải quyết",
+      "category": "Nợ phải trả"
+    },
+    {
+      "code": "411",
+      "name": "Vốn đầu tư của chủ sở hữu",
+      "category": "Vốn chủ sở hữu"
+    },
+    {
+      "code": "511",
+      "name": "Doanh thu bán hàng và cung cấp dịch vụ",
+      "category": "Doanh thu"
+    },
+    {
+      "code": "515",
+      "name": "Doanh thu hoạt động tài chính",
+      "category": "Doanh thu"
+    },
+    {
+      "code": "632",
+      "name": "Giá vốn hàng bán",
+      "category": "Chi phí"
+    },
+    {
+      "code": "641",
+      "name": "Chi phí bán hàng",
+      "category": "Chi phí"
+    },
+    {
+      "code": "642",
+      "name": "Chi phí quản lý doanh nghiệp",
+      "category": "Chi phí"
+    }
+  ],
+  "stage1Docs": [
+    {
+      "id": "d3-doc-1",
+      "voucherNo": "HĐ-0002310",
+      "date": "12/12/2026",
+      "title": "Hóa đơn giá trị gia tăng (đầu vào)",
+      "issuer": "Công ty TNHH Nội thất Thành Đạt (MST: 0314209871)",
+      "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+      "description": "Mua 20 ghế giám đốc nhập kho, thanh toán chuyển khoản trả chậm 20 ngày. Giá chưa thuế: 40.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 3.200.000đ; Tổng tiền thanh toán: 43.200.000đ.",
+      "amount": 43200000,
+      "amountInWords": "Bốn mươi ba triệu hai trăm nghìn đồng chẵn",
+      "signatures": [
+        "Người bán (Chữ ký số): Công ty TNHH Nội thất Thành Đạt",
+        "Người mua: Lê Minh Tuấn"
+      ],
+      "correctGroup": "Hóa đơn mua hàng",
+      "relatedTransactionOptions": [
+        "Mua hàng hóa nhập kho chưa thanh toán có thuế GTGT 8%",
+        "Bán hàng hóa thu tiền ngay qua ngân hàng",
+        "Chi tiền mặt tạm ứng cho nhân viên"
+      ],
+      "correctRelatedTransaction": "Mua hàng hóa nhập kho chưa thanh toán có thuế GTGT 8%",
+      "isCompleteAndValid": true,
+      "hint": "Kiểm tra thông tin hai bên, thuế suất 8% áp dụng tháng 12/2026 và điều kiện trả chậm.",
+      "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn mua hàng, ghi nhận mua 20 ghế giám đốc nhập kho chưa thanh toán kèm thuế GTGT đầu vào 8%. Căn cứ: Nghị định 174/2025/NĐ-CP (giảm thuế GTGT còn 8% đến hết 31/12/2026), Nghị định 181/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP (hàng mua trả chậm chưa đến hạn được tạm kê khai khấu trừ). Hai phương án còn lại sai bản chất giao dịch."
+    },
+    {
+      "id": "d3-doc-2",
+      "voucherNo": "PNK-12/12-01",
+      "date": "12/12/2026",
+      "title": "Phiếu nhập kho hàng hóa",
+      "issuer": "Bộ phận Kho vận – Công ty TNHH Minh Phát",
+      "receiver": "Kho trung tâm – Thủ kho Trần Mai",
+      "description": "Nhập kho 20 ghế giám đốc theo hóa đơn HĐ-0002310 của Công ty TNHH Nội thất Thành Đạt (giá nhập kho chưa thuế GTGT: 40.000.000đ).",
+      "amount": 40000000,
+      "amountInWords": "Bốn mươi triệu đồng chẵn",
+      "signatures": [
+        "Người lập phiếu: Phạm Thu Hà",
+        "Người giao hàng: Nguyễn Văn Long",
+        "Thủ kho: Trần Mai",
+        "Kế toán trưởng: Trần Thị Bích Ngọc"
+      ],
+      "correctGroup": "Phiếu nhập kho",
+      "relatedTransactionOptions": [
+        "Xuất kho hàng hóa giao bán cho khách hàng",
+        "Xác nhận nhập kho lô 20 ghế giám đốc mua từ nhà cung cấp",
+        "Chuyển khoản thanh toán công nợ người bán"
+      ],
+      "correctRelatedTransaction": "Xác nhận nhập kho lô 20 ghế giám đốc mua từ nhà cung cấp",
+      "isCompleteAndValid": true,
+      "hint": "Xem bộ phận phát hành và đủ 4 chữ ký xác nhận thực nhập kho.",
+      "explanation": "Chứng từ hợp lệ thuộc nhóm Phiếu nhập kho, đủ 4 chữ ký bắt buộc và khớp số hóa đơn HĐ-0002310. Căn cứ: Điều 16, Điều 19 Luật Kế toán 88/2015/QH13 và Phụ lục I Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì đây là nhập kho, không phải xuất kho hay chuyển tiền."
+    },
+    {
+      "id": "d3-doc-3",
+      "voucherNo": "HĐ-0005190",
+      "date": "12/12/2026",
+      "title": "Hóa đơn GTGT dịch vụ vận chuyển (kèm PC-12/12-01)",
+      "issuer": "Công ty TNHH Vận tải Miền Tây (MST: 1602114455)",
+      "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+      "description": "Cước vận chuyển lô 20 ghế giám đốc về kho, đã thanh toán bằng tiền mặt theo PC-12/12-01. Giá chưa thuế: 2.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 160.000đ; Tổng tiền thanh toán: 2.160.000đ.",
+      "amount": 2160000,
+      "amountInWords": "Hai triệu một trăm sáu mươi nghìn đồng chẵn",
+      "signatures": [
+        "Người bán (Chữ ký số): Công ty TNHH Vận tải Miền Tây",
+        "Giám đốc: Võ Hoàng Nam",
+        "Kế toán trưởng: Trần Thị Bích Ngọc"
+      ],
+      "correctGroup": "Hóa đơn mua hàng",
+      "relatedTransactionOptions": [
+        "Thu tiền mặt khách hàng trả nợ",
+        "Ghi nhận doanh thu bán dịch vụ vận tải",
+        "Chi phí vận chuyển hàng mua tính vào giá gốc hàng hóa, thanh toán tiền mặt dưới 5 triệu đồng"
+      ],
+      "correctRelatedTransaction": "Chi phí vận chuyển hàng mua tính vào giá gốc hàng hóa, thanh toán tiền mặt dưới 5 triệu đồng",
+      "isCompleteAndValid": true,
+      "hint": "Tổng thanh toán là 2.160.000đ (< 5 triệu đồng) nên thanh toán tiền mặt vẫn đủ điều kiện khấu trừ thuế GTGT.",
+      "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn mua hàng; tổng thanh toán 2.160.000đ dưới ngưỡng 5 triệu đồng nên trả tiền mặt vẫn được khấu trừ 160.000đ thuế GTGT và phần 2.000.000đ tính vào giá gốc TK 156. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP, Nghị định 174/2025/NĐ-CP (vận tải chịu thuế suất 8%) và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai bản chất chi phí mua hàng."
+    },
+    {
+      "id": "d3-doc-4",
+      "voucherNo": "PNK-12/12-02",
+      "date": "12/12/2026",
+      "title": "Phiếu nhập kho vật liệu đóng gói",
+      "issuer": "Bộ phận Kho vận – Công ty TNHH Minh Phát",
+      "receiver": "Kho trung tâm",
+      "description": "Nhập kho lô thùng carton và băng keo đóng gói hàng hóa trị giá 6.000.000đ theo đề nghị nhập kho ngày 12/12/2026.",
+      "amount": 6000000,
+      "amountInWords": "Sáu triệu đồng chẵn",
+      "signatures": [
+        "Người lập phiếu: Phạm Thu Hà",
+        "Người giao hàng: Lê Văn Tám",
+        "Thủ kho: …………",
+        "Kế toán trưởng: Trần Thị Bích Ngọc"
+      ],
+      "correctGroup": "Phiếu nhập kho",
+      "relatedTransactionOptions": [
+        "Nhập kho nguyên liệu, vật liệu đóng gói",
+        "Xuất kho bán hàng hóa cho khách hàng",
+        "Nộp thuế GTGT vào ngân sách nhà nước"
+      ],
+      "correctRelatedTransaction": "Nhập kho nguyên liệu, vật liệu đóng gói",
+      "isCompleteAndValid": false,
+      "defectNote": "Thiếu chữ ký xác nhận thực nhập của Thủ kho trên Phiếu nhập kho.",
+      "hint": "Kiểm tra đủ các chữ ký bắt buộc trên Phiếu nhập kho trước khi cho phép ghi sổ.",
+      "explanation": "Chứng từ thuộc nhóm Phiếu nhập kho nhưng KHÔNG hợp lệ do thiếu chữ ký của Thủ kho xác nhận số lượng thực nhập, nên chưa được ghi sổ kế toán. Căn cứ: Điều 16 và Điều 19 Luật Kế toán 88/2015/QH13 và Điều 10 Thông tư 99/2025/TT-BTC (chứng từ kế toán phải có đủ chữ ký theo chức danh quy định). Hai phương án nghiệp vụ kia sai nội dung."
+    },
+    {
+      "id": "d3-doc-5",
+      "voucherNo": "HĐ-0002315",
+      "date": "12/12/2026",
+      "title": "Hóa đơn GTGT điều chỉnh giảm (chiết khấu thương mại)",
+      "issuer": "Công ty TNHH Nội thất Thành Đạt (MST: 0314209871)",
+      "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+      "description": "Chiết khấu thương mại 5% lô 20 ghế giám đốc theo HĐ-0002310, trừ trực tiếp vào công nợ phải trả. Giảm giá chưa thuế: 2.000.000đ; Giảm thuế GTGT 8%: 160.000đ; Tổng giảm thanh toán: 2.160.000đ.",
+      "amount": 2160000,
+      "amountInWords": "Hai triệu một trăm sáu mươi nghìn đồng chẵn",
+      "signatures": [
+        "Người bán (Chữ ký số): Công ty TNHH Nội thất Thành Đạt",
+        "Người mua: Lê Minh Tuấn"
+      ],
+      "correctGroup": "Hóa đơn mua hàng",
+      "relatedTransactionOptions": [
+        "Ghi tăng doanh thu bán hàng hóa",
+        "Giảm giá gốc hàng hóa nhập kho và giảm thuế GTGT đầu vào do hưởng chiết khấu thương mại",
+        "Chi tiền mặt mua văn phòng phẩm"
+      ],
+      "correctRelatedTransaction": "Giảm giá gốc hàng hóa nhập kho và giảm thuế GTGT đầu vào do hưởng chiết khấu thương mại",
+      "isCompleteAndValid": true,
+      "hint": "Khoản chiết khấu thương mại khi mua hàng làm giảm giá gốc hàng tồn kho và giảm công nợ phải trả người bán.",
+      "explanation": "Hóa đơn điều chỉnh hợp lệ thuộc nhóm Hóa đơn mua hàng, làm giảm giá trị hàng hóa tồn kho (TK 156), giảm thuế GTGT được khấu trừ (TK 1331) và giảm nợ phải trả người bán (TK 331). Căn cứ: Nghị định 70/2025/NĐ-CP, Thông tư 32/2025/TT-BTC và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án kia sai bản chất chiết khấu mua hàng."
+    },
+    {
+      "id": "d3-doc-6",
+      "voucherNo": "GBN-12/12-01",
+      "date": "12/12/2026",
+      "title": "Giấy báo Nợ ngân hàng (kèm UNC-12/12-01)",
+      "issuer": "Ngân hàng TMCP Ngoại thương – Chi nhánh An Giang",
+      "receiver": "Công ty TNHH Minh Phát (TK: 0151000889922)",
+      "description": "Trích tài khoản chuyển tiền thanh toán dứt điểm công nợ cũ cho Công ty CP Văn phòng phẩm Sao Mai.",
+      "amount": 15000000,
+      "amountInWords": "Mười lăm triệu đồng chẵn",
+      "signatures": [
+        "Chủ tài khoản: Võ Hoàng Nam",
+        "Kế toán trưởng: Trần Thị Bích Ngọc",
+        "Xác thực điện tử Ngân hàng Vietcombank"
+      ],
+      "correctGroup": "Giấy báo Nợ ngân hàng",
+      "relatedTransactionOptions": [
+        "Thu nợ khách hàng qua chuyển khoản",
+        "Rút tiền gửi ngân hàng về nhập quỹ tiền mặt",
+        "Chuyển khoản thanh toán dứt điểm công nợ cho nhà cung cấp"
+      ],
+      "correctRelatedTransaction": "Chuyển khoản thanh toán dứt điểm công nợ cho nhà cung cấp",
+      "isCompleteAndValid": true,
+      "hint": "Giấy báo Nợ phản ánh tiền gửi không kỳ hạn giảm để trả nợ cho người bán.",
+      "explanation": "Chứng từ hợp lệ thuộc nhóm Giấy báo Nợ ngân hàng, phản ánh nghiệp vụ chuyển khoản trả hết nợ cho Công ty CP Văn phòng phẩm Sao Mai. Căn cứ: Phụ lục I, II Thông tư 99/2025/TT-BTC (TK 331, TK 112 – Tiền gửi không kỳ hạn). Hai phương án khác sai chiều dòng tiền."
+    },
+    {
+      "id": "d3-doc-7",
+      "voucherNo": "GBN-12/12-02",
+      "date": "12/12/2026",
+      "title": "Giấy báo Nợ ngân hàng (kèm UNC-12/12-02)",
+      "issuer": "Ngân hàng TMCP Ngoại thương – Chi nhánh An Giang",
+      "receiver": "Công ty TNHH Minh Phát (TK: 0151000889922)",
+      "description": "Trích tài khoản chuyển tiền thanh toán một phần công nợ cho Công ty TNHH Nội thất Thành Đạt.",
+      "amount": 50000000,
+      "amountInWords": "Năm mươi triệu đồng chẵn",
+      "signatures": [
+        "Chủ tài khoản: Võ Hoàng Nam",
+        "Kế toán trưởng: Trần Thị Bích Ngọc",
+        "Xác thực điện tử Ngân hàng Vietcombank"
+      ],
+      "correctGroup": "Giấy báo Nợ ngân hàng",
+      "relatedTransactionOptions": [
+        "Chuyển khoản thanh toán một phần công nợ cho nhà cung cấp",
+        "Khách hàng chuyển khoản ứng trước tiền hàng",
+        "Chủ sở hữu góp vốn điều lệ qua ngân hàng"
+      ],
+      "correctRelatedTransaction": "Chuyển khoản thanh toán một phần công nợ cho nhà cung cấp",
+      "isCompleteAndValid": true,
+      "hint": "Đọc kỹ loại chứng từ ngân hàng (Giấy báo Nợ) và đối tượng thụ hưởng.",
+      "explanation": "Chứng từ hợp lệ thuộc nhóm Giấy báo Nợ ngân hàng, phản ánh thanh toán 50.000.000đ công nợ cho Công ty TNHH Nội thất Thành Đạt. Căn cứ: Phụ lục I, II Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì Giấy báo Nợ là tiền giảm, không phải tiền tăng."
+    },
+    {
+      "id": "d3-doc-8",
+      "voucherNo": "PT-12/12-01",
+      "date": "12/12/2026",
+      "title": "Phiếu thu tiền mặt",
+      "issuer": "Công ty TNHH Minh Phát",
+      "receiver": "Công ty CP Phú Thịnh – Người nộp: Đỗ Minh Khoa",
+      "description": "Thu tiền mặt Công ty CP Phú Thịnh thanh toán một phần công nợ mua hàng kỳ trước.",
+      "amount": 10000000,
+      "amountInWords": "Mười triệu đồng chẵn",
+      "signatures": [
+        "Người lập phiếu: Phạm Thu Hà",
+        "Kế toán trưởng: Trần Thị Bích Ngọc",
+        "Thủ quỹ: Đặng Thị Mai",
+        "Người nộp tiền: Đỗ Minh Khoa"
+      ],
+      "correctGroup": "Phiếu thu",
+      "relatedTransactionOptions": [
+        "Chi tiền mặt thanh toán cước vận chuyển",
+        "Thu nợ khách hàng bằng tiền mặt nhập quỹ",
+        "Bán hàng hóa ghi nhận doanh thu mới"
+      ],
+      "correctRelatedTransaction": "Thu nợ khách hàng bằng tiền mặt nhập quỹ",
+      "isCompleteAndValid": true,
+      "hint": "Phiếu thu có đủ 4 chữ ký và nội dung là thu hồi nợ cũ.",
+      "explanation": "Chứng từ hợp lệ thuộc nhóm Phiếu thu, đủ 4 chữ ký bắt buộc, phản ánh nghiệp vụ thu nợ khách hàng bằng tiền mặt (không ghi thêm doanh thu). Căn cứ: Điều 16, Điều 19 Luật Kế toán 88/2015/QH13 và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì đây là thu tiền mặt từ công nợ cũ."
+    }
+  ],
+  "stage2Cases": [
+    {
+      "id": "d3-s2-1",
+      "voucherNo": "PC-12/12-02",
+      "voucherType": "Phiếu chi tiền mặt",
+      "date": "15/12/2026",
+      "partnerName": "Cửa hàng Vật tư Minh Đức",
+      "partnerTaxCode": "0317112233",
+      "description": "Chi tiền mặt mua vật liệu đóng gói phục vụ kho hàng ngày 12/12/2026.",
+      "amountNumber": 3500000,
+      "amountText": "Ba triệu năm trăm nghìn đồng chẵn",
+      "preparedBy": "Phạm Thu Hà (Đã ký)",
+      "chiefAccountantSign": "…………",
+      "directorSign": "Võ Hoàng Nam (Đã ký)",
+      "isValid": false,
+      "errorTypeOptions": [
+        "Chứng từ hoàn toàn hợp lệ",
+        "Ghi sai ngày lập chứng từ (ngày tương lai 15/12/2026) và thiếu chữ ký Kế toán trưởng",
+        "Vi phạm ngưỡng thanh toán không dùng tiền mặt từ 5 triệu đồng",
+        "Sai lệch số tiền bằng số và bằng chữ"
+      ],
+      "correctErrorType": "Ghi sai ngày lập chứng từ (ngày tương lai 15/12/2026) và thiếu chữ ký Kế toán trưởng",
+      "actionOptions": [
+        "Không chi tiền và không ghi sổ; lập lại phiếu chi đúng ngày 12/12/2026 và trình đủ chữ ký Kế toán trưởng",
+        "Dùng bút sửa ngày 15 thành ngày 12 rồi chi tiền ngay",
+        "Vẫn ghi sổ trước rồi đợi đến ngày 15/12/2026 mới trình ký"
+      ],
+      "correctAction": "Không chi tiền và không ghi sổ; lập lại phiếu chi đúng ngày 12/12/2026 và trình đủ chữ ký Kế toán trưởng",
+      "hint": "Đối chiếu ngày lập phiếu chi với ngày làm việc hiện tại (12/12/2026) và kiểm tra đủ chữ ký duyệt chi.",
+      "explanation": "Phiếu chi KHÔNG hợp lệ do ghi sai ngày lập (15/12/2026 trong khi nghiệp vụ phát sinh 12/12/2026) và thiếu chữ ký Kế toán trưởng; phải lập lại phiếu chi mới đúng ngày và đủ chữ ký. Căn cứ: Điều 16 và Điều 19 Luật Kế toán 88/2015/QH13 (chứng từ phải lập đúng thời điểm phát sinh, cấm tẩy xóa, chứng từ chi tiền phải có chữ ký KTT và người duyệt chi). Hai phương án kia vi phạm Luật Kế toán."
+    },
+    {
+      "id": "d3-s2-2",
+      "voucherNo": "HĐ-0009101 & HĐ-0009102",
+      "voucherType": "Hóa đơn GTGT đầu vào (chia nhỏ trong cùng ngày)",
+      "date": "12/12/2026",
+      "partnerName": "Công ty CP Văn phòng phẩm Sao Mai",
+      "partnerTaxCode": "0312987654",
+      "description": "Cùng ngày 12/12/2026, nhân viên mua hàng tách làm 2 hóa đơn của cùng nhà cung cấp Sao Mai: HĐ-0009101 trị giá 3.240.000đ và HĐ-0009102 trị giá 2.700.000đ (tổng 5.940.000đ đã gồm GTGT 8%), đề nghị chi thanh toán cả hai bằng tiền mặt.",
+      "amountNumber": 5940000,
+      "amountText": "Năm triệu chín trăm bốn mươi nghìn đồng chẵn",
+      "preparedBy": "Chữ ký số Công ty CP Văn phòng phẩm Sao Mai",
+      "chiefAccountantSign": "Chưa duyệt chi",
+      "directorSign": "Chưa duyệt chi",
+      "isValid": false,
+      "errorTypeOptions": [
+        "Chứng từ hợp lệ vì mỗi hóa đơn đều dưới 5 triệu đồng",
+        "Chia nhỏ hóa đơn trong cùng ngày của cùng một người bán có tổng từ 5 triệu đồng trở lên nhưng đề nghị trả tiền mặt",
+        "Sai thuế suất GTGT văn phòng phẩm",
+        "Thiếu mã số thuế người bán"
+      ],
+      "correctErrorType": "Chia nhỏ hóa đơn trong cùng ngày của cùng một người bán có tổng từ 5 triệu đồng trở lên nhưng đề nghị trả tiền mặt",
+      "actionOptions": [
+        "Duyệt chi tiền mặt bình thường vì từng hóa đơn nhỏ hơn 5 triệu đồng",
+        "Không duyệt chi tiền mặt; yêu cầu chuyển sang thanh toán chuyển khoản không dùng tiền mặt để đủ điều kiện khấu trừ GTGT và chi phí được trừ TNDN",
+        "Hủy toàn bộ hợp đồng mua văn phòng phẩm"
+      ],
+      "correctAction": "Không duyệt chi tiền mặt; yêu cầu chuyển sang thanh toán chuyển khoản không dùng tiền mặt để đủ điều kiện khấu trừ GTGT và chi phí được trừ TNDN",
+      "hint": "Cộng tổng giá trị các hóa đơn mua nhiều lần trong CÙNG MỘT NGÀY của CÙNG MỘT NGƯỜI BÁN và đối chiếu ngưỡng 5 triệu đồng.",
+      "explanation": "Không được duyệt chi tiền mặt vì mua nhiều lần trong cùng một ngày của cùng một nhà cung cấp có tổng thanh toán 5.940.000đ (≥ 5.000.000đ) vẫn bắt buộc phải có chứng từ thanh toán không dùng tiền mặt. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP (khấu trừ GTGT) và Điều 9 Nghị định 320/2025/NĐ-CP, Thông tư 20/2026/TT-BTC (chi phí được trừ TNDN). Phương án duyệt chi tiền mặt sai vì sẽ bị loại cả khấu trừ GTGT lẫn chi phí TNDN."
+    },
+    {
+      "id": "d3-s2-3",
+      "voucherNo": "HĐ-0005190",
+      "voucherType": "Hóa đơn GTGT dịch vụ vận chuyển (đầu vào)",
+      "date": "12/12/2026",
+      "partnerName": "Công ty TNHH Vận tải Miền Tây",
+      "partnerTaxCode": "1602114455",
+      "description": "Cước vận chuyển lô 20 ghế giám đốc về kho. Giá chưa thuế: 2.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 160.000đ; Tổng thanh toán: 2.160.000đ (thanh toán tiền mặt theo PC-12/12-01). MST người mua: 0315482910.",
+      "amountNumber": 2160000,
+      "amountText": "Hai triệu một trăm sáu mươi nghìn đồng chẵn",
+      "preparedBy": "Chữ ký số Công ty TNHH Vận tải Miền Tây",
+      "chiefAccountantSign": "Trần Thị Bích Ngọc (Đã ký)",
+      "directorSign": "Võ Hoàng Nam (Đã ký)",
+      "isValid": true,
+      "errorTypeOptions": [
+        "Không được khấu trừ GTGT vì thanh toán bằng tiền mặt",
+        "Sai thuế suất vì dịch vụ vận tải phải chịu 10%",
+        "Chứng từ hoàn toàn hợp lệ, đủ điều kiện ghi sổ giá gốc hàng hóa và khấu trừ thuế GTGT đầu vào 8%",
+        "Thiếu chữ ký người mua trên hóa đơn điện tử"
+      ],
+      "correctErrorType": "Chứng từ hoàn toàn hợp lệ, đủ điều kiện ghi sổ giá gốc hàng hóa và khấu trừ thuế GTGT đầu vào 8%",
+      "actionOptions": [
+        "Từ chối khấu trừ 160.000đ thuế GTGT đầu vào",
+        "Phê duyệt hợp lệ, hạch toán 2.000.000đ vào giá gốc hàng hóa (TK 156) và 160.000đ vào TK 1331",
+        "Hạch toán toàn bộ 2.160.000đ vào chi phí quản lý doanh nghiệp (TK 642)"
+      ],
+      "correctAction": "Phê duyệt hợp lệ, hạch toán 2.000.000đ vào giá gốc hàng hóa (TK 156) và 160.000đ vào TK 1331",
+      "hint": "Kiểm tra tổng thanh toán so với ngưỡng 5 triệu đồng và bản chất chi phí vận chuyển hàng mua về kho.",
+      "explanation": "Hóa đơn HỢP LỆ vì tổng thanh toán 2.160.000đ dưới ngưỡng 5 triệu đồng nên trả tiền mặt vẫn đủ điều kiện khấu trừ GTGT 8% và phần chưa thuế 2.000.000đ cộng vào giá gốc hàng hóa nhập kho (TK 156). Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP, Nghị định 174/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai về ngưỡng tiền mặt và tài khoản ghi nhận."
+    }
+  ],
+  "stage3Transactions": [
+    {
+      "id": "d3-tx-1",
+      "voucherNo": "HĐ-0002310",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Nội thất Thành Đạt",
+      "title": "Mua 20 ghế giám đốc nhập kho chưa thanh toán (giá chưa thuế)",
+      "description": "Ghi nhận giá trị hàng hóa chưa thuế GTGT theo hóa đơn HĐ-0002310 và PNK-12/12-01 mua 20 ghế giám đốc nhập kho chưa thanh toán cho Công ty TNHH Nội thất Thành Đạt. Giá chưa thuế: 40.000.000đ; thuế GTGT 8% (3.200.000đ, tách ở nghiệp vụ sau); tổng thanh toán: 43.200.000đ.",
+      "amount": 40000000,
+      "amountChoices": [
+        43200000,
+        40000000,
+        3200000
+      ],
+      "correctDebit": "156",
+      "correctCredit": "331",
+      "difficulty": "basic",
+      "hint": "Doanh nghiệp nộp thuế GTGT theo phương pháp khấu trừ ghi nhận hàng hóa nhập kho theo giá chưa thuế.",
+      "explanation": "Nợ TK 156 / Có TK 331: 40.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 156 – Hàng hóa; TK 331 – Phải trả cho người bán). Phương án 43.200.000đ sai vì gộp thuế GTGT được khấu trừ; 3.200.000đ là phần thuế GTGT."
+    },
+    {
+      "id": "d3-tx-2",
+      "voucherNo": "HĐ-0002310",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Nội thất Thành Đạt",
+      "title": "Thuế GTGT đầu vào 8% của lô 20 ghế giám đốc nhập kho",
+      "description": "Ghi nhận phần thuế GTGT đầu vào 8% theo hóa đơn HĐ-0002310 mua 20 ghế giám đốc chưa thanh toán (hợp đồng trả chậm chuyển khoản 20 ngày). Giá chưa thuế trên hóa đơn là 40.000.000đ, tổng thanh toán 43.200.000đ.",
+      "amount": 3200000,
+      "amountChoices": [
+        4000000,
+        43200000,
+        3200000
+      ],
+      "correctDebit": "1331",
+      "correctCredit": "331",
+      "difficulty": "basic",
+      "hint": "Tính 8% trên giá chưa thuế 40.000.000đ và ghi vào TK 1331.",
+      "explanation": "Nợ TK 1331 / Có TK 331: 3.200.000đ (40.000.000 × 8%). Căn cứ: Nghị định 174/2025/NĐ-CP, Nghị định 181/2025/NĐ-CP, Nghị định 144/2026/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 4.000.000đ tính nhầm thuế suất 10%; 43.200.000đ là tổng thanh toán."
+    },
+    {
+      "id": "d3-tx-3",
+      "voucherNo": "HĐ-0005190",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Vận tải Miền Tây",
+      "title": "Chi phí vận chuyển hàng mua về kho trả tiền mặt (giá chưa thuế)",
+      "description": "Ghi nhận cước vận chuyển lô 20 ghế giám đốc về kho theo HĐ-0005190 (đã trả tiền mặt theo PC-12/12-01). Giá chưa thuế: 2.000.000đ; thuế GTGT 8% (160.000đ, tách ở nghiệp vụ sau); tổng thanh toán: 2.160.000đ.",
+      "amount": 2000000,
+      "amountChoices": [
+        2000000,
+        2160000,
+        160000
+      ],
+      "correctDebit": "156",
+      "correctCredit": "111",
+      "difficulty": "advanced",
+      "hint": "Chi phí vận chuyển hàng mua về nhập kho được tính vào giá gốc hàng hóa (TK 156), không ghi vào chi phí bán hàng.",
+      "explanation": "Nợ TK 156 / Có TK 111: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (chi phí thu mua, vận chuyển hàng hóa về kho tính vào giá gốc TK 156). Phương án 2.160.000đ sai vì gộp thuế GTGT đầu vào đủ điều kiện khấu trừ; 160.000đ là tiền thuế."
+    },
+    {
+      "id": "d3-tx-4",
+      "voucherNo": "HĐ-0005190",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Vận tải Miền Tây",
+      "title": "Thuế GTGT đầu vào 8% cước vận chuyển hàng mua trả tiền mặt",
+      "description": "Ghi nhận thuế GTGT đầu vào 8% theo hóa đơn HĐ-0005190 cước vận chuyển lô 20 ghế giám đốc về kho đã thanh toán tiền mặt (giá chưa thuế 2.000.000đ, tổng thanh toán 2.160.000đ < 5 triệu đồng).",
+      "amount": 160000,
+      "amountChoices": [
+        200000,
+        160000,
+        2160000
+      ],
+      "correctDebit": "1331",
+      "correctCredit": "111",
+      "difficulty": "basic",
+      "hint": "Hóa đơn dưới 5 triệu đồng trả tiền mặt vẫn được khấu trừ thuế GTGT đầu vào 8%.",
+      "explanation": "Nợ TK 1331 / Có TK 111: 160.000đ (2.000.000 × 8%). Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP (hóa đơn dưới 5 triệu đồng trả tiền mặt được khấu trừ GTGT), Nghị định 174/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 200.000đ tính nhầm thuế suất 10%."
+    },
+    {
+      "id": "d3-tx-5",
+      "voucherNo": "HĐ-0002315",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Nội thất Thành Đạt",
+      "title": "Chiết khấu thương mại được hưởng trên lô hàng đã nhập kho (giá chưa thuế)",
+      "description": "Ghi giảm giá trị hàng hóa tồn kho do hưởng chiết khấu thương mại 5% trên lô 20 ghế giám đốc (hàng vẫn còn trong kho) theo hóa đơn điều chỉnh HĐ-0002315, trừ trực tiếp vào công nợ phải trả Công ty TNHH Nội thất Thành Đạt. Giảm giá chưa thuế: 2.000.000đ; giảm thuế GTGT 8%: 160.000đ; tổng giảm công nợ: 2.160.000đ.",
+      "amount": 2000000,
+      "amountChoices": [
+        2160000,
+        160000,
+        2000000
+      ],
+      "correctDebit": "331",
+      "correctCredit": "156",
+      "difficulty": "advanced",
+      "hint": "Chiết khấu thương mại hàng mua còn tồn kho làm giảm nợ phải trả người bán (Nợ 331) và giảm giá gốc hàng hóa (Có 156).",
+      "explanation": "Nợ TK 331 / Có TK 156: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (chiết khấu thương mại mua hàng tương ứng hàng còn tồn kho ghi giảm trị giá hàng tồn kho TK 156 và giảm công nợ TK 331). Không ghi vào TK 515 vì đây là chiết khấu thương mại, không phải chiết khấu thanh toán."
+    },
+    {
+      "id": "d3-tx-6",
+      "voucherNo": "HĐ-0002315",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Nội thất Thành Đạt",
+      "title": "Điều chỉnh giảm thuế GTGT đầu vào 8% do hưởng chiết khấu thương mại",
+      "description": "Ghi giảm phần thuế GTGT đầu vào 8% tương ứng khoản chiết khấu thương mại 2.000.000đ (chưa thuế) theo hóa đơn điều chỉnh HĐ-0002315, trừ vào công nợ phải trả Công ty TNHH Nội thất Thành Đạt (tổng giảm công nợ 2.160.000đ).",
+      "amount": 160000,
+      "amountChoices": [
+        160000,
+        200000,
+        2000000
+      ],
+      "correctDebit": "331",
+      "correctCredit": "1331",
+      "difficulty": "advanced",
+      "hint": "Khi được giảm giá hàng mua, phần thuế GTGT đầu vào tương ứng cũng phải ghi giảm (Có TK 1331).",
+      "explanation": "Nợ TK 331 / Có TK 1331: 160.000đ (2.000.000 × 8%). Căn cứ: Nghị định 70/2025/NĐ-CP, Thông tư 32/2025/TT-BTC và Phụ lục II Thông tư 99/2025/TT-BTC (điều chỉnh giảm thuế GTGT đầu vào được khấu trừ ghi Có TK 1331). Phương án 200.000đ tính nhầm thuế suất 10%."
+    },
+    {
+      "id": "d3-tx-7",
+      "voucherNo": "GBN-12/12-01",
+      "date": "12/12/2026",
+      "partner": "Công ty CP Văn phòng phẩm Sao Mai",
+      "title": "Chuyển khoản thanh toán dứt điểm công nợ cho người bán Sao Mai",
+      "description": "Chuyển khoản từ tài khoản tiền gửi không kỳ hạn số tiền 15.000.000đ thanh toán dứt điểm công nợ cũ cho Công ty CP Văn phòng phẩm Sao Mai theo Giấy báo Nợ GBN-12/12-01.",
+      "amount": 15000000,
+      "amountChoices": [
+        50000000,
+        15000000,
+        20000000
+      ],
+      "correctDebit": "331",
+      "correctCredit": "112",
+      "difficulty": "basic",
+      "hint": "Thanh toán nợ người bán làm giảm TK 331 (ghi Nợ) và giảm TK 112 (ghi Có).",
+      "explanation": "Nợ TK 331 / Có TK 112: 15.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 331 – Phải trả cho người bán; TK 112 – Tiền gửi không kỳ hạn). Hai số tiền còn lại không khớp chứng từ GBN-12/12-01."
+    },
+    {
+      "id": "d3-tx-8",
+      "voucherNo": "GBN-12/12-02",
+      "date": "12/12/2026",
+      "partner": "Công ty TNHH Nội thất Thành Đạt",
+      "title": "Chuyển khoản thanh toán một phần công nợ cho người bán Thành Đạt",
+      "description": "Chuyển khoản từ tài khoản tiền gửi không kỳ hạn số tiền 50.000.000đ thanh toán một phần công nợ cho Công ty TNHH Nội thất Thành Đạt theo Giấy báo Nợ GBN-12/12-02.",
+      "amount": 50000000,
+      "amountChoices": [
+        43200000,
+        82000000,
+        50000000
+      ],
+      "correctDebit": "331",
+      "correctCredit": "112",
+      "difficulty": "basic",
+      "hint": "Ghi giảm nợ phải trả người bán và giảm tiền gửi không kỳ hạn đúng số tiền trên Giấy báo Nợ.",
+      "explanation": "Nợ TK 331 / Có TK 112: 50.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC. Số 82.000.000đ là dư nợ đầu ngày của Thành Đạt, 43.200.000đ là hóa đơn mua mới; số thực chi theo GBN-12/12-02 là 50.000.000đ."
+    },
+    {
+      "id": "d3-tx-9",
+      "voucherNo": "PT-12/12-01",
+      "date": "12/12/2026",
+      "partner": "Công ty CP Phú Thịnh",
+      "title": "Thu nợ khách hàng bằng tiền mặt nhập quỹ",
+      "description": "Thu tiền mặt số tiền 10.000.000đ do khách hàng Công ty CP Phú Thịnh thanh toán một phần công nợ mua hàng kỳ trước theo Phiếu thu PT-12/12-01.",
+      "amount": 10000000,
+      "amountChoices": [
+        10000000,
+        15000000,
+        45900000
+      ],
+      "correctDebit": "111",
+      "correctCredit": "131",
+      "difficulty": "basic",
+      "hint": "Thu hồi công nợ cũ bằng tiền mặt làm tăng TK 111 và giảm TK 131, không ghi doanh thu.",
+      "explanation": "Nợ TK 111 / Có TK 131: 10.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 111 – Tiền mặt; TK 131 – Phải thu của khách hàng). Không hạch toán Có TK 511 vì đây là thu hồi nợ kỳ trước."
+    }
+  ],
+  "stage4Tasks": [
+    {
+      "id": "d3-s4-1",
+      "voucherNo": "HĐ-0002310",
+      "date": "12/12/2026",
+      "summary": "Mua 20 ghế giám đốc nhập kho chưa thanh toán — giá chưa thuế 40.000.000đ",
+      "hintText": "Ghi sổ Nợ TK 156 / Có TK 331 – 40.000.000đ.",
+      "correctDebit": "156",
+      "correctCredit": "331",
+      "correctAmount": 40000000,
+      "explanation": "Ghi sổ Nợ TK 156 / Có TK 331: 40.000.000đ. Căn cứ: Điều 13 và Phụ lục II, III Thông tư 99/2025/TT-BTC (khớp nghiệp vụ d3-tx-1)."
+    },
+    {
+      "id": "d3-s4-2",
+      "voucherNo": "HĐ-0002310",
+      "date": "12/12/2026",
+      "summary": "Thuế GTGT đầu vào 8% lô 20 ghế giám đốc — 3.200.000đ",
+      "hintText": "Ghi sổ Nợ TK 1331 / Có TK 331 – 3.200.000đ.",
+      "correctDebit": "1331",
+      "correctCredit": "331",
+      "correctAmount": 3200000,
+      "explanation": "Ghi sổ Nợ TK 1331 / Có TK 331: 3.200.000đ. Căn cứ: Nghị định 174/2025/NĐ-CP và Phụ lục II, III Thông tư 99/2025/TT-BTC (khớp nghiệp vụ d3-tx-2)."
+    },
+    {
+      "id": "d3-s4-3",
+      "voucherNo": "HĐ-0005190",
+      "date": "12/12/2026",
+      "summary": "Chi phí vận chuyển hàng mua về kho trả tiền mặt (giá chưa thuế) — 2.000.000đ",
+      "hintText": "Ghi sổ Nợ TK 156 / Có TK 111 – 2.000.000đ.",
+      "correctDebit": "156",
+      "correctCredit": "111",
+      "correctAmount": 2000000,
+      "explanation": "Ghi sổ Nợ TK 156 / Có TK 111: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (chi phí vận chuyển hàng mua tính vào giá gốc TK 156, khớp d3-tx-3)."
+    },
+    {
+      "id": "d3-s4-4",
+      "voucherNo": "HĐ-0005190",
+      "date": "12/12/2026",
+      "summary": "Thuế GTGT đầu vào 8% cước vận chuyển hàng mua (trả tiền mặt < 5tr) — 160.000đ",
+      "hintText": "Ghi sổ Nợ TK 1331 / Có TK 111 – 160.000đ.",
+      "correctDebit": "1331",
+      "correctCredit": "111",
+      "correctAmount": 160000,
+      "explanation": "Ghi sổ Nợ TK 1331 / Có TK 111: 160.000đ. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-4)."
+    },
+    {
+      "id": "d3-s4-5",
+      "voucherNo": "HĐ-0002315",
+      "date": "12/12/2026",
+      "summary": "Chiết khấu thương mại 5% giảm giá gốc hàng tồn kho (giá chưa thuế) — 2.000.000đ",
+      "hintText": "Ghi sổ Nợ TK 331 / Có TK 156 – 2.000.000đ.",
+      "correctDebit": "331",
+      "correctCredit": "156",
+      "correctAmount": 2000000,
+      "explanation": "Ghi sổ Nợ TK 331 / Có TK 156: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (giảm giá gốc hàng mua tồn kho, khớp d3-tx-5)."
+    },
+    {
+      "id": "d3-s4-6",
+      "voucherNo": "HĐ-0002315",
+      "date": "12/12/2026",
+      "summary": "Giảm thuế GTGT đầu vào 8% do chiết khấu thương mại — 160.000đ",
+      "hintText": "Ghi sổ Nợ TK 331 / Có TK 1331 – 160.000đ.",
+      "correctDebit": "331",
+      "correctCredit": "1331",
+      "correctAmount": 160000,
+      "explanation": "Ghi sổ Nợ TK 331 / Có TK 1331: 160.000đ. Căn cứ: Nghị định 70/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-6)."
+    },
+    {
+      "id": "d3-s4-7",
+      "voucherNo": "GBN-12/12-01",
+      "date": "12/12/2026",
+      "summary": "Chuyển khoản trả dứt điểm công nợ Công ty CP Văn phòng phẩm Sao Mai — 15.000.000đ",
+      "hintText": "Ghi sổ Nợ TK 331 / Có TK 112 – 15.000.000đ.",
+      "correctDebit": "331",
+      "correctCredit": "112",
+      "correctAmount": 15000000,
+      "explanation": "Ghi sổ Nợ TK 331 / Có TK 112: 15.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-7)."
+    },
+    {
+      "id": "d3-s4-8",
+      "voucherNo": "GBN-12/12-02",
+      "date": "12/12/2026",
+      "summary": "Chuyển khoản trả một phần công nợ Công ty TNHH Nội thất Thành Đạt — 50.000.000đ",
+      "hintText": "Ghi sổ Nợ TK 331 / Có TK 112 – 50.000.000đ.",
+      "correctDebit": "331",
+      "correctCredit": "112",
+      "correctAmount": 50000000,
+      "explanation": "Ghi sổ Nợ TK 331 / Có TK 112: 50.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-8)."
+    },
+    {
+      "id": "d3-s4-9",
+      "voucherNo": "PT-12/12-01",
+      "date": "12/12/2026",
+      "summary": "Thu tiền mặt công nợ Công ty CP Phú Thịnh — 10.000.000đ",
+      "hintText": "Ghi sổ Nợ TK 111 / Có TK 131 – 10.000.000đ.",
+      "correctDebit": "111",
+      "correctCredit": "131",
+      "correctAmount": 10000000,
+      "explanation": "Ghi sổ Nợ TK 111 / Có TK 131: 10.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-9)."
+    }
+  ],
+  "stage5Cases": [
+    {
+      "id": "d3-s5-1",
+      "title": "Đối chiếu quỹ tiền mặt cuối ngày 12/12/2026",
+      "context": "Cuối ngày 12/12/2026, kiểm kê thực tế két sắt quỹ tiền mặt đối chiếu với sổ kế toán TK 111 (đầu ngày 79.400.000đ; thu trong ngày 10.000.000đ; chi cước vận chuyển 2.160.000đ).",
+      "accountLabel": "TK 111 – Tiền mặt",
+      "ledgerBalance": 87240000,
+      "voucherTotal": 87540000,
+      "externalBalance": 87540000,
+      "externalSourceLabel": "Biên bản kiểm kê quỹ tiền mặt thực tế",
+      "comparisonRows": [
+        {
+          "label": "Số dư đầu ngày 12/12/2026 (nối từ cuối ngày 09/12)",
+          "ledgerValue": "79.400.000đ",
+          "externalValue": "79.400.000đ",
+          "note": "Khớp biên bản bàn giao"
+        },
+        {
+          "label": "Thu nợ khách hàng (PT-12/12-01)",
+          "ledgerValue": "+10.000.000đ",
+          "externalValue": "+10.000.000đ",
+          "note": "Khớp"
+        },
+        {
+          "label": "Chi cước vận chuyển (PC-12/12-01)",
+          "ledgerValue": "-2.160.000đ",
+          "externalValue": "-2.160.000đ",
+          "note": "Khớp"
+        },
+        {
+          "label": "Số dư cuối ngày 12/12/2026",
+          "ledgerValue": "87.240.000đ",
+          "externalValue": "87.540.000đ",
+          "note": "Thực tế thừa 300.000đ chưa rõ nguyên nhân"
+        }
+      ],
+      "correctDifference": 300000,
+      "causeOptions": [
+        "Thiếu quỹ tiền mặt 300.000đ do chi nhầm",
+        "Thừa quỹ tiền mặt 300.000đ chưa rõ nguyên nhân",
+        "Quên ghi sổ Phiếu chi PC-12/12-02 trị giá 3.500.000đ"
+      ],
+      "correctCause": "Thừa quỹ tiền mặt 300.000đ chưa rõ nguyên nhân",
+      "resolutionOptions": [
+        "Thủ quỹ giữ riêng 300.000đ ngoài sổ để dự phòng khi thiếu quỹ",
+        "Ghi nhận ngay vào doanh thu bán hàng Nợ TK 111 / Có TK 511: 300.000đ",
+        "Lập biên bản kiểm kê, ghi Nợ TK 111 / Có TK 3381: 300.000đ chờ xử lý và báo Kế toán trưởng"
+      ],
+      "correctResolution": "Lập biên bản kiểm kê, ghi Nợ TK 111 / Có TK 3381: 300.000đ chờ xử lý và báo Kế toán trưởng",
+      "hint": "Nhập trị tuyệt đối dương (87.540.000 − 87.240.000 = 300.000đ). Kiểm kê thừa quỹ chưa rõ nguyên nhân treo vào TK nào theo Thông tư 99?",
+      "explanation": "Chênh lệch thừa quỹ 300.000đ (87.540.000 − 87.240.000); lập biên bản kiểm kê và ghi Nợ TK 111 / Có TK 3381: 300.000đ chờ giải quyết. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (hướng dẫn TK 111 khi kiểm kê thừa chưa rõ nguyên nhân ghi Nợ TK 111 / Có TK 3381 – Tài sản thừa chờ giải quyết). Hai phương án còn lại sai nguyên tắc kiểm soát quỹ và doanh thu."
+    },
+    {
+      "id": "d3-s5-2",
+      "title": "Đối chiếu sổ phụ ngân hàng cuối ngày 12/12/2026",
+      "context": "Cuối ngày 12/12/2026, tải sổ phụ Ngân hàng Vietcombank đối chiếu với TK 112 (đầu ngày 326.590.000đ; chi chuyển khoản trong ngày 65.000.000đ).",
+      "accountLabel": "TK 112 – Tiền gửi không kỳ hạn",
+      "ledgerBalance": 261590000,
+      "voucherTotal": 261710000,
+      "externalBalance": 261710000,
+      "externalSourceLabel": "Sổ phụ Ngân hàng Vietcombank cuối ngày 12/12/2026",
+      "comparisonRows": [
+        {
+          "label": "Số dư đầu ngày 12/12/2026 (nối từ cuối ngày 09/12)",
+          "ledgerValue": "326.590.000đ",
+          "externalValue": "326.590.000đ",
+          "note": "Khớp sổ phụ"
+        },
+        {
+          "label": "Chi trả nợ Sao Mai (GBN-12/12-01) & Thành Đạt (GBN-12/12-02)",
+          "ledgerValue": "-65.000.000đ",
+          "externalValue": "-65.000.000đ",
+          "note": "Khớp"
+        },
+        {
+          "label": "Lãi tiền gửi không kỳ hạn ngân hàng tự động ghi Có",
+          "ledgerValue": "Chưa ghi sổ (0đ)",
+          "externalValue": "+120.000đ",
+          "note": "Ngân hàng đã cộng lãi cuối ngày"
+        },
+        {
+          "label": "Số dư cuối ngày 12/12/2026",
+          "ledgerValue": "261.590.000đ",
+          "externalValue": "261.710.000đ",
+          "note": "Chênh lệch 120.000đ lãi tiền gửi chưa ghi sổ"
+        }
+      ],
+      "correctDifference": 120000,
+      "causeOptions": [
+        "Lãi tiền gửi không kỳ hạn 120.000đ ngân hàng đã ghi Có nhưng kế toán chưa ghi sổ",
+        "Ngân hàng trừ nhầm phí chuyển khoản 120.000đ",
+        "Công ty CP Văn phòng phẩm Sao Mai hoàn trả 120.000đ"
+      ],
+      "correctCause": "Lãi tiền gửi không kỳ hạn 120.000đ ngân hàng đã ghi Có nhưng kế toán chưa ghi sổ",
+      "resolutionOptions": [
+        "Căn cứ sổ phụ ngân hàng ghi bổ sung Nợ TK 112 / Có TK 515: 120.000đ",
+        "Ghi tăng doanh thu bán hàng Nợ TK 112 / Có TK 511: 120.000đ",
+        "Bỏ qua không ghi sổ vì số tiền nhỏ"
+      ],
+      "correctResolution": "Căn cứ sổ phụ ngân hàng ghi bổ sung Nợ TK 112 / Có TK 515: 120.000đ",
+      "hint": "Nhập trị tuyệt đối dương (261.710.000 − 261.590.000 = 120.000đ). Lãi tiền gửi không kỳ hạn hạch toán vào doanh thu nào?",
+      "explanation": "Chênh lệch 120.000đ do lãi tiền gửi không kỳ hạn chưa ghi sổ; ghi bổ sung Nợ TK 112 / Có TK 515: 120.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 (ghi bổ sung khi bỏ sót) và Phụ lục II Thông tư 99/2025/TT-BTC (TK 515 – Doanh thu hoạt động tài chính). Ghi vào TK 511 sai vì đây không phải doanh thu bán hàng; bỏ qua làm lệch số dư tiền."
+    },
+    {
+      "id": "d3-s5-3",
+      "title": "Đối chiếu công nợ phải trả người bán (TK 331) – Lỗi ghi trùng",
+      "context": "Đối chiếu biên bản xác nhận công nợ cuối ngày 12/12/2026 với các nhà cung cấp trên TK 331 (đầu ngày 97.000.000đ; tăng nợ mua hàng 43.200.000đ; giảm nợ chiết khấu & thanh toán 67.160.000đ).",
+      "accountLabel": "TK 331 – Phải trả cho người bán",
+      "ledgerBalance": 73040000,
+      "voucherTotal": 71040000,
+      "externalBalance": 71040000,
+      "externalSourceLabel": "Biên bản đối chiếu công nợ Công ty TNHH Nội thất Thành Đạt",
+      "comparisonRows": [
+        {
+          "label": "Công ty CP Văn phòng phẩm Sao Mai (15.000.000 − 15.000.000)",
+          "ledgerValue": "0đ",
+          "externalValue": "0đ",
+          "note": "Đã tất toán khớp"
+        },
+        {
+          "label": "Công ty TNHH Nội thất Thành Đạt (82tr + 43,2tr − 2,16tr − 50tr)",
+          "ledgerValue": "73.040.000đ",
+          "externalValue": "71.040.000đ",
+          "note": "Kiểm tra sổ phát hiện ghi trùng 1 phiếu mua phụ kiện 2.000.000đ ngày 10/12/2026"
+        },
+        {
+          "label": "Tổng công nợ phải trả cuối ngày 12/12/2026",
+          "ledgerValue": "73.040.000đ",
+          "externalValue": "71.040.000đ",
+          "note": "Sổ kế toán đang ghi thừa 2.000.000đ"
+        }
+      ],
+      "correctDifference": 2000000,
+      "causeOptions": [
+        "Chưa trừ khoản chiết khấu thương mại 2.160.000đ",
+        "Lỗi ghi trùng một bút toán mua phụ kiện 2.000.000đ ngày 10/12/2026 làm sổ TK 331 cao hơn thực tế",
+        "Ngân hàng chưa chuyển 50.000.000đ cho Thành Đạt"
+      ],
+      "correctCause": "Lỗi ghi trùng một bút toán mua phụ kiện 2.000.000đ ngày 10/12/2026 làm sổ TK 331 cao hơn thực tế",
+      "resolutionOptions": [
+        "Dùng bút xóa gạch bỏ dòng ghi trùng ngày 10/12/2026",
+        "Lập chứng từ ghi số âm (ghi đỏ) để điều chỉnh giảm đúng phần ghi trùng 2.000.000đ",
+        "Chuyển thêm 2.000.000đ cho Thành Đạt để khớp sổ kế toán"
+      ],
+      "correctResolution": "Lập chứng từ ghi số âm (ghi đỏ) để điều chỉnh giảm đúng phần ghi trùng 2.000.000đ",
+      "hint": "Khi phát hiện ghi trùng bút toán trên sổ kế toán (số ghi sổ lớn hơn số đúng), Luật Kế toán quy định sửa sổ bằng phương pháp nào?",
+      "explanation": "Chênh lệch thừa 2.000.000đ (73.040.000 − 71.040.000) do ghi trùng bút toán ngày 10/12/2026; phải sửa bằng phương pháp ghi số âm để điều chỉnh giảm 2.000.000đ về đúng số dư 71.040.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 và Điều 28 khoản 1 điểm b Thông tư 99/2025/TT-BTC (cấm tẩy xóa; ghi trùng hoặc ghi thừa số tiền thì sửa bằng phương pháp ghi số âm và lưu dấu vết). Hai phương án kia sai nghiêm trọng."
+    }
+  ],
+  "stage6Metrics": [
+    {
+      "id": "d3-m-1",
+      "label": "Số dư cuối ngày TK 156 – Hàng hóa (sau chiết khấu thương mại)",
+      "formulaHint": "Dữ kiện: Tồn đầu ngày 180.000.000đ | Mua 20 ghế (chưa thuế) 40.000.000đ | Cước vận chuyển (chưa thuế) 2.000.000đ | Chiết khấu thương mại 2.000.000đ",
+      "options": [
+        222000000,
+        220000000,
+        218000000
+      ],
+      "correctValue": 220000000,
+      "explanation": "Số dư cuối ngày TK 156 = 180.000.000 + 40.000.000 + 2.000.000 − 2.000.000 = 220.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (cước vận chuyển cộng vào giá gốc TK 156; chiết khấu thương mại hàng còn tồn kho trừ vào giá gốc TK 156). Phương án 222.000.000đ quên trừ chiết khấu; 218.000.000đ quên cộng cước vận chuyển."
+    },
+    {
+      "id": "d3-m-2",
+      "label": "Số dư cuối ngày TK 331 – Phải trả cho người bán (sau đối chiếu & sửa lỗi ghi trùng)",
+      "formulaHint": "Dữ kiện: Dư đầu ngày 97.000.000đ | Tăng nợ HĐ-0002310: 43.200.000đ | Giảm do CKTM: 2.160.000đ | Trả nợ CK: 65.000.000đ | Sửa ghi trùng Chặng 5: 2.000.000đ",
+      "options": [
+        73040000,
+        71040000,
+        75040000
+      ],
+      "correctValue": 71040000,
+      "explanation": "Số dư cuối ngày TK 331 sau đối chiếu = 97.000.000 + 43.200.000 − 2.160.000 − 65.000.000 − 2.000.000 = 71.040.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 73.040.000đ chưa trừ lỗi ghi trùng 2.000.000đ."
+    },
+    {
+      "id": "d3-m-3",
+      "label": "Số dư cuối ngày TK 1331 – Thuế GTGT được khấu trừ của hàng hóa, dịch vụ",
+      "formulaHint": "Dữ kiện: Dư đầu ngày 14.300.000đ | Thuế 8% HĐ-0002310: 3.200.000đ | Thuế 8% cước vận chuyển: 160.000đ | Giảm thuế do CKTM: 160.000đ",
+      "options": [
+        17660000,
+        17340000,
+        17500000
+      ],
+      "correctValue": 17500000,
+      "explanation": "Số dư cuối ngày TK 1331 = 14.300.000 + 3.200.000 + 160.000 − 160.000 = 17.500.000đ. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 17.660.000đ quên trừ 160.000đ giảm thuế do chiết khấu thương mại."
+    },
+    {
+      "id": "d3-m-4",
+      "label": "Số dư cuối ngày TK 111 – Tiền mặt (sau đối chiếu kiểm kê thừa quỹ)",
+      "formulaHint": "Dữ kiện: Dư đầu ngày 79.400.000đ | Thu nợ PT-12/12-01: 10.000.000đ | Chi cước vận chuyển: 2.160.000đ | Kiểm kê Chặng 5: thừa quỹ 300.000đ",
+      "options": [
+        87540000,
+        87240000,
+        86940000
+      ],
+      "correctValue": 87540000,
+      "explanation": "Số dư cuối ngày TK 111 sau đối chiếu = 79.400.000 + 10.000.000 − 2.160.000 + 300.000 = 87.540.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (điều chỉnh tăng TK 111 theo biên bản kiểm kê thừa quỹ Nợ 111 / Có 3381: 300.000đ). Phương án 87.240.000đ chưa cộng phần thừa quỹ; 86.940.000đ trừ nhầm ngược dấu."
+    }
+  ],
+  "stage6Questions": [
+    {
+      "id": "d3-q-1",
+      "question": "Kế toán trưởng hỏi về đề nghị tách mua văn phòng phẩm thành 2 hóa đơn cùng ngày 12/12/2026 (3.240.000đ và 2.700.000đ, tổng 5.940.000đ) của cùng nhà cung cấp Sao Mai rồi thanh toán tiền mặt. Giải trình nào đúng quy định hiện hành?",
+      "contextNote": "Tình huống phát sinh tại Chặng 2 (HĐ-0009101 & HĐ-0009102) tại Công ty TNHH Minh Phát.",
+      "options": [
+        "Được chi tiền mặt và được khấu trừ thuế bình thường vì từng hóa đơn riêng lẻ đều dưới 5 triệu đồng.",
+        "Không được chi tiền mặt nếu muốn khấu trừ GTGT và tính chi phí được trừ TNDN, vì mua nhiều lần trong cùng một ngày của cùng một người bán có tổng từ 5 triệu đồng trở lên vẫn bắt buộc thanh toán không dùng tiền mặt.",
+        "Chỉ bị loại khấu trừ thuế GTGT, còn chi phí TNDN vẫn được trừ toàn bộ 5.940.000đ."
+      ],
+      "correctIndex": 1,
+      "hint": "Xem quy định về mua nhiều lần trong cùng một ngày của cùng một người bán theo NĐ 181/2025 và NĐ 320/2025.",
+      "explanation": "Mua hàng hóa, dịch vụ nhiều lần trong cùng một ngày của cùng một người bán có tổng giá trị từ 5 triệu đồng trở lên (đã gồm GTGT) bắt buộc phải có chứng từ thanh toán không dùng tiền mặt mới được khấu trừ thuế GTGT và tính vào chi phí được trừ TNDN. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP, Điều 9 Nghị định 320/2025/NĐ-CP và Thông tư 20/2026/TT-BTC. Hai phương án còn lại đều hiểu sai quy định cộng gộp trong ngày."
+    },
+    {
+      "id": "d3-q-2",
+      "question": "Trưởng phòng kinh doanh đề xuất giao cho thủ kho Trần Mai kiêm luôn nhiệm vụ mua hàng và ghi sổ kế toán chi tiết hàng tồn kho để 'rút ngắn quy trình nhập kho'. Bạn giải trình với Kế toán trưởng thế nào?",
+      "contextNote": "Công ty TNHH Minh Phát là doanh nghiệp TNHH hai thành viên trở lên.",
+      "options": [
+        "Đồng ý vì thủ kho nắm rõ số lượng hàng hóa nên ghi sổ sẽ nhanh hơn.",
+        "Đồng ý nhưng chỉ áp dụng cho mặt hàng văn phòng phẩm giá trị nhỏ.",
+        "Không đồng ý vì thủ kho và người mua tài sản không được kiêm làm kế toán trong cùng đơn vị; cần tách biệt để đảm bảo kiểm soát nội bộ."
+      ],
+      "correctIndex": 2,
+      "hint": "Xem quy định về những người không được làm kế toán tại Điều 52 Luật Kế toán 2015.",
+      "explanation": "Không được phép để thủ kho kiêm nhiệm mua hàng và làm kế toán kho vì vi phạm nguyên tắc bất kiêm nhiệm. Căn cứ: Khoản 4 Điều 52 Luật Kế toán 88/2015/QH13 (người đang là thủ kho, thủ quỹ, người mua, bán tài sản trong cùng một đơn vị kế toán không được làm kế toán, trừ DNTN, TNHH một thành viên do cá nhân làm chủ và DN siêu nhỏ không có vốn nhà nước). Hai phương án đồng ý đều trái quy định pháp luật."
+    }
+  ],
+  "workDays": [
+    {
+      "id": "day-1",
+      "label": "Ngày 1",
+      "workDate": "02/12/2026",
+      "topic": "Nghiệp vụ cơ bản và quy trình kế toán một ngày",
+      "stage1QuestionCount": 8,
+      "stage3QuestionCount": 5,
+      "stage5QuestionCount": 3,
+      "stage1Docs": [
+        {
+          "id": "doc-1",
+          "voucherNo": "HDM-00124",
+          "date": "02/12/2026",
+          "title": "Hóa đơn giá trị gia tăng (Đầu vào)",
+          "issuer": "Công ty TNHH Thương mại An Khang",
+          "receiver": "Công ty TNHH Minh Phát",
+          "description": "Mua 20 bộ thiết bị văn phòng phẩm nhập kho kinh doanh",
+          "amount": 25000000,
+          "amountInWords": "Hai mươi lăm triệu đồng chẵn",
+          "signatures": [
+            "Đại diện người bán (Đã ký số)",
+            "Người mua hàng (Đã ký)"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Mua hàng hóa từ nhà cung cấp",
+            "Bán hàng hóa cho khách hàng",
+            "Chi trả lương nhân viên"
+          ],
+          "correctRelatedTransaction": "Mua hàng hóa từ nhà cung cấp",
+          "isCompleteAndValid": true,
+          "hint": "Chứng từ do nhà cung cấp An Khang xuất cho Minh Phát khi mua hàng hóa.",
+          "explanation": "Đây là Hóa đơn mua hàng (đầu vào) đầy đủ thông tin đơn vị bán, đơn vị mua, số tiền và chữ ký hợp lệ."
+        },
+        {
+          "id": "doc-2",
+          "voucherNo": "HDB-00458",
+          "date": "02/12/2026",
+          "title": "Hóa đơn bán hàng điện tử",
+          "issuer": "Công ty TNHH Minh Phát",
+          "receiver": "Công ty CP Nội thất Hưng Thịnh",
+          "description": "Bán lô hàng thiết bị văn phòng theo đơn đặt hàng #ĐH-88",
+          "amount": 60000000,
+          "amountInWords": "Sáu mươi triệu đồng chẵn",
+          "signatures": [
+            "Giám đốc Minh Phát (Đã ký số)",
+            "Khách hàng (Đã xác nhận)"
+          ],
+          "correctGroup": "Hóa đơn bán hàng",
+          "relatedTransactionOptions": [
+            "Nhập kho nguyên vật liệu",
+            "Rút tiền gửi ngân hàng về quỹ",
+            "Bán hàng hóa ghi nhận doanh thu"
+          ],
+          "correctRelatedTransaction": "Bán hàng hóa ghi nhận doanh thu",
+          "isCompleteAndValid": true,
+          "hint": "Đơn vị phát hành hóa đơn là chính công ty mình bán hàng cho khách.",
+          "explanation": "Minh Phát xuất hóa đơn cho khách hàng Hưng Thịnh nên đây là Hóa đơn bán hàng, căn cứ ghi nhận doanh thu."
+        },
+        {
+          "id": "doc-3",
+          "voucherNo": "PT-12/12",
+          "date": "02/12/2026",
+          "title": "Phiếu thu tiền mặt",
+          "issuer": "Phòng Kế toán – Thủ quỹ",
+          "receiver": "Khách hàng lẻ Nguyễn Hoàng Nam",
+          "description": "Thu tiền mặt bán hàng tại quầy giao dịch",
+          "amount": 12000000,
+          "amountInWords": "Mười hai triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu",
+            "Kế toán trưởng",
+            "Thủ quỹ",
+            "Người nộp tiền"
+          ],
+          "correctGroup": "Phiếu thu",
+          "relatedTransactionOptions": [
+            "Nhận giấy báo Có ngân hàng",
+            "Thu tiền mặt nhập quỹ doanh nghiệp",
+            "Chi tiền mặt thanh toán tiền điện"
+          ],
+          "correctRelatedTransaction": "Thu tiền mặt nhập quỹ doanh nghiệp",
+          "isCompleteAndValid": true,
+          "hint": "Chứng từ tiền mặt xác nhận khoản tiền đã thu vào quỹ của thủ quỹ.",
+          "explanation": "Phiếu thu PT-12/12 ghi nhận dòng tiền mặt tăng vào quỹ, có đủ 4 chữ ký bắt buộc theo quy trình quỹ."
+        },
+        {
+          "id": "doc-4",
+          "voucherNo": "PC-12/19",
+          "date": "02/12/2026",
+          "title": "Phiếu chi tiền mặt",
+          "issuer": "Phòng Kế toán",
+          "receiver": "Công ty Điện lực Thành phố",
+          "description": "Thanh toán tiền điện văn phòng tháng 11/2026",
+          "amount": 4500000,
+          "amountInWords": "Bốn triệu năm trăm nghìn đồng",
+          "signatures": [
+            "Người lập phiếu (Đã ký)",
+            "Kế toán trưởng: …………",
+            "Giám đốc: …………",
+            "Người nhận tiền (Đã ký)"
+          ],
+          "correctGroup": "Phiếu chi",
+          "relatedTransactionOptions": [
+            "Chi tiền mặt thanh toán chi phí vận hành",
+            "Thu nợ khách hàng bằng tiền mặt",
+            "Xuất kho hàng hóa đem bán"
+          ],
+          "correctRelatedTransaction": "Chi tiền mặt thanh toán chi phí vận hành",
+          "isCompleteAndValid": false,
+          "defectNote": "Thiếu chữ ký phê duyệt của Kế toán trưởng và Giám đốc trước khi xuất quỹ.",
+          "hint": "Quan sát kỹ mục chữ ký phê duyệt trên Phiếu chi PC-12/19!",
+          "explanation": "Phiếu chi tiền mặt bắt buộc phải có chữ ký duyệt chi của Kế toán trưởng và Giám đốc. Chứng từ này thiếu chữ ký nên chưa đủ điều kiện ghi sổ."
+        },
+        {
+          "id": "doc-5",
+          "voucherNo": "PNK-12/08",
+          "date": "02/12/2026",
+          "title": "Phiếu nhập kho hàng hóa",
+          "issuer": "Bộ phận Kho vận",
+          "receiver": "Kho trung tâm – Thủ kho Trần Mai",
+          "description": "Nhập kho 20 bộ thiết bị văn phòng phẩm theo hóa đơn HDM-00124",
+          "amount": 25000000,
+          "amountInWords": "Hai mươi lăm triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu",
+            "Người giao hàng",
+            "Thủ kho",
+            "Kế toán trưởng"
+          ],
+          "correctGroup": "Phiếu nhập kho",
+          "relatedTransactionOptions": [
+            "Xuất hàng hóa giao cho khách",
+            "Chuyển khoản thanh toán nhà cung cấp",
+            "Xác nhận hàng hóa đã nhập vào kho"
+          ],
+          "correctRelatedTransaction": "Xác nhận hàng hóa đã nhập vào kho",
+          "isCompleteAndValid": true,
+          "hint": "Chứng từ do thủ kho xác nhận số lượng thực nhập vào kho trung tâm.",
+          "explanation": "Phiếu nhập kho PNK-12/08 khớp số hóa đơn HDM-00124, đầy đủ xác nhận của người giao và thủ kho."
+        },
+        {
+          "id": "doc-6",
+          "voucherNo": "PXK-12/11",
+          "date": "02/12/2026",
+          "title": "Phiếu xuất kho hàng hóa",
+          "issuer": "Bộ phận Kho vận",
+          "receiver": "Bộ phận giao nhận – Giao cho CP Hưng Thịnh",
+          "description": "Xuất kho hàng hóa giao bán theo hóa đơn HDB-00458",
+          "amount": 38000000,
+          "amountInWords": "Ba mươi tám triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu",
+            "Thủ kho",
+            "Người nhận hàng",
+            "Kế toán trưởng"
+          ],
+          "correctGroup": "Phiếu xuất kho",
+          "relatedTransactionOptions": [
+            "Góp vốn bằng tiền gửi ngân hàng",
+            "Xuất kho hàng hóa ghi nhận giá vốn",
+            "Mua hàng hóa nhập kho"
+          ],
+          "correctRelatedTransaction": "Xuất kho hàng hóa ghi nhận giá vốn",
+          "isCompleteAndValid": true,
+          "hint": "Chứng từ xác nhận hàng rời khỏi kho để giao cho khách hàng.",
+          "explanation": "Phiếu xuất kho PXK-12/11 phản ánh giá vốn hàng xuất kho tương ứng lô hàng bán cho Hưng Thịnh."
+        },
+        {
+          "id": "doc-7",
+          "voucherNo": "GBC-99201",
+          "date": "02/12/2026",
+          "title": "Giấy báo Có – Ngân hàng TMCP Á Châu",
+          "issuer": "Ngân hàng TMCP Á Châu (ACB)",
+          "receiver": "TK 112008899 – Công ty TNHH Minh Phát",
+          "description": "Chủ sở hữu chuyển khoản góp vốn điều lệ bổ sung",
+          "amount": 200000000,
+          "amountInWords": "Hai trăm triệu đồng chẵn",
+          "signatures": [
+            "Xác thực điện tử Ngân hàng ACB"
+          ],
+          "correctGroup": "Giấy báo Có ngân hàng",
+          "relatedTransactionOptions": [
+            "Tiền gửi không kỳ hạn tăng do nhận chuyển khoản",
+            "Tiền gửi không kỳ hạn giảm do thanh toán nợ",
+            "Thu tiền mặt tại quỹ công ty"
+          ],
+          "correctRelatedTransaction": "Tiền gửi không kỳ hạn tăng do nhận chuyển khoản",
+          "isCompleteAndValid": true,
+          "hint": "Ngân hàng báo \"Có\" nghĩa là tài khoản tiền gửi của doanh nghiệp được cộng thêm tiền.",
+          "explanation": "Giấy báo Có xác nhận tài khoản ngân hàng của doanh nghiệp tăng thêm 200.000.000đ từ vốn góp chủ sở hữu."
+        },
+        {
+          "id": "doc-8",
+          "voucherNo": "GBN-77104",
+          "date": "02/12/2026",
+          "title": "Giấy báo Nợ – Ngân hàng TMCP Á Châu",
+          "issuer": "Ngân hàng TMCP Á Châu (ACB)",
+          "receiver": "TK 112008899 – Công ty TNHH Minh Phát",
+          "description": "Chuyển khoản thanh toán tiền thuê mặt bằng",
+          "amount": 18000000,
+          "amountInWords": "Mười tám triệu đồng chẵn",
+          "signatures": [
+            "Xác thực điện tử Ngân hàng ACB"
+          ],
+          "correctGroup": "Giấy báo Nợ ngân hàng",
+          "relatedTransactionOptions": [
+            "Khách hàng chuyển tiền thanh toán công nợ",
+            "Nhập kho hàng hóa mua chịu",
+            "Tiền gửi không kỳ hạn giảm do chi chuyển khoản"
+          ],
+          "correctRelatedTransaction": "Tiền gửi không kỳ hạn giảm do chi chuyển khoản",
+          "isCompleteAndValid": false,
+          "defectNote": "Nội dung nghiệp vụ chưa rõ kỳ thanh toán và thiếu số hợp đồng đính kèm để đối chiếu.",
+          "hint": "Ngân hàng báo \"Nợ\" là tiền bị trừ khỏi tài khoản; hãy đọc kỹ phần diễn giải xem có thông tin nào bị thiếu không.",
+          "explanation": "Đây là Giấy báo Nợ (tiền gửi ngân hàng giảm), nhưng nội dung thiếu thông tin hợp đồng/kỳ thanh toán nên cần yêu cầu bổ sung chứng từ gốc đính kèm."
+        }
+      ],
+      "stage2Cases": [
+        {
+          "id": "check-1",
+          "voucherNo": "PC-12/21",
+          "voucherType": "Phiếu chi tiền mặt",
+          "date": "02/12/2026",
+          "partnerName": "Công ty TNHH Thiết bị Sao Việt",
+          "partnerTaxCode": "0314567890",
+          "description": "Chi thanh toán mua máy in văn phòng dùng ngay cho phòng hành chính",
+          "amountNumber": 8500000,
+          "amountText": "Năm triệu tám trăm nghìn đồng chẵn",
+          "preparedBy": "Nguyễn Thảo Vy (Đã ký)",
+          "chiefAccountantSign": "Trần Lan Hương (Đã ký)",
+          "directorSign": "Lê Minh Phát (Đã ký)",
+          "isValid": false,
+          "errorTypeOptions": [
+            "Sai lệch giữa số tiền bằng số (8.500.000đ) và số tiền bằng chữ (5.800.000đ)",
+            "Thiếu chữ ký Kế toán trưởng",
+            "Sai năm lập chứng từ",
+            "Chứng từ hoàn toàn hợp lệ"
+          ],
+          "correctErrorType": "Sai lệch giữa số tiền bằng số (8.500.000đ) và số tiền bằng chữ (5.800.000đ)",
+          "actionOptions": [
+            "Từ chối ghi sổ, yêu cầu lập lại phiếu chi khớp số và chữ theo hóa đơn gốc",
+            "Tự dùng bút sửa lại phần số tiền bằng chữ",
+            "Chấp nhận ghi sổ theo số tiền bằng số"
+          ],
+          "correctAction": "Từ chối ghi sổ, yêu cầu lập lại phiếu chi khớp số và chữ theo hóa đơn gốc",
+          "hint": "So sánh thật kỹ dòng \"Số tiền (bằng số)\" và dòng \"Bằng chữ\" trên phiếu chi.",
+          "explanation": "Nguyên tắc kế toán nghiêm cấm tẩy sửa trên chứng từ tiền tệ. Khi số tiền bằng số (8.500.000đ) không khớp số bằng chữ (5.800.000đ), phải hủy và lập lại phiếu chi mới đúng với hóa đơn gốc."
+        },
+        {
+          "id": "check-2",
+          "voucherNo": "HDB-00462",
+          "voucherType": "Hóa đơn bán hàng điện tử",
+          "date": "02/12/2026",
+          "partnerName": "Công ty CP Logistics Nam Phương",
+          "partnerTaxCode": "0109283746",
+          "description": "Bán 15 thùng giấy in và mực in văn phòng theo Hợp đồng #NP-2026",
+          "amountNumber": 32000000,
+          "amountText": "Ba mươi hai triệu đồng chẵn",
+          "preparedBy": "Phạm Quốc Hùng (Đã ký)",
+          "chiefAccountantSign": "Trần Lan Hương (Đã ký)",
+          "directorSign": "Lê Minh Phát (Đã ký số)",
+          "isValid": true,
+          "errorTypeOptions": [
+            "Thiếu chữ ký người duyệt",
+            "Sai lệch số tiền bằng số và bằng chữ",
+            "Chứng từ hoàn toàn hợp lệ",
+            "Thiếu mã số thuế đơn vị mua hàng"
+          ],
+          "correctErrorType": "Chứng từ hoàn toàn hợp lệ",
+          "actionOptions": [
+            "Giữ lại chờ cuối tháng mới xử lý",
+            "Phê duyệt hợp lệ và chuyển sang bước định khoản, ghi sổ",
+            "Trả lại khách hàng yêu cầu hủy hóa đơn"
+          ],
+          "correctAction": "Phê duyệt hợp lệ và chuyển sang bước định khoản, ghi sổ",
+          "hint": "Kiểm tra tuần tự 5 yếu tố: Ngày chứng từ, MST đối tác, Số tiền số/chữ, Nội dung và Chữ ký.",
+          "explanation": "Hóa đơn HDB-00462 có ngày hợp lệ, đầy đủ mã số thuế, nội dung rõ ràng, số tiền bằng số và chữ khớp 32.000.000đ cùng đầy đủ chữ ký. Đủ điều kiện hạch toán."
+        },
+        {
+          "id": "check-3",
+          "voucherNo": "PNK-12/14",
+          "voucherType": "Phiếu nhập kho hàng hóa",
+          "date": "02/12/2026",
+          "partnerName": "Công ty TNHH Phân phối Tân Tiến",
+          "partnerTaxCode": "0308112233",
+          "description": "Nhập kho lô hàng thiết bị văn phòng theo đơn đặt hàng tháng 12",
+          "amountNumber": 45000000,
+          "amountText": "Bốn mươi lăm triệu đồng chẵn",
+          "preparedBy": "Trần Mai – Thủ kho (Đã ký)",
+          "chiefAccountantSign": "…………",
+          "directorSign": "Người giao hàng: Nguyễn Tuấn (Đã ký)",
+          "isValid": false,
+          "errorTypeOptions": [
+            "Ngày chứng từ ở tương lai bất hợp lý",
+            "Chứng từ hoàn toàn hợp lệ",
+            "Thiếu chữ ký kiểm soát của Kế toán trưởng",
+            "Sai lệch giữa số tiền bằng số và bằng chữ"
+          ],
+          "correctErrorType": "Thiếu chữ ký kiểm soát của Kế toán trưởng",
+          "actionOptions": [
+            "Ghi sổ ngay vì thủ kho đã ký xác nhận hàng",
+            "Đánh dấu thiếu chứng từ phê duyệt và trình Kế toán trưởng kiểm tra ký bổ sung",
+            "Xóa bỏ nghiệp vụ nhập kho này"
+          ],
+          "correctAction": "Đánh dấu thiếu chứng từ phê duyệt và trình Kế toán trưởng kiểm tra ký bổ sung",
+          "hint": "Kiểm tra phần chữ ký kiểm soát nội bộ ở cuối Phiếu nhập kho.",
+          "explanation": "Phiếu nhập kho chưa có chữ ký của Kế toán trưởng là thiếu yếu tố pháp lý của chứng từ kế toán. Cần hoàn thiện chữ ký kiểm soát trước khi ghi sổ."
+        }
+      ],
+      "stage3Transactions": [
+        {
+          "id": "tx-1",
+          "voucherNo": "GBC-99201",
+          "date": "02/12/2026",
+          "partner": "Ông Lê Minh Phát (Chủ sở hữu)",
+          "title": "Nghiệp vụ 1: Chủ sở hữu góp vốn bằng tiền gửi ngân hàng",
+          "description": "Chủ sở hữu chuyển khoản bổ sung vốn điều lệ vào tài khoản ngân hàng của công ty với số tiền 200.000.000 đồng (theo Giấy báo Có GBC-99201).",
+          "amount": 200000000,
+          "amountChoices": [
+            20000000,
+            250000000,
+            200000000
+          ],
+          "correctDebit": "112",
+          "correctCredit": "411",
+          "difficulty": "basic",
+          "hint": "Tiền gửi không kỳ hạn (Tài sản) tăng ghi bên Nợ; Vốn đầu tư của chủ sở hữu (Nguồn vốn) tăng ghi bên Có.",
+          "explanation": "Nợ TK 112 / Có TK 411: 200.000.000đ. Nghiệp vụ làm tăng đồng thời Tài sản (Tiền gửi không kỳ hạn) và Nguồn vốn (Vốn góp chủ sở hữu)."
+        },
+        {
+          "id": "tx-2",
+          "voucherNo": "HDM-00124",
+          "date": "02/12/2026",
+          "partner": "Công ty TNHH Thương mại An Khang",
+          "title": "Nghiệp vụ 2: Mua hàng hóa nhập kho, thanh toán bằng tiền mặt",
+          "description": "Mua một lô hàng hóa trị giá 25.000.000 đồng đã nhập kho đủ và thanh toán ngay cho nhà cung cấp bằng tiền mặt tại quỹ (giả định chưa xét thuế GTGT).",
+          "amount": 25000000,
+          "amountChoices": [
+            35000000,
+            25000000,
+            2500000
+          ],
+          "correctDebit": "156",
+          "correctCredit": "111",
+          "difficulty": "basic",
+          "hint": "Hàng hóa nhập kho tăng (TK 156 ghi Nợ), Tiền mặt tại quỹ giảm (TK 111 ghi Có).",
+          "explanation": "Nợ TK 156 / Có TK 111: 25.000.000đ. Nghiệp vụ làm cơ cấu Tài sản thay đổi: Hàng hóa tăng và Tiền mặt giảm tương ứng.",
+          "assumptionNote": "Giả định thực hành cơ bản: bỏ qua thuế GTGT để tập trung bản chất định khoản."
+        },
+        {
+          "id": "tx-3",
+          "voucherNo": "HDB-00458",
+          "date": "02/12/2026",
+          "partner": "Công ty CP Nội thất Hưng Thịnh",
+          "title": "Nghiệp vụ 3: Bán hàng hóa và thu tiền qua ngân hàng",
+          "description": "Bán lô hàng hóa cho khách hàng với tổng giá bán 60.000.000 đồng, khách hàng đã chuyển khoản thanh toán đủ qua ngân hàng (giả định chưa xét thuế GTGT).",
+          "amount": 60000000,
+          "amountChoices": [
+            60000000,
+            38000000,
+            66000000
+          ],
+          "correctDebit": "112",
+          "correctCredit": "511",
+          "difficulty": "basic",
+          "hint": "Tiền gửi không kỳ hạn tăng (TK 112 ghi Nợ), Doanh thu bán hàng tăng (TK 511 ghi Có).",
+          "explanation": "Nợ TK 112 / Có TK 511: 60.000.000đ. Ghi nhận tăng Tiền gửi không kỳ hạn và tăng Doanh thu bán hàng và cung cấp dịch vụ.",
+          "assumptionNote": "Giả định thực hành cơ bản: chưa tách thuế GTGT đầu ra."
+        },
+        {
+          "id": "tx-4",
+          "voucherNo": "PC-12/25",
+          "date": "02/12/2026",
+          "partner": "Công ty Điện lực Thành phố",
+          "title": "Nghiệp vụ 4: Thanh toán tiền điện văn phòng bằng tiền mặt",
+          "description": "Chi tiền mặt tại quỹ thanh toán hóa đơn tiền điện phục vụ bộ phận quản lý doanh nghiệp với số tiền 4.500.000 đồng (theo Phiếu chi PC-12/25 lập thay thế PC-12/19 và đã duyệt chi hợp lệ).",
+          "amount": 4500000,
+          "amountChoices": [
+            45000000,
+            5400000,
+            4500000
+          ],
+          "correctDebit": "642",
+          "correctCredit": "111",
+          "difficulty": "basic",
+          "hint": "Chi phí quản lý doanh nghiệp phát sinh tăng ghi bên Nợ (TK 642); Tiền mặt giảm ghi bên Có (TK 111).",
+          "explanation": "Nợ TK 642 / Có TK 111: 4.500.000đ. Ghi nhận chi phí quản lý doanh nghiệp tăng và giảm quỹ tiền mặt."
+        },
+        {
+          "id": "tx-5",
+          "voucherNo": "GBC-99218",
+          "date": "02/12/2026",
+          "partner": "Công ty TNHH Hòa Bình",
+          "title": "Nghiệp vụ 5: Khách hàng thanh toán khoản nợ qua ngân hàng",
+          "description": "Nhận Giấy báo Có ngân hàng số tiền 35.000.000 đồng do khách hàng Công ty TNHH Hòa Bình chuyển khoản trả nợ tiền hàng kỳ trước.",
+          "amount": 35000000,
+          "amountChoices": [
+            53000000,
+            35000000,
+            30000000
+          ],
+          "correctDebit": "112",
+          "correctCredit": "131",
+          "difficulty": "basic",
+          "hint": "Tiền gửi không kỳ hạn tăng (TK 112 ghi Nợ); Khoản phải thu khách hàng giảm (TK 131 ghi Có).",
+          "explanation": "Nợ TK 112 / Có TK 131: 35.000.000đ. Đây là nghiệp vụ thu hồi công nợ cũ, không ghi nhận thêm doanh thu 511 mà ghi giảm Phải thu khách hàng 131."
+        },
+        {
+          "id": "tx-6",
+          "voucherNo": "PXK-12/11",
+          "date": "02/12/2026",
+          "partner": "Kho trung tâm Minh Phát",
+          "title": "Nghiệp vụ 6 (Mở rộng): Xuất kho hàng hóa ghi nhận giá vốn",
+          "description": "Xuất kho lô hàng hóa đã bán cho Công ty CP Nội thất Hưng Thịnh với trị giá vốn xuất kho là 38.000.000 đồng.",
+          "amount": 38000000,
+          "amountChoices": [
+            38000000,
+            60000000,
+            28000000
+          ],
+          "correctDebit": "632",
+          "correctCredit": "156",
+          "difficulty": "advanced",
+          "hint": "Giá vốn hàng bán tăng ghi Nợ (TK 632), Hàng hóa trong kho giảm ghi Có (TK 156).",
+          "explanation": "Nợ TK 632 / Có TK 156: 38.000.000đ. Tuân thủ nguyên tắc phù hợp giữa doanh thu và chi phí giá vốn."
+        },
+        {
+          "id": "tx-7",
+          "voucherNo": "GBN-77120",
+          "date": "02/12/2026",
+          "partner": "Công ty TNHH Vật tư Đông Á",
+          "title": "Nghiệp vụ 7 (Mở rộng): Chuyển khoản trả nợ người bán",
+          "description": "Chuyển khoản từ tài khoản ngân hàng thanh toán khoản nợ mua hàng tháng trước cho Công ty TNHH Vật tư Đông Á số tiền 15.000.000 đồng.",
+          "amount": 15000000,
+          "amountChoices": [
+            18000000,
+            51000000,
+            15000000
+          ],
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "difficulty": "advanced",
+          "hint": "Nợ phải trả người bán giảm ghi Nợ (TK 331), Tiền gửi không kỳ hạn giảm ghi Có (TK 112).",
+          "explanation": "Nợ TK 331 / Có TK 112: 15.000.000đ. Làm giảm đồng thời Tài sản (Tiền gửi NH) và Nợ phải trả (Phải trả người bán)."
+        }
+      ],
+      "stage4Tasks": [
+        {
+          "id": "led-1",
+          "voucherNo": "GBC-99201",
+          "date": "02/12/2026",
+          "summary": "Chủ sở hữu góp vốn bổ sung bằng chuyển khoản ngân hàng",
+          "hintText": "Ghi Nợ TK 112 (Tiền gửi NH) / Có TK 411 (Vốn chủ sở hữu) – 200.000.000đ.",
+          "correctDebit": "112",
+          "correctCredit": "411",
+          "correctAmount": 200000000,
+          "explanation": "Đã ghi sổ nghiệp vụ tăng vốn chủ sở hữu bằng tiền gửi ngân hàng."
+        },
+        {
+          "id": "led-2",
+          "voucherNo": "HDM-00124",
+          "date": "02/12/2026",
+          "summary": "Mua hàng hóa nhập kho thanh toán ngay bằng tiền mặt",
+          "hintText": "Ghi Nợ TK 156 (Hàng hóa) / Có TK 111 (Tiền mặt) – 25.000.000đ.",
+          "correctDebit": "156",
+          "correctCredit": "111",
+          "correctAmount": 25000000,
+          "explanation": "Đã ghi sổ nghiệp vụ nhập kho hàng hóa thanh toán bằng tiền mặt."
+        },
+        {
+          "id": "led-3",
+          "voucherNo": "HDB-00458",
+          "date": "02/12/2026",
+          "summary": "Bán hàng hóa cho CP Hưng Thịnh thu tiền qua ngân hàng",
+          "hintText": "Ghi Nợ TK 112 (Tiền gửi NH) / Có TK 511 (Doanh thu bán hàng) – 60.000.000đ.",
+          "correctDebit": "112",
+          "correctCredit": "511",
+          "correctAmount": 60000000,
+          "explanation": "Đã ghi sổ doanh thu bán hàng thu tiền ngay qua ngân hàng."
+        },
+        {
+          "id": "led-4",
+          "voucherNo": "PC-12/25",
+          "date": "02/12/2026",
+          "summary": "Chi tiền mặt thanh toán tiền điện bộ phận quản lý doanh nghiệp",
+          "hintText": "Ghi Nợ TK 642 (Chi phí QLDN) / Có TK 111 (Tiền mặt) – 4.500.000đ.",
+          "correctDebit": "642",
+          "correctCredit": "111",
+          "correctAmount": 4500000,
+          "explanation": "Đã ghi sổ chi phí tiền điện quản lý doanh nghiệp bằng tiền mặt."
+        },
+        {
+          "id": "led-5",
+          "voucherNo": "GBC-99218",
+          "date": "02/12/2026",
+          "summary": "Khách hàng Công ty TNHH Hòa Bình chuyển khoản trả nợ",
+          "hintText": "Ghi Nợ TK 112 (Tiền gửi NH) / Có TK 131 (Phải thu KH) – 35.000.000đ.",
+          "correctDebit": "112",
+          "correctCredit": "131",
+          "correctAmount": 35000000,
+          "explanation": "Đã ghi sổ thu hồi công nợ khách hàng qua chuyển khoản."
+        }
+      ],
+      "stage5Cases": [
+        {
+          "id": "rec-1",
+          "title": "Tình huống 1: Đối chiếu Quỹ tiền mặt (TK 111) cuối ngày",
+          "context": "Cuối ngày 02/12/2026, kiểm kê thực tế tại két sắt của thủ quỹ thấy số dư tiền mặt thấp hơn số dư trên Sổ kế toán TK 111.",
+          "accountLabel": "TK 111 – Tiền mặt",
+          "ledgerBalance": 70500000,
+          "voucherTotal": 68500000,
+          "externalBalance": 68500000,
+          "externalSourceLabel": "Biên bản kiểm kê quỹ thực tế",
+          "comparisonRows": [
+            {
+              "label": "Số dư đầu ngày",
+              "ledgerValue": "100.000.000đ",
+              "externalValue": "100.000.000đ"
+            },
+            {
+              "label": "Chi mua hàng hóa (HDM-00124)",
+              "ledgerValue": "-25.000.000đ",
+              "externalValue": "-25.000.000đ"
+            },
+            {
+              "label": "Chi tiền điện văn phòng (PC-12/25)",
+              "ledgerValue": "-4.500.000đ",
+              "externalValue": "-4.500.000đ"
+            },
+            {
+              "label": "Phiếu chi mua văn phòng phẩm (PC-12/28 – đã ký duyệt & chi quỹ)",
+              "ledgerValue": "Chưa ghi sổ (0đ)",
+              "externalValue": "-2.000.000đ",
+              "note": "Thủ quỹ đã chi tiền theo phiếu duyệt"
+            },
+            {
+              "label": "Số dư cuối ngày",
+              "ledgerValue": "70.500.000đ",
+              "externalValue": "68.500.000đ"
+            }
+          ],
+          "correctDifference": 2000000,
+          "causeOptions": [
+            "Thủ quỹ làm thất thoát tiền mặt 2.000.000đ không rõ nguyên nhân",
+            "Ghi trùng Phiếu chi tiền điện 4.500.000đ hai lần",
+            "Bỏ sót chưa ghi sổ Phiếu chi PC-12/28 mua văn phòng phẩm 2.000.000đ"
+          ],
+          "correctCause": "Bỏ sót chưa ghi sổ Phiếu chi PC-12/28 mua văn phòng phẩm 2.000.000đ",
+          "resolutionOptions": [
+            "Giữ nguyên số liệu trên sổ kế toán, không cần điều chỉnh",
+            "Ghi bổ sung bút toán Nợ TK 642 / Có TK 111: 2.000.000đ theo phiếu PC-12/28",
+            "Yêu cầu thủ quỹ nộp bù 2.000.000đ tiền cá nhân vào két"
+          ],
+          "correctResolution": "Ghi bổ sung bút toán Nợ TK 642 / Có TK 111: 2.000.000đ theo phiếu PC-12/28",
+          "hint": "Lấy Số dư Sổ kế toán (70.500.000đ) trừ Số dư Quỹ thực tế (68.500.000đ) và xem dòng có ghi chú chưa ghi sổ.",
+          "explanation": "Chênh lệch 2.000.000đ phát sinh do kế toán bỏ sót chưa hạch toán Phiếu chi hợp lệ PC-12/28. Phương án chuẩn là ghi bổ sung bút toán Nợ 642 / Có 111: 2.000.000đ để sổ khớp quỹ."
+        },
+        {
+          "id": "rec-2",
+          "title": "Tình huống 2: Đối chiếu Sổ phụ Ngân hàng (TK 112)",
+          "context": "Khi tải sao kê cuối ngày từ Ngân hàng ACB, số dư thực tế tại ngân hàng thấp hơn số dư trên Sổ chi tiết TK 112.",
+          "accountLabel": "TK 112 – Tiền gửi không kỳ hạn",
+          "ledgerBalance": 345000000,
+          "voucherTotal": 344450000,
+          "externalBalance": 344450000,
+          "externalSourceLabel": "Sổ phụ Ngân hàng ACB",
+          "comparisonRows": [
+            {
+              "label": "Số dư đầu ngày",
+              "ledgerValue": "50.000.000đ",
+              "externalValue": "50.000.000đ"
+            },
+            {
+              "label": "Nhận vốn góp + Doanh thu + Thu nợ KH",
+              "ledgerValue": "+295.000.000đ",
+              "externalValue": "+295.000.000đ"
+            },
+            {
+              "label": "Phí dịch vụ quản lý tài khoản & chuyển tiền định kỳ (GBN-PHÍ)",
+              "ledgerValue": "Chưa hạch toán (0đ)",
+              "externalValue": "-550.000đ",
+              "note": "Ngân hàng tự động trích thu phí"
+            },
+            {
+              "label": "Số dư cuối ngày",
+              "ledgerValue": "345.000.000đ",
+              "externalValue": "344.450.000đ"
+            }
+          ],
+          "correctDifference": 550000,
+          "causeOptions": [
+            "Ngân hàng tính nhầm số dư đầu ngày",
+            "Ngân hàng tự động trừ phí dịch vụ 550.000đ nhưng kế toán chưa ghi nhận",
+            "Khách hàng Hưng Thịnh chuyển thiếu 550.000đ tiền hàng"
+          ],
+          "correctCause": "Ngân hàng tự động trừ phí dịch vụ 550.000đ nhưng kế toán chưa ghi nhận",
+          "resolutionOptions": [
+            "Căn cứ Giấy báo Nợ phí ngân hàng, ghi bổ sung Nợ TK 642 / Có TK 112: 550.000đ",
+            "Gọi khách hàng yêu cầu chuyển bù 550.000đ",
+            "Xóa bớt doanh thu bán hàng 550.000đ"
+          ],
+          "correctResolution": "Căn cứ Giấy báo Nợ phí ngân hàng, ghi bổ sung Nợ TK 642 / Có TK 112: 550.000đ",
+          "hint": "Tính 345.000.000đ - 344.450.000đ và kiểm tra dòng phí dịch vụ ngân hàng tự động trích.",
+          "explanation": "Khoản chênh lệch 550.000đ là phí dịch vụ ngân hàng tự động khấu trừ. Kế toán căn cứ sổ phụ/giấy báo Nợ ghi Nợ TK 642 / Có TK 112: 550.000đ."
+        },
+        {
+          "id": "rec-3",
+          "title": "Tình huống 3: Đối chiếu Công nợ phải thu (TK 131) – Lỗi đảo chữ số",
+          "context": "Khách hàng Công ty TNHH Hòa Bình gửi biên bản xác nhận công nợ cuối ngày và báo số nợ còn lại trên sổ công ty ta cao hơn thực tế.",
+          "accountLabel": "TK 131 – Phải thu khách hàng Hòa Bình",
+          "ledgerBalance": 23000000,
+          "voucherTotal": 5000000,
+          "externalBalance": 5000000,
+          "externalSourceLabel": "Biên bản đối chiếu công nợ khách hàng",
+          "comparisonRows": [
+            {
+              "label": "Công nợ đầu ngày khách hàng Hòa Bình",
+              "ledgerValue": "40.000.000đ",
+              "externalValue": "40.000.000đ"
+            },
+            {
+              "label": "Thanh toán qua ngân hàng (GBC-99218 – thực tế 35.000.000đ)",
+              "ledgerValue": "Nhập nhầm -17.000.000đ",
+              "externalValue": "-35.000.000đ",
+              "note": "Chênh lệch nhập liệu trên sổ chi tiết TK 131"
+            },
+            {
+              "label": "Công nợ còn phải thu cuối ngày",
+              "ledgerValue": "23.000.000đ",
+              "externalValue": "5.000.000đ"
+            }
+          ],
+          "correctDifference": 18000000,
+          "causeOptions": [
+            "Ghi sổ chi tiết TK 131 thiếu 18.000.000đ so với Giấy báo Có 35.000.000đ",
+            "Khách hàng chưa chuyển khoản thanh toán",
+            "Kế toán ghi thừa doanh thu bán hàng 18.000.000đ"
+          ],
+          "correctCause": "Ghi sổ chi tiết TK 131 thiếu 18.000.000đ so với Giấy báo Có 35.000.000đ",
+          "resolutionOptions": [
+            "Tẩy xóa trực tiếp số 17.000.000đ trên sổ bằng bút xóa",
+            "Yêu cầu khách hàng chuyển thêm 18.000.000đ",
+            "Lập bút toán ghi bổ sung phần chênh lệch thiếu 18.000.000đ theo chứng từ GBC-99218"
+          ],
+          "correctResolution": "Lập bút toán ghi bổ sung phần chênh lệch thiếu 18.000.000đ theo chứng từ GBC-99218",
+          "hint": "So sánh số còn phải thu: 23.000.000đ - 5.000.000đ = 18.000.000đ. Nhớ nguyên tắc sửa sổ kế toán: ghi bổ sung khi ghi thiếu số tiền!",
+          "explanation": "Khi ghi thiếu số tiền so với chứng từ gốc (ghi 17tr thay vì 35tr, thiếu 18tr), phương pháp sửa sổ kế toán chuẩn là phương pháp ghi bổ sung đúng phần chênh lệch 18.000.000đ."
+        }
+      ],
+      "stage6Metrics": [
+        {
+          "id": "rep-1",
+          "label": "Tổng phát sinh tăng Tiền gửi không kỳ hạn (TK 112) trong ngày",
+          "formulaHint": "Góp vốn (200tr) + Bán hàng thu CK (60tr) + Thu nợ KH (35tr)",
+          "options": [
+            295000000,
+            260000000,
+            345000000
+          ],
+          "correctValue": 295000000,
+          "explanation": "Tổng thu qua ngân hàng trong ngày = 200.000.000 + 60.000.000 + 35.000.000 = 295.000.000đ."
+        },
+        {
+          "id": "rep-2",
+          "label": "Tổng phát sinh giảm Tiền mặt (TK 111) sau khi đối chiếu đủ",
+          "formulaHint": "Mua hàng hóa (25tr) + Tiền điện (4,5tr) + Bổ sung VPP PC-12/28 (2tr)",
+          "options": [
+            29500000,
+            31500000,
+            25000000
+          ],
+          "correctValue": 31500000,
+          "explanation": "Tổng chi tiền mặt trong ngày sau đối chiếu = 25.000.000 + 4.500.000 + 2.000.000 = 31.500.000đ."
+        },
+        {
+          "id": "rep-3",
+          "label": "Doanh thu bán hàng ghi nhận trong ngày (TK 511)",
+          "formulaHint": "Chỉ tính nghiệp vụ bán hàng hóa, không cộng vốn góp hay thu nợ cũ",
+          "options": [
+            60000000,
+            95000000,
+            260000000
+          ],
+          "correctValue": 60000000,
+          "explanation": "Chỉ có Hóa đơn HDB-00458 (60.000.000đ) là doanh thu bán hàng; góp vốn (411) và thu nợ (131) không phải doanh thu."
+        },
+        {
+          "id": "rep-4",
+          "label": "Tổng số dư Tiền (Tiền mặt + Tiền gửi NH) cuối ngày sau đối chiếu",
+          "formulaHint": "Số dư quỹ thực tế (68.500.000đ) + Số dư ngân hàng sau phí (344.450.000đ)",
+          "options": [
+            412950000,
+            415500000,
+            344450000
+          ],
+          "correctValue": 412950000,
+          "explanation": "Tổng tiền cuối ngày = 68.500.000đ (TK 111) + 344.450.000đ (TK 112) = 412.950.000đ."
+        }
+      ],
+      "stage6Questions": [
+        {
+          "id": "def-1",
+          "question": "Kế toán trưởng hỏi: \"Hôm nay khách hàng Hòa Bình chuyển khoản 35.000.000đ trả nợ cũ. Tại sao em không cộng khoản này vào Doanh thu bán hàng trong ngày?\"",
+          "contextNote": "Câu hỏi kiểm tra nguyên tắc ghi nhận doanh thu & phân biệt dòng tiền",
+          "options": [
+            "Vì khách hàng thanh toán qua ngân hàng nên không được tính vào doanh thu.",
+            "Vì khoản tiền dưới 50 triệu đồng không cần ghi nhận vào báo cáo.",
+            "Vì doanh thu đã được ghi nhận ở kỳ bán hàng trước; lần chuyển khoản này chỉ làm tăng Tiền gửi NH (112) và giảm Phải thu khách hàng (131)."
+          ],
+          "correctIndex": 2,
+          "hint": "Nhớ nguyên tắc cơ sở dồn tích: doanh thu ghi nhận khi chuyển giao hàng hóa, không phải khi thu nợ cũ.",
+          "explanation": "Theo nguyên tắc cơ sở dồn tích, doanh thu đã ghi nhận khi xuất bán trước đó. Khi thu nợ chỉ chuyển đổi tài sản từ Phải thu (131) sang Tiền gửi không kỳ hạn (112)."
+        },
+        {
+          "id": "def-2",
+          "question": "Kế toán trưởng hỏi: \"Khi phát hiện Phiếu chi PC-12/19 thiếu chữ ký duyệt hoặc số tiền bằng số lệch với số tiền bằng chữ, em xử lý thế nào để đảm bảo đạo đức và kỷ luật nghề nghiệp?\"",
+          "contextNote": "Câu hỏi kiểm tra kiểm soát nội bộ & trách nhiệm nghề nghiệp kế toán",
+          "options": [
+            "Cứ ghi sổ trước rồi cuối tháng nhờ Kế toán trưởng ký bù sau.",
+            "Tạm dừng hạch toán, lập thông báo phản hồi yêu cầu bổ sung chữ ký hoặc lập lại chứng từ hợp lệ rồi mới ghi sổ.",
+            "Tự sửa nhanh chữ viết trên phiếu chi để kịp tiến độ khóa sổ cuối ngày."
+          ],
+          "correctIndex": 1,
+          "hint": "Kế toán viên tuyệt đối không tự tẩy sửa chứng từ tiền tệ và không ghi sổ khi chưa đủ tính hợp pháp, hợp lệ.",
+          "explanation": "Tính trung thực, cẩn trọng và tuân thủ chứng từ hợp lệ là nguyên tắc cốt lõi của nghề kế toán. Phải dừng ghi sổ và hoàn thiện chứng từ đúng quy định trước khi hạch toán."
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Ngày 2",
+      "workDate": "09/12/2026",
+      "topic": "Thuế GTGT và hóa đơn điện tử",
+      "stage1QuestionCount": 8,
+      "stage3QuestionCount": 10,
+      "stage5QuestionCount": 3,
+      "stage1Docs": [
+        {
+          "id": "doc-1",
+          "voucherNo": "HĐ-0001520",
+          "date": "09/12/2026",
+          "title": "Hóa đơn giá trị gia tăng (đầu vào)",
+          "issuer": "Công ty TNHH Nội thất Thành Đạt (MST: 0314209871)",
+          "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "description": "Mua 10 bộ bàn làm việc văn phòng nhập kho, thanh toán chuyển khoản trả sau 15 ngày. Giá chưa thuế: 25.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 2.000.000đ; Tổng tiền thanh toán: 27.000.000đ.",
+          "amount": 27000000,
+          "amountInWords": "Hai mươi bảy triệu đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Công ty TNHH Nội thất Thành Đạt",
+            "Người mua: Lê Minh Tuấn"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Mua hàng hóa nhập kho chưa thanh toán có thuế GTGT 8% được khấu trừ",
+            "Mua TSCĐ hữu hình trả tiền mặt ngay",
+            "Trả nợ người bán bằng tiền gửi không kỳ hạn"
+          ],
+          "correctRelatedTransaction": "Mua hàng hóa nhập kho chưa thanh toán có thuế GTGT 8% được khấu trừ",
+          "isCompleteAndValid": true,
+          "hint": "Kiểm tra đầy đủ thông tin người mua, người bán, chữ ký số, thuế suất áp dụng ngày 09/12/2026 và điều kiện thanh toán trả chậm.",
+          "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn mua hàng và dùng để hạch toán mua hàng hóa nhập kho chưa thanh toán (tách riêng giá trị hàng và thuế GTGT đầu vào 8%). Căn cứ: Nghị quyết 204/2025/QH15, Nghị định 174/2025/NĐ-CP (bàn làm việc văn phòng được giảm thuế GTGT xuống 8% đến hết 31/12/2026), Nghị định 181/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP (hàng mua trả chậm chưa đến hạn thanh toán được tạm kê khai khấu trừ). Các phương án khác sai vì đây là hàng hóa mua về bán lại (không phải TSCĐ) và chưa trả tiền."
+        },
+        {
+          "id": "doc-2",
+          "voucherNo": "HĐ-0000412",
+          "date": "09/12/2026",
+          "title": "Hóa đơn giá trị gia tăng (đầu ra)",
+          "issuer": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "receiver": "Công ty TNHH Hòa An (MST: 0316091124)",
+          "description": "Bán 15 ghế xoay văn phòng, khách hàng chưa thanh toán. Giá chưa thuế: 30.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 2.400.000đ; Tổng tiền thanh toán: 32.400.000đ.",
+          "amount": 32400000,
+          "amountInWords": "Ba mươi hai triệu bốn trăm nghìn đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Công ty TNHH Minh Phát",
+            "Người mua: Trần Quốc Bảo"
+          ],
+          "correctGroup": "Hóa đơn bán hàng",
+          "relatedTransactionOptions": [
+            "Mua hàng hóa chưa thanh toán cho nhà cung cấp",
+            "Bán hàng hóa chưa thu tiền phát sinh doanh thu và thuế GTGT đầu ra 8%",
+            "Thu nợ khách hàng bằng tiền gửi không kỳ hạn"
+          ],
+          "correctRelatedTransaction": "Bán hàng hóa chưa thu tiền phát sinh doanh thu và thuế GTGT đầu ra 8%",
+          "isCompleteAndValid": true,
+          "hint": "Xem ai là đơn vị phát hành hóa đơn và trạng thái thanh toán của khách hàng.",
+          "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn bán hàng, phản ánh nghiệp vụ bán 15 ghế xoay văn phòng chưa thu tiền kèm thuế GTGT đầu ra 8%. Căn cứ: Nghị định 123/2020/NĐ-CP, Nghị định 70/2025/NĐ-CP về hóa đơn điện tử và Nghị định 174/2025/NĐ-CP (áp dụng thuế suất 8% đến hết 31/12/2026). Phương án thu nợ sai vì đây là giao dịch bán hàng mới phát sinh công nợ; phương án mua hàng sai vì Minh Phát là bên bán."
+        },
+        {
+          "id": "doc-3",
+          "voucherNo": "PC-12/09-01",
+          "date": "09/12/2026",
+          "title": "Phiếu chi",
+          "issuer": "Công ty TNHH Minh Phát",
+          "receiver": "Nguyễn Văn Hùng – Nhân viên kinh doanh",
+          "description": "Chi tạm ứng tiền mặt đi công tác tỉnh Đồng Tháp theo giấy đề nghị tạm ứng ngày 09/12/2026.",
+          "amount": 4000000,
+          "amountInWords": "Bốn triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu: Phạm Thu Hà",
+            "Kế toán trưởng: …………",
+            "Giám đốc: Võ Hoàng Nam",
+            "Thủ quỹ: Đặng Thị Mai",
+            "Người nhận tiền: Nguyễn Văn Hùng"
+          ],
+          "correctGroup": "Phiếu chi",
+          "relatedTransactionOptions": [
+            "Chi trả lương cho nhân viên kinh doanh",
+            "Thanh toán nợ cho nhà cung cấp bằng tiền mặt",
+            "Chi tiền mặt tạm ứng công tác cho nhân viên"
+          ],
+          "correctRelatedTransaction": "Chi tiền mặt tạm ứng công tác cho nhân viên",
+          "isCompleteAndValid": false,
+          "defectNote": "Thiếu chữ ký Kế toán trưởng trên chứng từ chi tiền.",
+          "hint": "Đối chiếu đủ các chức danh ký duyệt bắt buộc trên phiếu chi tiền mặt trước khi thực hiện chi và ghi sổ.",
+          "explanation": "Chứng từ thuộc nhóm Chứng từ tiền mặt nhưng KHÔNG hợp lệ do thiếu chữ ký Kế toán trưởng, nên không được ghi sổ kế toán cho đến khi bổ sung đầy đủ. Căn cứ: Điều 19 Luật Kế toán 88/2015/QH13 và Điều 10 Thông tư 99/2025/TT-BTC (chứng từ chi tiền phải có chữ ký của người có thẩm quyền duyệt chi và kế toán trưởng trước khi thực hiện). Hai phương án nghiệp vụ kia sai vì nội dung ghi rõ chi tạm ứng đi công tác."
+        },
+        {
+          "id": "doc-4",
+          "voucherNo": "HĐ-0008831",
+          "date": "09/12/2026",
+          "title": "Hóa đơn giá trị gia tăng (dịch vụ)",
+          "issuer": "Tổng công ty Viễn thông Bắc Nam (MST: 0100686209)",
+          "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "description": "Cước dịch vụ internet cáp quang và điện thoại cố định văn phòng tháng 12/2026, đã thanh toán qua UNC-12/09-01. Giá chưa thuế: 3.000.000đ; Thuế suất GTGT: 10%; Tiền thuế GTGT: 300.000đ; Tổng tiền thanh toán: 3.300.000đ.",
+          "amount": 3300000,
+          "amountInWords": "Ba triệu ba trăm nghìn đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Tổng công ty Viễn thông Bắc Nam",
+            "Người mua: Không bắt buộc chữ ký theo quy định HĐĐT dịch vụ viễn thông"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Mua hàng hóa nhập kho trả bằng tiền mặt",
+            "Chi phí quản lý doanh nghiệp dịch vụ viễn thông trả chuyển khoản có thuế GTGT 10%",
+            "Nộp thuế GTGT vào ngân sách nhà nước"
+          ],
+          "correctRelatedTransaction": "Chi phí quản lý doanh nghiệp dịch vụ viễn thông trả chuyển khoản có thuế GTGT 10%",
+          "isCompleteAndValid": true,
+          "hint": "Lưu ý dịch vụ viễn thông có thuộc diện giảm thuế GTGT 8% trong năm 2026 hay không.",
+          "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn chi phí dịch vụ; dịch vụ viễn thông áp dụng thuế suất 10% là chính xác. Căn cứ: Phụ lục I Nghị định 174/2025/NĐ-CP (dịch vụ viễn thông thuộc danh mục không được giảm thuế GTGT, giữ nguyên mức 10%) và Điều 14 Luật Thuế GTGT 48/2024/QH15. Hai phương án khác sai vì đây là chi phí dịch vụ dùng cho bộ phận quản lý, không phải hàng hóa hay nộp thuế."
+        },
+        {
+          "id": "doc-5",
+          "voucherNo": "GBC-12/09-01",
+          "date": "09/12/2026",
+          "title": "Giấy báo Có ngân hàng",
+          "issuer": "Ngân hàng TMCP Ngoại thương – Chi nhánh An Giang",
+          "receiver": "Công ty TNHH Minh Phát (TK: 0151000889922)",
+          "description": "Công ty TNHH Hòa An chuyển khoản thanh toán một phần công nợ mua hàng kỳ trước.",
+          "amount": 40000000,
+          "amountInWords": "Bốn mươi triệu đồng chẵn",
+          "signatures": [
+            "Giao dịch viên: Nguyễn Thị Lan",
+            "Kiểm soát viên: Trịnh Công Sơn"
+          ],
+          "correctGroup": "Giấy báo Có ngân hàng",
+          "relatedTransactionOptions": [
+            "Thu nợ khách hàng bằng tiền gửi không kỳ hạn",
+            "Chuyển khoản trả nợ cho nhà cung cấp",
+            "Ghi nhận doanh thu bán hàng thu ngay qua ngân hàng"
+          ],
+          "correctRelatedTransaction": "Thu nợ khách hàng bằng tiền gửi không kỳ hạn",
+          "isCompleteAndValid": true,
+          "hint": "Giấy báo Có phản ánh tiền tăng hay giảm trong tài khoản ngân hàng và nội dung là bán mới hay thu nợ cũ?",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Chứng từ ngân hàng, phản ánh nghiệp vụ thu nợ khách hàng qua tiền gửi không kỳ hạn (không phát sinh thêm thuế GTGT). Căn cứ: Phụ lục I và Phụ lục II Thông tư 99/2025/TT-BTC (TK 112 – Tiền gửi không kỳ hạn). Phương án ghi doanh thu sai vì đây là thu hồi công nợ kỳ trước; phương án trả nợ sai vì Giấy báo Có là tiền vào."
+        },
+        {
+          "id": "doc-6",
+          "voucherNo": "GBN-12/09-02",
+          "date": "09/12/2026",
+          "title": "Giấy báo Nợ ngân hàng (kèm UNC-12/09-02)",
+          "issuer": "Công ty TNHH Minh Phát (TK: 0151000889922)",
+          "receiver": "Công ty CP Văn phòng phẩm Sao Mai (TK: 0151000774411)",
+          "description": "Chuyển khoản thanh toán tiền hàng còn nợ theo hợp đồng cung cấp văn phòng phẩm.",
+          "amount": 20000000,
+          "amountInWords": "Hai mươi triệu đồng chẵn",
+          "signatures": [
+            "Chủ tài khoản: Võ Hoàng Nam",
+            "Kế toán trưởng: Trần Thị Bích Ngọc",
+            "Ngân hàng xác nhận: Đã hạch toán 09/12/2026"
+          ],
+          "correctGroup": "Giấy báo Nợ ngân hàng",
+          "relatedTransactionOptions": [
+            "Thu tiền khách hàng trả nợ qua ngân hàng",
+            "Rút tiền gửi ngân hàng về nhập quỹ tiền mặt",
+            "Chuyển khoản trả nợ cho người bán"
+          ],
+          "correctRelatedTransaction": "Chuyển khoản trả nợ cho người bán",
+          "isCompleteAndValid": true,
+          "hint": "Xác định bên chi tiền và bên thụ hưởng trên Ủy nhiệm chi.",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Chứng từ ngân hàng, đủ chữ ký chủ tài khoản, kế toán trưởng và xác nhận của ngân hàng, phản ánh nghiệp vụ chuyển khoản trả nợ người bán. Căn cứ: Điều 16, Điều 19 Luật Kế toán 88/2015/QH13 và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì tiền đi từ tài khoản Minh Phát sang tài khoản nhà cung cấp."
+        },
+        {
+          "id": "doc-7",
+          "voucherNo": "HĐ-0000918",
+          "date": "09/12/2026",
+          "title": "Hóa đơn GTGT đầu vào kèm Phiếu chi PC-12/09-02",
+          "issuer": "Công ty CP Văn phòng phẩm Sao Mai (MST: 0312987654)",
+          "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "description": "Mua 20 thùng giấy in A4 nhập kho, hình thức thanh toán: Tiền mặt (đã chi theo PC-12/09-02). Giá chưa thuế: 5.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 400.000đ; Tổng tiền thanh toán: 5.400.000đ.",
+          "amount": 5400000,
+          "amountInWords": "Năm triệu bốn trăm nghìn đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Công ty CP Văn phòng phẩm Sao Mai",
+            "Giám đốc: Võ Hoàng Nam",
+            "Kế toán trưởng: Trần Thị Bích Ngọc",
+            "Thủ quỹ: Đặng Thị Mai"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Mua hàng hóa trả tiền mặt được khấu trừ toàn bộ thuế GTGT đầu vào",
+            "Mua hàng hóa trả tiền mặt từ 5 triệu đồng trở lên – không đủ điều kiện khấu trừ thuế GTGT",
+            "Chi phí quảng cáo bán hàng trả qua ngân hàng"
+          ],
+          "correctRelatedTransaction": "Mua hàng hóa trả tiền mặt từ 5 triệu đồng trở lên – không đủ điều kiện khấu trừ thuế GTGT",
+          "isCompleteAndValid": true,
+          "hint": "So sánh tổng giá trị thanh toán đã gồm thuế GTGT với ngưỡng bắt buộc thanh toán không dùng tiền mặt hiện hành năm 2026.",
+          "explanation": "Hóa đơn hợp lệ về hình thức chứng từ (đủ chữ ký, thông tin) thuộc nhóm Hóa đơn mua hàng để ghi sổ giá gốc hàng hóa (Nợ TK 156 / Có TK 111: 5.400.000đ), nhưng KHÔNG đủ điều kiện khấu trừ 400.000đ thuế GTGT đầu vào và không được tính chi phí được trừ TNDN do tổng thanh toán từ 5 triệu đồng trở lên trả bằng tiền mặt. Căn cứ: Khoản 2 Điều 14 Luật Thuế GTGT 48/2024/QH15, Điều 26 Nghị định 181/2025/NĐ-CP, Điều 9 Nghị định 320/2025/NĐ-CP và Thông tư 20/2026/TT-BTC. Phương án được khấu trừ sai do áp dụng nhầm ngưỡng 20 triệu cũ."
+        },
+        {
+          "id": "doc-8",
+          "voucherNo": "GBN-12/09-03",
+          "date": "09/12/2026",
+          "title": "Giấy báo Nợ ngân hàng (Nộp thuế GTGT vào NSNN)",
+          "issuer": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "receiver": "Kho bạc Nhà nước khu vực – Thuế GTGT hàng sản xuất kinh doanh trong nước",
+          "description": "Nộp thuế GTGT còn phải nộp của kỳ trước vào ngân sách nhà nước bằng chuyển khoản từ tài khoản ngân hàng.",
+          "amount": 10000000,
+          "amountInWords": "Mười triệu đồng chẵn",
+          "signatures": [
+            "Chủ tài khoản (Chữ ký số): Võ Hoàng Nam",
+            "Xác nhận ngân hàng trích nợ: 09/12/2026"
+          ],
+          "correctGroup": "Giấy báo Nợ ngân hàng",
+          "relatedTransactionOptions": [
+            "Nộp thuế GTGT phải nộp vào ngân sách nhà nước bằng chuyển khoản",
+            "Chi nộp phạt vi phạm hành chính về thuế",
+            "Kết chuyển khấu trừ thuế GTGT đầu vào cuối quý"
+          ],
+          "correctRelatedTransaction": "Nộp thuế GTGT phải nộp vào ngân sách nhà nước bằng chuyển khoản",
+          "isCompleteAndValid": true,
+          "hint": "Đọc kỹ nội dung nộp ngân sách và phương thức trích nợ từ ngân hàng.",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Chứng từ thuế và ngân sách, phản ánh nghiệp vụ nộp thuế GTGT phải nộp qua tiền gửi không kỳ hạn. Căn cứ: Phụ lục I và Phụ lục II Thông tư 99/2025/TT-BTC (TK 33311 – Thuế GTGT đầu ra; TK 112 – Tiền gửi không kỳ hạn). Hai phương án khác sai vì đây là nộp tiền thuế đã phát sinh từ kỳ trước, không phải kết chuyển khấu trừ hay tiền phạt."
+        }
+      ],
+      "stage2Cases": [
+        {
+          "id": "s2-1",
+          "voucherNo": "PC-12/09-03",
+          "voucherType": "Phiếu chi tiền mặt",
+          "date": "09/12/2026",
+          "partnerName": "Cửa hàng Tạp hóa Minh Tâm",
+          "partnerTaxCode": "0318001122",
+          "description": "Chi tiền mặt mua nước uống văn phòng (kèm hóa đơn bán lẻ hợp lệ dưới 5 triệu đồng).",
+          "amountNumber": 3240000,
+          "amountText": "Ba triệu bốn trăm hai mươi nghìn đồng chẵn",
+          "preparedBy": "Phạm Thu Hà",
+          "chiefAccountantSign": "Trần Thị Bích Ngọc",
+          "directorSign": "…………",
+          "isValid": false,
+          "errorTypeOptions": [
+            "Chứng từ hợp lệ, không có sai sót",
+            "Sai lệch số tiền bằng số và bằng chữ, đồng thời thiếu chữ ký Giám đốc",
+            "Vi phạm ngưỡng thanh toán không dùng tiền mặt từ 5 triệu đồng",
+            "Áp dụng sai thuế suất thuế GTGT"
+          ],
+          "correctErrorType": "Sai lệch số tiền bằng số và bằng chữ, đồng thời thiếu chữ ký Giám đốc",
+          "actionOptions": [
+            "Tẩy xóa chữ sai trên phiếu chi rồi ghi sổ ngay",
+            "Không chi tiền và không ghi sổ; lập lại phiếu chi đúng số tiền và trình đủ chữ ký theo quy định",
+            "Vẫn ghi sổ theo số tiền bằng số 3.240.000đ và bổ sung chữ ký vào cuối tháng"
+          ],
+          "correctAction": "Không chi tiền và không ghi sổ; lập lại phiếu chi đúng số tiền và trình đủ chữ ký theo quy định",
+          "hint": "Đối chiếu thật kỹ từng chữ số của số tiền bằng số với phần viết bằng chữ và kiểm tra các ô chữ ký duyệt chi.",
+          "explanation": "Phiếu chi KHÔNG hợp lệ do số tiền bằng số (3.240.000đ) lệch với bằng chữ (3.420.000đ) và thiếu chữ ký Giám đốc, nên phải lập lại phiếu chi mới và trình ký đủ trước khi chi và ghi sổ. Căn cứ: Điều 16 và Điều 19 Luật Kế toán 88/2015/QH13 (cấm tẩy xóa chứng từ; chứng từ chi tiền phải có đủ chữ ký người duyệt chi và kế toán trưởng trước khi thực hiện). Phương án tẩy xóa vi phạm nguyên tắc lập chứng từ; phương án ghi sổ trước sai vì chứng từ chưa hợp lệ không được làm căn cứ ghi sổ."
+        },
+        {
+          "id": "s2-2",
+          "voucherNo": "HĐ-0002105",
+          "voucherType": "Hóa đơn GTGT điện tử (đầu vào)",
+          "date": "09/12/2026",
+          "partnerName": "Công ty CP Kim khí Việt Hưng",
+          "partnerTaxCode": "0315482919 (MST người mua ghi trên hóa đơn)",
+          "description": "Mua 05 tủ hồ sơ văn phòng bằng thép (sản phẩm từ kim loại). Giá chưa thuế: 15.000.000đ; Thuế suất GTGT ghi trên hóa đơn: 8%; Tiền thuế GTGT: 1.200.000đ; Tổng thanh toán: 16.200.000đ (chuyển khoản).",
+          "amountNumber": 16200000,
+          "amountText": "Mười sáu triệu hai trăm nghìn đồng chẵn",
+          "preparedBy": "Chữ ký số Công ty CP Kim khí Việt Hưng",
+          "chiefAccountantSign": "Không áp dụng",
+          "directorSign": "Không áp dụng",
+          "isValid": false,
+          "errorTypeOptions": [
+            "Hóa đơn hợp lệ, đủ điều kiện khấu trừ",
+            "Chỉ sai địa chỉ người mua, không ảnh hưởng thuế",
+            "Sai mã số thuế người mua và áp sai thuế suất GTGT (sản phẩm kim loại chịu 10%, không giảm 8%)",
+            "Thiếu chữ ký người mua trên hóa đơn điện tử"
+          ],
+          "correctErrorType": "Sai mã số thuế người mua và áp sai thuế suất GTGT (sản phẩm kim loại chịu 10%, không giảm 8%)",
+          "actionOptions": [
+            "Chưa hạch toán khấu trừ; lập văn bản thỏa thuận và yêu cầu người bán lập hóa đơn điều chỉnh hoặc thay thế đúng MST và thuế suất 10%",
+            "Gửi thông báo Mẫu 04/SS-HĐĐT cho cơ quan thuế mà không cần lập lại hóa đơn",
+            "Tự hạch toán khấu trừ theo mức 8% rồi cuối năm tự điều chỉnh tờ khai"
+          ],
+          "correctAction": "Chưa hạch toán khấu trừ; lập văn bản thỏa thuận và yêu cầu người bán lập hóa đơn điều chỉnh hoặc thay thế đúng MST và thuế suất 10%",
+          "hint": "Kiểm tra MST của Công ty TNHH Minh Phát (0315482910) và xem sản phẩm kim loại có thuộc danh mục loại trừ không được giảm thuế GTGT 8% năm 2026 không.",
+          "explanation": "Hóa đơn KHÔNG hợp lệ do sai MST người mua (0315482919 thay vì 0315482910) và áp sai thuế suất 8% cho tủ thép (sản phẩm kim loại phải chịu 10%); cần lập văn bản thỏa thuận và yêu cầu người bán lập hóa đơn điều chỉnh hoặc thay thế. Căn cứ: Phụ lục I Nghị định 174/2025/NĐ-CP (sản phẩm từ kim loại không được giảm thuế GTGT, chịu thuế suất 10%) và Điều 10 khoản 1 điểm b Thông tư 91/2026/TT-BTC (hiệu lực từ 01/07/2026: sai MST, thuế suất, tiền thuế phải lập văn bản thỏa thuận đối với người mua là tổ chức/DN và lập hóa đơn điều chỉnh hoặc thay thế). Phương án chỉ gửi Mẫu 04/SS-HĐĐT sai vì Mẫu 04/SS-HĐĐT chỉ áp dụng khi sai tên, địa chỉ mà không sai MST, thuế suất hay tiền thuế."
+        },
+        {
+          "id": "s2-3",
+          "voucherNo": "HĐ-0001520",
+          "voucherType": "Hóa đơn GTGT điện tử (đầu vào)",
+          "date": "09/12/2026",
+          "partnerName": "Công ty TNHH Nội thất Thành Đạt",
+          "partnerTaxCode": "0314209871",
+          "description": "Mua 10 bộ bàn làm việc văn phòng bằng gỗ công nghiệp nhập kho, thanh toán chuyển khoản trả sau 15 ngày (đến hạn 24/12/2026). Giá chưa thuế: 25.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 2.000.000đ; Tổng thanh toán: 27.000.000đ. MST người mua: 0315482910.",
+          "amountNumber": 27000000,
+          "amountText": "Hai mươi bảy triệu đồng chẵn",
+          "preparedBy": "Chữ ký số Công ty TNHH Nội thất Thành Đạt",
+          "chiefAccountantSign": "Không áp dụng",
+          "directorSign": "Không áp dụng",
+          "isValid": true,
+          "errorTypeOptions": [
+            "Chứng từ hợp lệ, đủ điều kiện ghi sổ và tạm kê khai khấu trừ thuế GTGT theo quy định trả chậm",
+            "Không được khấu trừ vì chưa có chứng từ chuyển khoản ngay trong ngày 09/12/2026",
+            "Sai thuế suất vì bàn làm việc văn phòng phải chịu 10%",
+            "Hóa đơn thiếu chữ ký người mua nên vô hiệu"
+          ],
+          "correctErrorType": "Chứng từ hợp lệ, đủ điều kiện ghi sổ và tạm kê khai khấu trừ thuế GTGT theo quy định trả chậm",
+          "actionOptions": [
+            "Từ chối hóa đơn và yêu cầu hủy lập lại khi nào chuyển tiền",
+            "Chấp nhận hóa đơn, hạch toán nhập kho và thuế GTGT đầu vào 8%, theo dõi hạn chuyển khoản 24/12/2026",
+            "Hạch toán toàn bộ 27.000.000đ vào chi phí quản lý doanh nghiệp"
+          ],
+          "correctAction": "Chấp nhận hóa đơn, hạch toán nhập kho và thuế GTGT đầu vào 8%, theo dõi hạn chuyển khoản 24/12/2026",
+          "hint": "Xem quy định về khấu trừ thuế GTGT đối với hàng mua trả chậm theo hợp đồng khi chưa đến thời hạn thanh toán.",
+          "explanation": "Hóa đơn HỢP LỆ, được ghi sổ nhập kho và tạm kê khai khấu trừ thuế GTGT đầu vào 8%, đồng thời theo dõi thanh toán chuyển khoản đúng hạn 24/12/2026. Căn cứ: Nghị định 174/2025/NĐ-CP (bàn gỗ văn phòng thuộc diện giảm thuế GTGT còn 8% đến hết 31/12/2026), Điều 26 Nghị định 181/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP (hàng hóa mua trả chậm theo hợp đồng chưa đến hạn thanh toán được kê khai khấu trừ; khi đến hạn phải có chứng từ thanh toán không dùng tiền mặt). Hai phương án khác sai vì trả chậm chưa đến hạn vẫn được kê khai và đây là hàng hóa nhập kho (TK 156), không phải chi phí quản lý."
+        }
+      ],
+      "stage3Transactions": [
+        {
+          "id": "tx-1",
+          "voucherNo": "HĐ-0001520",
+          "date": "09/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Mua 10 bộ bàn làm việc văn phòng nhập kho (phần giá chưa thuế)",
+          "description": "Ghi nhận giá trị hàng hóa chưa thuế GTGT theo hóa đơn HĐ-0001520 mua 10 bộ bàn làm việc văn phòng nhập kho (chưa thanh toán cho Công ty TNHH Nội thất Thành Đạt). Giá chưa thuế: 25.000.000đ; thuế suất GTGT: 8% (2.000.000đ, tách riêng ở nghiệp vụ tiếp theo); tổng thanh toán: 27.000.000đ.",
+          "amount": 25000000,
+          "amountChoices": [
+            25000000,
+            27000000,
+            2000000
+          ],
+          "correctDebit": "156",
+          "correctCredit": "331",
+          "difficulty": "basic",
+          "hint": "Tách riêng giá mua chưa có thuế GTGT khi mua hàng hóa nhập kho chưa trả tiền.",
+          "explanation": "Nợ TK 156 / Có TK 331: 25.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (hướng dẫn hạch toán TK 156 – Hàng hóa và TK 331 – Phải trả cho người bán; doanh nghiệp nộp thuế GTGT theo phương pháp khấu trừ ghi nhận giá trị hàng hóa theo giá chưa có thuế GTGT). Phương án 27.000.000đ sai vì đã gộp cả thuế GTGT được khấu trừ; 2.000.000đ là phần tiền thuế GTGT tách ở nghiệp vụ sau."
+        },
+        {
+          "id": "tx-2",
+          "voucherNo": "HĐ-0001520",
+          "date": "09/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Thuế GTGT đầu vào 8% của lô bàn làm việc nhập kho",
+          "description": "Ghi nhận phần thuế GTGT đầu vào 8% theo hóa đơn HĐ-0001520 mua 10 bộ bàn làm việc văn phòng chưa thanh toán (hợp đồng trả chậm chuyển khoản 15 ngày). Giá mua chưa thuế trên hóa đơn là 25.000.000đ, tổng thanh toán 27.000.000đ.",
+          "amount": 2000000,
+          "amountChoices": [
+            2500000,
+            2000000,
+            27000000
+          ],
+          "correctDebit": "1331",
+          "correctCredit": "331",
+          "difficulty": "basic",
+          "hint": "Tính 8% trên giá chưa thuế 25.000.000đ và chọn đúng TK cấp 2 của thuế GTGT đầu vào hàng hóa.",
+          "explanation": "Nợ TK 1331 / Có TK 331: 2.000.000đ (25.000.000 × 8%). Căn cứ: Nghị quyết 204/2025/QH15, Nghị định 174/2025/NĐ-CP (giảm thuế GTGT còn 8% đến hết 31/12/2026), Nghị định 181/2025/NĐ-CP, Nghị định 144/2026/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (TK 1331 – Thuế GTGT được khấu trừ của hàng hóa, dịch vụ). Phương án 2.500.000đ sai do tính nhầm thuế suất 10%; 27.000.000đ là tổng thanh toán."
+        },
+        {
+          "id": "tx-3",
+          "voucherNo": "HĐ-0000412",
+          "date": "09/12/2026",
+          "partner": "Công ty TNHH Hòa An",
+          "title": "Bán 15 ghế xoay văn phòng chưa thu tiền (phần doanh thu chưa thuế)",
+          "description": "Ghi nhận doanh thu bán hàng chưa thuế GTGT theo hóa đơn HĐ-0000412 bán 15 ghế xoay văn phòng cho Công ty TNHH Hòa An chưa thu tiền. Giá bán chưa thuế: 30.000.000đ; thuế suất GTGT: 8% (2.400.000đ, tách riêng ở nghiệp vụ sau); tổng thanh toán: 32.400.000đ.",
+          "amount": 30000000,
+          "amountChoices": [
+            32400000,
+            2400000,
+            30000000
+          ],
+          "correctDebit": "131",
+          "correctCredit": "511",
+          "difficulty": "basic",
+          "hint": "Doanh thu bán hàng được ghi nhận theo giá bán chưa bao gồm thuế GTGT.",
+          "explanation": "Nợ TK 131 / Có TK 511: 30.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 511 – Doanh thu bán hàng và cung cấp dịch vụ không bao gồm thuế GTGT đầu ra khi tính thuế theo phương pháp khấu trừ). Phương án 32.400.000đ sai vì gộp cả thuế GTGT đầu ra; 2.400.000đ là tiền thuế GTGT."
+        },
+        {
+          "id": "tx-4",
+          "voucherNo": "HĐ-0000412",
+          "date": "09/12/2026",
+          "partner": "Công ty TNHH Hòa An",
+          "title": "Thuế GTGT đầu ra 8% của lô ghế xoay bán cho khách hàng",
+          "description": "Ghi nhận phần thuế GTGT đầu ra 8% theo hóa đơn HĐ-0000412 bán 15 ghế xoay văn phòng chưa thu tiền cho Công ty TNHH Hòa An. Giá bán chưa thuế trên hóa đơn là 30.000.000đ, tổng thanh toán 32.400.000đ.",
+          "amount": 2400000,
+          "amountChoices": [
+            3000000,
+            2400000,
+            32400000
+          ],
+          "correctDebit": "131",
+          "correctCredit": "33311",
+          "difficulty": "basic",
+          "hint": "Thuế GTGT đầu ra làm tăng khoản phải thu khách hàng và tăng nghĩa vụ thuế với Nhà nước.",
+          "explanation": "Nợ TK 131 / Có TK 33311: 2.400.000đ (30.000.000 × 8%). Căn cứ: Nghị định 174/2025/NĐ-CP (ghế xoay văn phòng chịu thuế suất giảm 8% đến hết 31/12/2026) và Phụ lục II Thông tư 99/2025/TT-BTC (TK 33311 – Thuế GTGT đầu ra). Phương án 3.000.000đ sai do tính nhầm mức 10%; 32.400.000đ là tổng giá thanh toán."
+        },
+        {
+          "id": "tx-5",
+          "voucherNo": "HĐ-0008831",
+          "date": "09/12/2026",
+          "partner": "Tổng công ty Viễn thông Bắc Nam",
+          "title": "Chi phí cước viễn thông văn phòng tháng 12/2026 (phần chưa thuế)",
+          "description": "Ghi nhận chi phí cước internet và điện thoại cố định văn phòng tháng 12/2026 (phần chưa thuế GTGT) theo hóa đơn HĐ-0008831, đã thanh toán qua chuyển khoản UNC-12/09-01. Giá chưa thuế: 3.000.000đ; thuế suất GTGT: 10% (300.000đ, tách ở nghiệp vụ sau); tổng thanh toán: 3.300.000đ.",
+          "amount": 3000000,
+          "amountChoices": [
+            3000000,
+            3300000,
+            3240000
+          ],
+          "correctDebit": "642",
+          "correctCredit": "112",
+          "difficulty": "basic",
+          "hint": "Chi phí sử dụng cho văn phòng công ty hạch toán vào chi phí quản lý doanh nghiệp theo giá chưa thuế.",
+          "explanation": "Nợ TK 642 / Có TK 112: 3.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 642 – Chi phí quản lý doanh nghiệp; TK 112 – Tiền gửi không kỳ hạn). Phương án 3.300.000đ sai vì gộp thuế GTGT đầu vào được khấu trừ; 3.240.000đ sai vì vừa gộp thuế vừa tính nhầm thuế suất 8%."
+        },
+        {
+          "id": "tx-6",
+          "voucherNo": "HĐ-0008831",
+          "date": "09/12/2026",
+          "partner": "Tổng công ty Viễn thông Bắc Nam",
+          "title": "Thuế GTGT đầu vào 10% cước dịch vụ viễn thông",
+          "description": "Ghi nhận phần thuế GTGT đầu vào 10% (dịch vụ viễn thông thuộc Phụ lục I NĐ 174/2025/NĐ-CP) theo hóa đơn HĐ-0008831 cước internet và điện thoại văn phòng đã thanh toán chuyển khoản UNC-12/09-01. Giá chưa thuế là 3.000.000đ, tổng thanh toán 3.300.000đ.",
+          "amount": 300000,
+          "amountChoices": [
+            240000,
+            300000,
+            3300000
+          ],
+          "correctDebit": "1331",
+          "correctCredit": "112",
+          "difficulty": "advanced",
+          "hint": "Kiểm tra Phụ lục I Nghị định 174/2025/NĐ-CP để xác định dịch vụ viễn thông chịu 10% hay 8%.",
+          "explanation": "Nợ TK 1331 / Có TK 112: 300.000đ (3.000.000 × 10%). Căn cứ: Phụ lục I Nghị định 174/2025/NĐ-CP (dịch vụ viễn thông không thuộc diện giảm thuế GTGT 8%, giữ nguyên 10%) và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 240.000đ sai do áp nhầm thuế suất 8%; 3.300.000đ là tổng thanh toán."
+        },
+        {
+          "id": "tx-7",
+          "voucherNo": "GBC-12/09-01",
+          "date": "09/12/2026",
+          "partner": "Công ty TNHH Hòa An",
+          "title": "Thu nợ khách hàng bằng chuyển khoản",
+          "description": "Công ty TNHH Hòa An chuyển khoản thanh toán một phần công nợ kỳ trước với số tiền 40.000.000đ theo Giấy báo Có GBC-12/09-01.",
+          "amount": 40000000,
+          "amountChoices": [
+            40000000,
+            32400000,
+            65000000
+          ],
+          "correctDebit": "112",
+          "correctCredit": "131",
+          "difficulty": "basic",
+          "hint": "Nghiệp vụ thu nợ làm tăng tiền gửi không kỳ hạn và giảm công nợ phải thu, không ghi nhận thêm doanh thu.",
+          "explanation": "Nợ TK 112 / Có TK 131: 40.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 112 – Tiền gửi không kỳ hạn; TK 131 – Phải thu của khách hàng). Không hạch toán Có TK 511 vì doanh thu đã ghi nhận ở kỳ bán hàng trước; các số tiền khác không khớp số trên Giấy báo Có."
+        },
+        {
+          "id": "tx-8",
+          "voucherNo": "GBN-12/09-02",
+          "date": "09/12/2026",
+          "partner": "Công ty CP Văn phòng phẩm Sao Mai",
+          "title": "Chuyển khoản trả nợ cho người bán",
+          "description": "Chuyển khoản từ tài khoản tiền gửi không kỳ hạn số tiền 20.000.000đ thanh toán công nợ kỳ trước cho Công ty CP Văn phòng phẩm Sao Mai theo Giấy báo Nợ GBN-12/09-02.",
+          "amount": 20000000,
+          "amountChoices": [
+            35000000,
+            27000000,
+            20000000
+          ],
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "difficulty": "basic",
+          "hint": "Trả nợ nhà cung cấp làm giảm nợ phải trả và giảm tiền gửi không kỳ hạn.",
+          "explanation": "Nợ TK 331 / Có TK 112: 20.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 331 – Phải trả cho người bán; TK 112 – Tiền gửi không kỳ hạn). Số tiền 35.000.000đ là toàn bộ số dư đầu ngày của Sao Mai nhưng đợt này chỉ trả 20.000.000đ; 27.000.000đ là hóa đơn của Thành Đạt."
+        },
+        {
+          "id": "tx-9",
+          "voucherNo": "HĐ-0000918",
+          "date": "09/12/2026",
+          "partner": "Công ty CP Văn phòng phẩm Sao Mai",
+          "title": "Mua 20 thùng giấy in A4 trả tiền mặt (thuế GTGT không được khấu trừ)",
+          "description": "Mua 20 thùng giấy in A4 nhập kho theo HĐ-0000918 (giá chưa thuế 5.000.000đ, thuế GTGT 8% = 400.000đ, tổng thanh toán 5.400.000đ), đã chi thanh toán bằng tiền mặt theo PC-12/09-02 và không chuyển đổi sang thanh toán không dùng tiền mặt.",
+          "amount": 5400000,
+          "amountChoices": [
+            5000000,
+            5400000,
+            400000
+          ],
+          "correctDebit": "156",
+          "correctCredit": "111",
+          "difficulty": "advanced",
+          "hint": "Khi hóa đơn từ 5 triệu đồng trở lên trả bằng tiền mặt, thuế GTGT đầu vào có được hạch toán vào TK 1331 không?",
+          "explanation": "Nợ TK 156 / Có TK 111: 5.400.000đ (toàn bộ thuế GTGT 400.000đ không được khấu trừ nên tính vào giá gốc hàng hóa nhập kho). Căn cứ: Khoản 2 Điều 14 Luật Thuế GTGT 48/2024/QH15, Điều 26 Nghị định 181/2025/NĐ-CP (hóa đơn từ 5 triệu đồng trở lên trả tiền mặt không được khấu trừ thuế GTGT đầu vào) và Phụ lục II Thông tư 99/2025/TT-BTC (thuế GTGT không được khấu trừ tính vào giá trị tài sản/hàng hóa mua vào; lưu ý khi quyết toán thuế TNDN phải loại toàn bộ khoản chi không có chứng từ không dùng tiền mặt theo Điều 9 Nghị định 320/2025/NĐ-CP). Phương án 5.000.000đ sai vì tách 400.000đ sang TK 1331 trái quy định.",
+          "assumptionNote": "Giả định doanh nghiệp đã chi tiền mặt hoàn tất và hai bên không thực hiện thu hồi tiền mặt để chuyển khoản lại, nên ghi nhận theo bản chất thuế GTGT không được khấu trừ."
+        },
+        {
+          "id": "tx-10",
+          "voucherNo": "GBN-12/09-03",
+          "date": "09/12/2026",
+          "partner": "Kho bạc Nhà nước",
+          "title": "Nộp thuế GTGT vào ngân sách nhà nước bằng chuyển khoản",
+          "description": "Chuyển khoản từ tài khoản tiền gửi không kỳ hạn số tiền 10.000.000đ nộp thuế GTGT còn phải nộp của kỳ trước vào ngân sách nhà nước theo Giấy báo Nợ GBN-12/09-03.",
+          "amount": 10000000,
+          "amountChoices": [
+            18000000,
+            12000000,
+            10000000
+          ],
+          "correctDebit": "33311",
+          "correctCredit": "112",
+          "difficulty": "basic",
+          "hint": "Nộp thuế làm giảm nghĩa vụ thuế GTGT phải nộp (bên Nợ TK 33311) và giảm tiền gửi không kỳ hạn.",
+          "explanation": "Nợ TK 33311 / Có TK 112: 10.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 33311 – Thuế GTGT đầu ra; TK 112 – Tiền gửi không kỳ hạn). Số tiền 18.000.000đ là tổng số dư đầu ngày TK 33311, 12.000.000đ là số dư đầu ngày TK 1331, đều không khớp chứng từ nộp tiền."
+        }
+      ],
+      "stage4Tasks": [
+        {
+          "id": "s4-1",
+          "voucherNo": "HĐ-0001520",
+          "date": "09/12/2026",
+          "summary": "Mua 10 bộ bàn làm việc văn phòng nhập kho chưa thanh toán (giá chưa thuế)",
+          "hintText": "Ghi sổ giá trị hàng hóa mua nhập kho chưa trả tiền người bán.",
+          "correctDebit": "156",
+          "correctCredit": "331",
+          "correctAmount": 25000000,
+          "explanation": "Ghi sổ Nợ TK 156 / Có TK 331: 25.000.000đ. Căn cứ: Điều 13 và Phụ lục II, III Thông tư 99/2025/TT-BTC (ghi sổ căn cứ chứng từ hợp lệ, khớp định khoản nghiệp vụ tx-1). Không ghi gộp thuế GTGT vào TK 156 khi đủ điều kiện khấu trừ."
+        },
+        {
+          "id": "s4-2",
+          "voucherNo": "HĐ-0001520",
+          "date": "09/12/2026",
+          "summary": "Thuế GTGT đầu vào 8% của lô bàn làm việc văn phòng nhập kho",
+          "hintText": "Ghi sổ phần thuế GTGT đầu vào 8% được khấu trừ của hàng hóa.",
+          "correctDebit": "1331",
+          "correctCredit": "331",
+          "correctAmount": 2000000,
+          "explanation": "Ghi sổ Nợ TK 1331 / Có TK 331: 2.000.000đ. Căn cứ: Nghị định 174/2025/NĐ-CP và Phụ lục II, III Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-2). Ghi nhầm sang TK 1332 hoặc tính mức 10% đều sai."
+        },
+        {
+          "id": "s4-3",
+          "voucherNo": "HĐ-0000412",
+          "date": "09/12/2026",
+          "summary": "Bán 15 ghế xoay văn phòng chưa thu tiền cho Công ty TNHH Hòa An (doanh thu chưa thuế)",
+          "hintText": "Ghi sổ doanh thu bán hàng chưa thuế GTGT phải thu khách hàng.",
+          "correctDebit": "131",
+          "correctCredit": "511",
+          "correctAmount": 30000000,
+          "explanation": "Ghi sổ Nợ TK 131 / Có TK 511: 30.000.000đ. Căn cứ: Phụ lục II, III Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-3). Ghi gộp thuế GTGT vào TK 511 là sai nguyên tắc doanh thu."
+        },
+        {
+          "id": "s4-4",
+          "voucherNo": "HĐ-0000412",
+          "date": "09/12/2026",
+          "summary": "Thuế GTGT đầu ra 8% lô ghế xoay văn phòng bán cho Công ty TNHH Hòa An",
+          "hintText": "Ghi sổ phần thuế GTGT đầu ra 8% tính trên doanh thu bán hàng.",
+          "correctDebit": "131",
+          "correctCredit": "33311",
+          "correctAmount": 2400000,
+          "explanation": "Ghi sổ Nợ TK 131 / Có TK 33311: 2.400.000đ. Căn cứ: Nghị định 174/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-4). Ghi nhầm sang TK 1331 hoặc tính thuế suất 10% là sai."
+        },
+        {
+          "id": "s4-5",
+          "voucherNo": "HĐ-0008831",
+          "date": "09/12/2026",
+          "summary": "Chi phí cước dịch vụ viễn thông văn phòng trả chuyển khoản (giá chưa thuế)",
+          "hintText": "Ghi sổ chi phí quản lý doanh nghiệp đã thanh toán qua ngân hàng.",
+          "correctDebit": "642",
+          "correctCredit": "112",
+          "correctAmount": 3000000,
+          "explanation": "Ghi sổ Nợ TK 642 / Có TK 112: 3.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-5). Không ghi vào TK 641 vì đây là cước internet/điện thoại bộ phận văn phòng quản lý."
+        },
+        {
+          "id": "s4-6",
+          "voucherNo": "HĐ-0008831",
+          "date": "09/12/2026",
+          "summary": "Thuế GTGT đầu vào 10% cước dịch vụ viễn thông trả chuyển khoản",
+          "hintText": "Ghi sổ thuế GTGT đầu vào 10% dịch vụ viễn thông.",
+          "correctDebit": "1331",
+          "correctCredit": "112",
+          "correctAmount": 300000,
+          "explanation": "Ghi sổ Nợ TK 1331 / Có TK 112: 300.000đ. Căn cứ: Phụ lục I Nghị định 174/2025/NĐ-CP (dịch vụ viễn thông chịu thuế suất 10%) và Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-6). Ghi 240.000đ theo mức 8% là sai."
+        },
+        {
+          "id": "s4-7",
+          "voucherNo": "GBC-12/09-01",
+          "date": "09/12/2026",
+          "summary": "Thu nợ khách hàng Công ty TNHH Hòa An qua chuyển khoản",
+          "hintText": "Ghi sổ tăng tiền gửi không kỳ hạn và giảm phải thu khách hàng.",
+          "correctDebit": "112",
+          "correctCredit": "131",
+          "correctAmount": 40000000,
+          "explanation": "Ghi sổ Nợ TK 112 / Có TK 131: 40.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-7). Ghi Có TK 511 là sai vì đây là thu hồi công nợ cũ."
+        },
+        {
+          "id": "s4-8",
+          "voucherNo": "GBN-12/09-02",
+          "date": "09/12/2026",
+          "summary": "Chuyển khoản trả nợ Công ty CP Văn phòng phẩm Sao Mai",
+          "hintText": "Ghi sổ giảm phải trả người bán và giảm tiền gửi không kỳ hạn.",
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "correctAmount": 20000000,
+          "explanation": "Ghi sổ Nợ TK 331 / Có TK 112: 20.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-8). Ghi ngược Nợ/Có hoặc ghi sai số dư 35.000.000đ là sai."
+        },
+        {
+          "id": "s4-9",
+          "voucherNo": "HĐ-0000918",
+          "date": "09/12/2026",
+          "summary": "Mua 20 thùng giấy in A4 trả tiền mặt tổng 5.400.000đ (không được khấu trừ thuế GTGT)",
+          "hintText": "Ghi sổ toàn bộ tổng thanh toán vào giá trị hàng hóa do không đủ điều kiện khấu trừ thuế GTGT.",
+          "correctDebit": "156",
+          "correctCredit": "111",
+          "correctAmount": 5400000,
+          "explanation": "Ghi sổ Nợ TK 156 / Có TK 111: 5.400.000đ. Căn cứ: Khoản 2 Điều 14 Luật Thuế GTGT 48/2024/QH15, Điều 26 Nghị định 181/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-9). Tách 400.000đ vào TK 1331 là sai quy định ngưỡng 5 triệu đồng."
+        },
+        {
+          "id": "s4-10",
+          "voucherNo": "GBN-12/09-03",
+          "date": "09/12/2026",
+          "summary": "Nộp thuế GTGT phải nộp kỳ trước vào NSNN bằng chuyển khoản",
+          "hintText": "Ghi sổ giảm thuế GTGT phải nộp và giảm tiền gửi không kỳ hạn.",
+          "correctDebit": "33311",
+          "correctCredit": "112",
+          "correctAmount": 10000000,
+          "explanation": "Ghi sổ Nợ TK 33311 / Có TK 112: 10.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp nghiệp vụ tx-10). Ghi nhầm sang TK 1331 hoặc TK 111 là sai chứng từ."
+        }
+      ],
+      "stage5Cases": [
+        {
+          "id": "s5-1",
+          "title": "Đối chiếu quỹ tiền mặt cuối ngày 09/12/2026",
+          "context": "Cuối ngày 09/12/2026, kế toán tiến hành kiểm kê quỹ tiền mặt thực tế cùng thủ quỹ và đối chiếu với sổ kế toán TK 111 (đầu ngày 85.000.000đ, phát sinh chi trong ngày 5.400.000đ).",
+          "accountLabel": "TK 111 – Tiền mặt",
+          "ledgerBalance": 79600000,
+          "voucherTotal": 79400000,
+          "externalBalance": 79400000,
+          "externalSourceLabel": "Biên bản kiểm kê quỹ tiền mặt thực tế",
+          "comparisonRows": [
+            {
+              "label": "Số dư đầu ngày 09/12/2026",
+              "ledgerValue": "85.000.000đ",
+              "externalValue": "85.000.000đ",
+              "note": "Khớp biên bản bàn giao đầu ngày"
+            },
+            {
+              "label": "Phát sinh chi tiền mặt trong ngày (PC-12/09-02)",
+              "ledgerValue": "-5.400.000đ",
+              "externalValue": "-5.400.000đ",
+              "note": "PC-12/09-01 thiếu chữ ký KTT chưa chi"
+            },
+            {
+              "label": "Số dư cuối ngày 09/12/2026",
+              "ledgerValue": "79.600.000đ",
+              "externalValue": "79.400.000đ",
+              "note": "Kiểm kê thực tế thiếu 200.000đ chưa rõ nguyên nhân"
+            }
+          ],
+          "correctDifference": 200000,
+          "causeOptions": [
+            "Thiếu quỹ tiền mặt 200.000đ chưa rõ nguyên nhân",
+            "Thừa quỹ tiền mặt 200.000đ chưa rõ nguyên nhân",
+            "Do quên ghi sổ Phiếu chi PC-12/09-01 trị giá 4.000.000đ"
+          ],
+          "correctCause": "Thiếu quỹ tiền mặt 200.000đ chưa rõ nguyên nhân",
+          "resolutionOptions": [
+            "Tẩy xóa sửa trực tiếp số dư sổ kế toán xuống 79.400.000đ cho khớp",
+            "Lập biên bản kiểm kê, ghi Nợ TK 1381 / Có TK 111: 200.000đ và báo Kế toán trưởng xác minh xử lý",
+            "Ghi nhận ngay vào chi phí quản lý doanh nghiệp Nợ TK 642 / Có TK 111: 200.000đ mà không cần biên bản"
+          ],
+          "correctResolution": "Lập biên bản kiểm kê, ghi Nợ TK 1381 / Có TK 111: 200.000đ và báo Kế toán trưởng xác minh xử lý",
+          "hint": "So sánh số dư sổ kế toán với tiền kiểm kê thực tế; khi thiếu tài sản chưa rõ nguyên nhân thì treo ở tài khoản nào theo Thông tư 99?",
+          "explanation": "Chênh lệch thiếu quỹ 200.000đ (79.600.000 − 79.400.000); lập biên bản kiểm kê và hạch toán Nợ TK 1381 / Có TK 111: 200.000đ chờ xử lý. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (hướng dẫn TK 111 mục xử lý kiểm kê thiếu chưa rõ nguyên nhân ghi Nợ TK 1381 – Tài sản thiếu chờ xử lý / Có TK 111) và Điều 27 Luật Kế toán 88/2015/QH13 (cấm tẩy xóa sổ kế toán). Phương án tẩy xóa vi phạm Luật Kế toán; phương án ghi ngay vào TK 642 sai khi chưa có quyết định xử lý của lãnh đạo."
+        },
+        {
+          "id": "s5-2",
+          "title": "Đối chiếu sổ phụ ngân hàng cuối ngày 09/12/2026",
+          "context": "Cuối ngày 09/12/2026, kế toán tải sổ phụ ngân hàng Vietcombank để đối chiếu với TK 112 (đầu ngày 320.000.000đ; thu trong ngày 40.000.000đ; chi trong ngày 33.300.000đ).",
+          "accountLabel": "TK 112 – Tiền gửi không kỳ hạn",
+          "ledgerBalance": 326700000,
+          "voucherTotal": 326590000,
+          "externalBalance": 326590000,
+          "externalSourceLabel": "Sổ phụ Ngân hàng Vietcombank cuối ngày 09/12/2026",
+          "comparisonRows": [
+            {
+              "label": "Số dư đầu ngày 09/12/2026",
+              "ledgerValue": "320.000.000đ",
+              "externalValue": "320.000.000đ",
+              "note": "Khớp sổ phụ đầu ngày"
+            },
+            {
+              "label": "Tổng phát sinh tăng trong ngày (GBC-12/09-01)",
+              "ledgerValue": "+40.000.000đ",
+              "externalValue": "+40.000.000đ",
+              "note": "Khớp"
+            },
+            {
+              "label": "Tổng phát sinh giảm đã ghi sổ (UNC-01, GBN-02, GBN-03)",
+              "ledgerValue": "-33.300.000đ",
+              "externalValue": "-33.300.000đ",
+              "note": "Khớp các chứng từ đã hạch toán"
+            },
+            {
+              "label": "Phí dịch vụ chuyển khoản điện tử ngân hàng tự động trích cuối ngày",
+              "ledgerValue": "Chưa ghi sổ (0đ)",
+              "externalValue": "-110.000đ",
+              "note": "Ngân hàng đã trừ trên sổ phụ, kế toán chưa ghi sổ"
+            },
+            {
+              "label": "Số dư cuối ngày 09/12/2026",
+              "ledgerValue": "326.700.000đ",
+              "externalValue": "326.590.000đ",
+              "note": "Chênh lệch 110.000đ phí ngân hàng"
+            }
+          ],
+          "correctDifference": 110000,
+          "causeOptions": [
+            "Ngân hàng ghi sai số tiền Ủy nhiệm chi UNC-12/09-02",
+            "Phí dịch vụ chuyển khoản điện tử 110.000đ ngân hàng đã trích thu cuối ngày nhưng kế toán chưa ghi sổ",
+            "Ngân hàng cộng nhầm lãi tiền gửi không kỳ hạn 110.000đ"
+          ],
+          "correctCause": "Phí dịch vụ chuyển khoản điện tử 110.000đ ngân hàng đã trích thu cuối ngày nhưng kế toán chưa ghi sổ",
+          "resolutionOptions": [
+            "Căn cứ giấy báo Nợ/sổ phụ ngân hàng ghi bổ sung Nợ TK 642 / Có TK 112: 110.000đ",
+            "Treo vào Nợ TK 1381 và không điều chỉnh chi phí vì không có hóa đơn GTGT giấy",
+            "Ghi số âm trừ 110.000đ vào doanh thu TK 511"
+          ],
+          "correctResolution": "Căn cứ giấy báo Nợ/sổ phụ ngân hàng ghi bổ sung Nợ TK 642 / Có TK 112: 110.000đ",
+          "hint": "Khoản phí chuyển khoản đã xác định rõ nguyên nhân trên sổ phụ ngân hàng thì xử lý bằng phương pháp ghi bổ sung vào chi phí nào?",
+          "explanation": "Chênh lệch 110.000đ (326.700.000 − 326.590.000) do phí chuyển khoản điện tử chưa ghi sổ; ghi bổ sung Nợ TK 642 / Có TK 112: 110.000đ (dịch vụ thanh toán ngân hàng không tách thuế GTGT theo quy ước chứng từ sổ phụ). Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 (sửa lỗi bỏ sót bằng phương pháp ghi bổ sung) và Phụ lục II Thông tư 99/2025/TT-BTC (hướng dẫn TK 112 và TK 642). Hai phương án khác sai vì đã rõ nguyên nhân không treo TK 1381 và không liên quan TK 511."
+        },
+        {
+          "id": "s5-3",
+          "title": "Đối chiếu công nợ phải thu khách hàng cuối ngày 09/12/2026",
+          "context": "Đối chiếu biên bản xác nhận công nợ cuối ngày 09/12/2026 với các khách hàng trên TK 131 (đầu ngày 110.000.000đ; phát sinh tăng trong ngày 32.400.000đ; phát sinh thu nợ 40.000.000đ).",
+          "accountLabel": "TK 131 – Phải thu của khách hàng",
+          "ledgerBalance": 102400000,
+          "voucherTotal": 103300000,
+          "externalBalance": 103300000,
+          "externalSourceLabel": "Tổng biên bản đối chiếu công nợ khách hàng",
+          "comparisonRows": [
+            {
+              "label": "Công ty TNHH Hòa An (65.000.000 + 32.400.000 − 40.000.000)",
+              "ledgerValue": "57.400.000đ",
+              "externalValue": "57.400.000đ",
+              "note": "Khớp biên bản đối chiếu"
+            },
+            {
+              "label": "Công ty CP Phú Thịnh (dư đầu ngày sổ sách 45.000.000đ)",
+              "ledgerValue": "45.000.000đ",
+              "externalValue": "45.900.000đ",
+              "note": "Hóa đơn 05/12/2026: 24.300.000đ bị ghi đảo số thành 23.400.000đ"
+            },
+            {
+              "label": "Tổng công nợ phải thu cuối ngày",
+              "ledgerValue": "102.400.000đ",
+              "externalValue": "103.300.000đ",
+              "note": "Thiếu 900.000đ trên sổ kế toán"
+            }
+          ],
+          "correctDifference": 900000,
+          "causeOptions": [
+            "Công ty TNHH Hòa An thanh toán thừa 900.000đ",
+            "Lỗi ghi sổ đảo chữ số hóa đơn ngày 05/12/2026 của Công ty CP Phú Thịnh (24.300.000đ ghi nhầm thành 23.400.000đ)",
+            "Bỏ sót thuế GTGT đầu ra của hóa đơn HĐ-0000412"
+          ],
+          "correctCause": "Lỗi ghi sổ đảo chữ số hóa đơn ngày 05/12/2026 của Công ty CP Phú Thịnh (24.300.000đ ghi nhầm thành 23.400.000đ)",
+          "resolutionOptions": [
+            "Dùng bút xóa sửa trực tiếp dòng số liệu ngày 05/12/2026 từ 23.400.000đ thành 24.300.000đ",
+            "Lập chứng từ ghi sổ bổ sung phần chênh lệch thiếu 900.000đ theo phương pháp ghi bổ sung",
+            "Bỏ qua chênh lệch vì đã qua ngày ghi sổ và để sang năm sau điều chỉnh"
+          ],
+          "correctResolution": "Lập chứng từ ghi sổ bổ sung phần chênh lệch thiếu 900.000đ theo phương pháp ghi bổ sung",
+          "hint": "Nhập trị tuyệt đối chênh lệch (số dương: 103.300.000 − 102.400.000 = 900.000đ). Khi phát hiện ghi thiếu số tiền trên sổ kế toán (23.400.000đ thay vì 24.300.000đ), Luật Kế toán quy định sửa sổ bằng phương pháp ghi bổ sung.",
+          "explanation": "Chênh lệch thiếu 900.000đ (103.300.000 − 102.400.000) do lỗi ghi sổ đảo chữ số hóa đơn ngày 05/12/2026; phải lập chứng từ ghi bổ sung 900.000đ để khớp số dư công nợ 103.300.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 và Điều 28 khoản 1 điểm b Thông tư 99/2025/TT-BTC (không tẩy xóa sổ kế toán; ghi thiếu số tiền thì sửa bằng phương pháp ghi bổ sung và lưu dấu vết theo trình tự thời gian). Phương án dùng bút xóa vi phạm nghiêm trọng Luật Kế toán; phương án bỏ qua làm sai lệch công nợ và báo cáo tài chính."
+        }
+      ],
+      "stage6Metrics": [
+        {
+          "id": "m-1",
+          "label": "Số dư cuối ngày TK 111 – Tiền mặt (sau đối chiếu & điều chỉnh)",
+          "formulaHint": "Dư đầu ngày (85.000.000) − Chi trong ngày (5.400.000) − Điều chỉnh thiếu quỹ chờ xử lý (200.000)",
+          "options": [
+            79600000,
+            79400000,
+            75400000
+          ],
+          "correctValue": 79400000,
+          "explanation": "Số dư cuối ngày TK 111 sau đối chiếu là 79.400.000đ = 85.000.000 − 5.400.000 − 200.000. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (số dư TK 111 sau khi ghi nhận thiếu quỹ Nợ 1381/Có 111: 200.000đ). Phương án 79.600.000đ sai vì chưa điều chỉnh thiếu quỹ; 75.400.000đ sai vì trừ nhầm PC-12/09-01 (4.000.000đ) chưa đủ chữ ký."
+        },
+        {
+          "id": "m-2",
+          "label": "Số dư cuối ngày TK 112 – Tiền gửi không kỳ hạn (sau đối chiếu & điều chỉnh)",
+          "formulaHint": "Dư đầu ngày (320.000.000) + Thu (40.000.000) − Chi đã ghi sổ (33.300.000) − Phí ngân hàng bổ sung (110.000)",
+          "options": [
+            326590000,
+            326700000,
+            336590000
+          ],
+          "correctValue": 326590000,
+          "explanation": "Số dư cuối ngày TK 112 sau đối chiếu là 326.590.000đ = 320.000.000 + 40.000.000 − 33.300.000 − 110.000. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (điều chỉnh khớp sổ phụ ngân hàng sau khi ghi bổ sung phí chuyển khoản 110.000đ). Phương án 326.700.000đ chưa trừ phí ngân hàng; 336.590.000đ quên trừ khoản nộp thuế GTGT 10.000.000đ."
+        },
+        {
+          "id": "m-3",
+          "label": "Số dư cuối ngày TK 1331 – Thuế GTGT được khấu trừ của hàng hóa, dịch vụ",
+          "formulaHint": "Dư đầu ngày (12.000.000) + Thuế GTGT đầu vào đủ điều kiện khấu trừ trong ngày (HĐ-0001520 và HĐ-0008831)",
+          "options": [
+            14700000,
+            14240000,
+            14300000
+          ],
+          "correctValue": 14300000,
+          "explanation": "Số dư cuối ngày TK 1331 là 14.300.000đ = 12.000.000 + 2.000.000 (HĐ-0001520, 8%) + 300.000 (HĐ-0008831, 10%). Căn cứ: Khoản 2 Điều 14 Luật Thuế GTGT 48/2024/QH15, Điều 26 Nghị định 181/2025/NĐ-CP và Phụ lục I Nghị định 174/2025/NĐ-CP. Phương án 14.700.000đ sai vì cộng cả 400.000đ từ HĐ-0000918 trả tiền mặt từ 5 triệu đồng; 14.240.000đ sai do tính dịch vụ viễn thông theo mức 8% (240.000đ)."
+        },
+        {
+          "id": "m-4",
+          "label": "Số dư cuối ngày TK 33311 – Thuế GTGT đầu ra",
+          "formulaHint": "Dư đầu ngày (18.000.000) + Thuế GTGT đầu ra phát sinh trong ngày (HĐ-0000412) − Thuế GTGT đã nộp NSNN (GNT-12/09-01)",
+          "options": [
+            10400000,
+            11000000,
+            20400000
+          ],
+          "correctValue": 10400000,
+          "explanation": "Số dư cuối ngày TK 33311 là 10.400.000đ = 18.000.000 + 2.400.000 − 10.000.000. Căn cứ: Nghị định 174/2025/NĐ-CP (thuế suất đầu ra 8% cho ghế xoay văn phòng) và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 11.000.000đ sai vì tính thuế GTGT đầu ra 10% (3.000.000đ); 20.400.000đ sai vì quên trừ 10.000.000đ đã nộp NSNN."
+        }
+      ],
+      "stage6Questions": [
+        {
+          "id": "q-1",
+          "question": "Kế toán trưởng yêu cầu giải trình về hóa đơn HĐ-0000918 mua 20 thùng giấy in A4 trị giá 5.400.000đ (gồm 400.000đ thuế GTGT 8%) đã thanh toán bằng tiền mặt. Phương án giải trình nào đúng quy định hiện hành tại ngày 09/12/2026?",
+          "contextNote": "Doanh nghiệp áp dụng phương pháp khấu trừ thuế GTGT và hạch toán theo Thông tư 99/2025/TT-BTC.",
+          "options": [
+            "Được khấu trừ thuế GTGT đầu vào và được tính chi phí được trừ TNDN vì giá trị dưới 20 triệu đồng.",
+            "Không được khấu trừ 400.000đ thuế GTGT đầu vào và cũng không được tính vào chi phí được trừ khi tính thuế TNDN do tổng thanh toán từ 5 triệu đồng trở lên nhưng trả bằng tiền mặt.",
+            "Không được khấu trừ 400.000đ thuế GTGT đầu vào nhưng vẫn được tính toàn bộ 5.400.000đ vào chi phí được trừ khi tính thuế TNDN."
+          ],
+          "correctIndex": 1,
+          "hint": "Kiểm tra ngưỡng thanh toán không dùng tiền mặt hiện hành năm 2026 cho CẢ thuế GTGT và thuế TNDN.",
+          "explanation": "Hóa đơn tổng thanh toán 5.400.000đ (≥ 5.000.000đ) trả bằng tiền mặt vừa KHÔNG được khấu trừ thuế GTGT đầu vào vừa KHÔNG được tính vào chi phí được trừ khi xác định thu nhập chịu thuế TNDN. Căn cứ: Khoản 2 Điều 14 Luật Thuế GTGT 48/2024/QH15, Điều 26 Nghị định 181/2025/NĐ-CP (ngưỡng 5 triệu đồng cho khấu trừ GTGT) và Điều 9 Nghị định 320/2025/NĐ-CP, Thông tư 20/2026/TT-BTC (ngưỡng 5 triệu đồng cho chi phí được trừ TNDN). Hai phương án còn lại sai vì vẫn áp dụng ngưỡng 20 triệu đồng cũ của quy định trước đây."
+        },
+        {
+          "id": "q-2",
+          "question": "Sau sự cố thiếu quỹ 200.000đ, trưởng bộ phận hành chính đề xuất giao cho thủ quỹ kiêm luôn việc ghi sổ kế toán tiền mặt (TK 111) để 'tiện đối chiếu hàng ngày'. Bạn giải trình với Kế toán trưởng thế nào?",
+          "contextNote": "Công ty TNHH Minh Phát là doanh nghiệp TNHH hai thành viên trở lên, quy mô nhỏ.",
+          "options": [
+            "Đồng ý vì giúp giảm nhân sự và tránh lệch giữa sổ quỹ với sổ kế toán.",
+            "Đồng ý tạm thời trong quý 4/2026, miễn có Giám đốc ký duyệt cuối tháng.",
+            "Không đồng ý vì thủ quỹ không được kiêm nhiệm làm kế toán; phải tách biệt người giữ tiền và người ghi sổ để bảo đảm kiểm soát nội bộ."
+          ],
+          "correctIndex": 2,
+          "hint": "Xem quy định về những người không được làm kế toán trong Luật Kế toán 2015.",
+          "explanation": "Không được phép để thủ quỹ kiêm nhiệm ghi sổ kế toán tiền mặt vì vi phạm nguyên tắc bất kiêm nhiệm trong kiểm soát nội bộ. Căn cứ: Khoản 4 Điều 52 Luật Kế toán 88/2015/QH13 (người đang là thủ kho, thủ quỹ, người mua, bán tài sản trong cùng một đơn vị kế toán không được làm kế toán, trừ doanh nghiệp tư nhân, công ty TNHH một thành viên do cá nhân làm chủ sở hữu và doanh nghiệp siêu nhỏ không có vốn nhà nước). Hai phương án đồng ý đều trái quy định pháp luật và làm mất cơ chế đối chiếu độc lập."
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Ngày 3",
+      "workDate": "12/12/2026",
+      "topic": "Mua hàng, Kho và Công nợ phải trả",
+      "stage1QuestionCount": 8,
+      "stage3QuestionCount": 9,
+      "stage5QuestionCount": 3,
+      "stage1Docs": [
+        {
+          "id": "d3-doc-1",
+          "voucherNo": "HĐ-0002310",
+          "date": "12/12/2026",
+          "title": "Hóa đơn giá trị gia tăng (đầu vào)",
+          "issuer": "Công ty TNHH Nội thất Thành Đạt (MST: 0314209871)",
+          "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "description": "Mua 20 ghế giám đốc nhập kho, thanh toán chuyển khoản trả chậm 20 ngày. Giá chưa thuế: 40.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 3.200.000đ; Tổng tiền thanh toán: 43.200.000đ.",
+          "amount": 43200000,
+          "amountInWords": "Bốn mươi ba triệu hai trăm nghìn đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Công ty TNHH Nội thất Thành Đạt",
+            "Người mua: Lê Minh Tuấn"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Mua hàng hóa nhập kho chưa thanh toán có thuế GTGT 8%",
+            "Bán hàng hóa thu tiền ngay qua ngân hàng",
+            "Chi tiền mặt tạm ứng cho nhân viên"
+          ],
+          "correctRelatedTransaction": "Mua hàng hóa nhập kho chưa thanh toán có thuế GTGT 8%",
+          "isCompleteAndValid": true,
+          "hint": "Kiểm tra thông tin hai bên, thuế suất 8% áp dụng tháng 12/2026 và điều kiện trả chậm.",
+          "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn mua hàng, ghi nhận mua 20 ghế giám đốc nhập kho chưa thanh toán kèm thuế GTGT đầu vào 8%. Căn cứ: Nghị định 174/2025/NĐ-CP (giảm thuế GTGT còn 8% đến hết 31/12/2026), Nghị định 181/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP (hàng mua trả chậm chưa đến hạn được tạm kê khai khấu trừ). Hai phương án còn lại sai bản chất giao dịch."
+        },
+        {
+          "id": "d3-doc-2",
+          "voucherNo": "PNK-12/12-01",
+          "date": "12/12/2026",
+          "title": "Phiếu nhập kho hàng hóa",
+          "issuer": "Bộ phận Kho vận – Công ty TNHH Minh Phát",
+          "receiver": "Kho trung tâm – Thủ kho Trần Mai",
+          "description": "Nhập kho 20 ghế giám đốc theo hóa đơn HĐ-0002310 của Công ty TNHH Nội thất Thành Đạt (giá nhập kho chưa thuế GTGT: 40.000.000đ).",
+          "amount": 40000000,
+          "amountInWords": "Bốn mươi triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu: Phạm Thu Hà",
+            "Người giao hàng: Nguyễn Văn Long",
+            "Thủ kho: Trần Mai",
+            "Kế toán trưởng: Trần Thị Bích Ngọc"
+          ],
+          "correctGroup": "Phiếu nhập kho",
+          "relatedTransactionOptions": [
+            "Xuất kho hàng hóa giao bán cho khách hàng",
+            "Xác nhận nhập kho lô 20 ghế giám đốc mua từ nhà cung cấp",
+            "Chuyển khoản thanh toán công nợ người bán"
+          ],
+          "correctRelatedTransaction": "Xác nhận nhập kho lô 20 ghế giám đốc mua từ nhà cung cấp",
+          "isCompleteAndValid": true,
+          "hint": "Xem bộ phận phát hành và đủ 4 chữ ký xác nhận thực nhập kho.",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Phiếu nhập kho, đủ 4 chữ ký bắt buộc và khớp số hóa đơn HĐ-0002310. Căn cứ: Điều 16, Điều 19 Luật Kế toán 88/2015/QH13 và Phụ lục I Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì đây là nhập kho, không phải xuất kho hay chuyển tiền."
+        },
+        {
+          "id": "d3-doc-3",
+          "voucherNo": "HĐ-0005190",
+          "date": "12/12/2026",
+          "title": "Hóa đơn GTGT dịch vụ vận chuyển (kèm PC-12/12-01)",
+          "issuer": "Công ty TNHH Vận tải Miền Tây (MST: 1602114455)",
+          "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "description": "Cước vận chuyển lô 20 ghế giám đốc về kho, đã thanh toán bằng tiền mặt theo PC-12/12-01. Giá chưa thuế: 2.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 160.000đ; Tổng tiền thanh toán: 2.160.000đ.",
+          "amount": 2160000,
+          "amountInWords": "Hai triệu một trăm sáu mươi nghìn đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Công ty TNHH Vận tải Miền Tây",
+            "Giám đốc: Võ Hoàng Nam",
+            "Kế toán trưởng: Trần Thị Bích Ngọc"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Thu tiền mặt khách hàng trả nợ",
+            "Ghi nhận doanh thu bán dịch vụ vận tải",
+            "Chi phí vận chuyển hàng mua tính vào giá gốc hàng hóa, thanh toán tiền mặt dưới 5 triệu đồng"
+          ],
+          "correctRelatedTransaction": "Chi phí vận chuyển hàng mua tính vào giá gốc hàng hóa, thanh toán tiền mặt dưới 5 triệu đồng",
+          "isCompleteAndValid": true,
+          "hint": "Tổng thanh toán là 2.160.000đ (< 5 triệu đồng) nên thanh toán tiền mặt vẫn đủ điều kiện khấu trừ thuế GTGT.",
+          "explanation": "Hóa đơn hợp lệ thuộc nhóm Hóa đơn mua hàng; tổng thanh toán 2.160.000đ dưới ngưỡng 5 triệu đồng nên trả tiền mặt vẫn được khấu trừ 160.000đ thuế GTGT và phần 2.000.000đ tính vào giá gốc TK 156. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP, Nghị định 174/2025/NĐ-CP (vận tải chịu thuế suất 8%) và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai bản chất chi phí mua hàng."
+        },
+        {
+          "id": "d3-doc-4",
+          "voucherNo": "PNK-12/12-02",
+          "date": "12/12/2026",
+          "title": "Phiếu nhập kho vật liệu đóng gói",
+          "issuer": "Bộ phận Kho vận – Công ty TNHH Minh Phát",
+          "receiver": "Kho trung tâm",
+          "description": "Nhập kho lô thùng carton và băng keo đóng gói hàng hóa trị giá 6.000.000đ theo đề nghị nhập kho ngày 12/12/2026.",
+          "amount": 6000000,
+          "amountInWords": "Sáu triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu: Phạm Thu Hà",
+            "Người giao hàng: Lê Văn Tám",
+            "Thủ kho: …………",
+            "Kế toán trưởng: Trần Thị Bích Ngọc"
+          ],
+          "correctGroup": "Phiếu nhập kho",
+          "relatedTransactionOptions": [
+            "Nhập kho nguyên liệu, vật liệu đóng gói",
+            "Xuất kho bán hàng hóa cho khách hàng",
+            "Nộp thuế GTGT vào ngân sách nhà nước"
+          ],
+          "correctRelatedTransaction": "Nhập kho nguyên liệu, vật liệu đóng gói",
+          "isCompleteAndValid": false,
+          "defectNote": "Thiếu chữ ký xác nhận thực nhập của Thủ kho trên Phiếu nhập kho.",
+          "hint": "Kiểm tra đủ các chữ ký bắt buộc trên Phiếu nhập kho trước khi cho phép ghi sổ.",
+          "explanation": "Chứng từ thuộc nhóm Phiếu nhập kho nhưng KHÔNG hợp lệ do thiếu chữ ký của Thủ kho xác nhận số lượng thực nhập, nên chưa được ghi sổ kế toán. Căn cứ: Điều 16 và Điều 19 Luật Kế toán 88/2015/QH13 và Điều 10 Thông tư 99/2025/TT-BTC (chứng từ kế toán phải có đủ chữ ký theo chức danh quy định). Hai phương án nghiệp vụ kia sai nội dung."
+        },
+        {
+          "id": "d3-doc-5",
+          "voucherNo": "HĐ-0002315",
+          "date": "12/12/2026",
+          "title": "Hóa đơn GTGT điều chỉnh giảm (chiết khấu thương mại)",
+          "issuer": "Công ty TNHH Nội thất Thành Đạt (MST: 0314209871)",
+          "receiver": "Công ty TNHH Minh Phát (MST: 0315482910)",
+          "description": "Chiết khấu thương mại 5% lô 20 ghế giám đốc theo HĐ-0002310, trừ trực tiếp vào công nợ phải trả. Giảm giá chưa thuế: 2.000.000đ; Giảm thuế GTGT 8%: 160.000đ; Tổng giảm thanh toán: 2.160.000đ.",
+          "amount": 2160000,
+          "amountInWords": "Hai triệu một trăm sáu mươi nghìn đồng chẵn",
+          "signatures": [
+            "Người bán (Chữ ký số): Công ty TNHH Nội thất Thành Đạt",
+            "Người mua: Lê Minh Tuấn"
+          ],
+          "correctGroup": "Hóa đơn mua hàng",
+          "relatedTransactionOptions": [
+            "Ghi tăng doanh thu bán hàng hóa",
+            "Giảm giá gốc hàng hóa nhập kho và giảm thuế GTGT đầu vào do hưởng chiết khấu thương mại",
+            "Chi tiền mặt mua văn phòng phẩm"
+          ],
+          "correctRelatedTransaction": "Giảm giá gốc hàng hóa nhập kho và giảm thuế GTGT đầu vào do hưởng chiết khấu thương mại",
+          "isCompleteAndValid": true,
+          "hint": "Khoản chiết khấu thương mại khi mua hàng làm giảm giá gốc hàng tồn kho và giảm công nợ phải trả người bán.",
+          "explanation": "Hóa đơn điều chỉnh hợp lệ thuộc nhóm Hóa đơn mua hàng, làm giảm giá trị hàng hóa tồn kho (TK 156), giảm thuế GTGT được khấu trừ (TK 1331) và giảm nợ phải trả người bán (TK 331). Căn cứ: Nghị định 70/2025/NĐ-CP, Thông tư 32/2025/TT-BTC và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án kia sai bản chất chiết khấu mua hàng."
+        },
+        {
+          "id": "d3-doc-6",
+          "voucherNo": "GBN-12/12-01",
+          "date": "12/12/2026",
+          "title": "Giấy báo Nợ ngân hàng (kèm UNC-12/12-01)",
+          "issuer": "Ngân hàng TMCP Ngoại thương – Chi nhánh An Giang",
+          "receiver": "Công ty TNHH Minh Phát (TK: 0151000889922)",
+          "description": "Trích tài khoản chuyển tiền thanh toán dứt điểm công nợ cũ cho Công ty CP Văn phòng phẩm Sao Mai.",
+          "amount": 15000000,
+          "amountInWords": "Mười lăm triệu đồng chẵn",
+          "signatures": [
+            "Chủ tài khoản: Võ Hoàng Nam",
+            "Kế toán trưởng: Trần Thị Bích Ngọc",
+            "Xác thực điện tử Ngân hàng Vietcombank"
+          ],
+          "correctGroup": "Giấy báo Nợ ngân hàng",
+          "relatedTransactionOptions": [
+            "Thu nợ khách hàng qua chuyển khoản",
+            "Rút tiền gửi ngân hàng về nhập quỹ tiền mặt",
+            "Chuyển khoản thanh toán dứt điểm công nợ cho nhà cung cấp"
+          ],
+          "correctRelatedTransaction": "Chuyển khoản thanh toán dứt điểm công nợ cho nhà cung cấp",
+          "isCompleteAndValid": true,
+          "hint": "Giấy báo Nợ phản ánh tiền gửi không kỳ hạn giảm để trả nợ cho người bán.",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Giấy báo Nợ ngân hàng, phản ánh nghiệp vụ chuyển khoản trả hết nợ cho Công ty CP Văn phòng phẩm Sao Mai. Căn cứ: Phụ lục I, II Thông tư 99/2025/TT-BTC (TK 331, TK 112 – Tiền gửi không kỳ hạn). Hai phương án khác sai chiều dòng tiền."
+        },
+        {
+          "id": "d3-doc-7",
+          "voucherNo": "GBN-12/12-02",
+          "date": "12/12/2026",
+          "title": "Giấy báo Nợ ngân hàng (kèm UNC-12/12-02)",
+          "issuer": "Ngân hàng TMCP Ngoại thương – Chi nhánh An Giang",
+          "receiver": "Công ty TNHH Minh Phát (TK: 0151000889922)",
+          "description": "Trích tài khoản chuyển tiền thanh toán một phần công nợ cho Công ty TNHH Nội thất Thành Đạt.",
+          "amount": 50000000,
+          "amountInWords": "Năm mươi triệu đồng chẵn",
+          "signatures": [
+            "Chủ tài khoản: Võ Hoàng Nam",
+            "Kế toán trưởng: Trần Thị Bích Ngọc",
+            "Xác thực điện tử Ngân hàng Vietcombank"
+          ],
+          "correctGroup": "Giấy báo Nợ ngân hàng",
+          "relatedTransactionOptions": [
+            "Chuyển khoản thanh toán một phần công nợ cho nhà cung cấp",
+            "Khách hàng chuyển khoản ứng trước tiền hàng",
+            "Chủ sở hữu góp vốn điều lệ qua ngân hàng"
+          ],
+          "correctRelatedTransaction": "Chuyển khoản thanh toán một phần công nợ cho nhà cung cấp",
+          "isCompleteAndValid": true,
+          "hint": "Đọc kỹ loại chứng từ ngân hàng (Giấy báo Nợ) và đối tượng thụ hưởng.",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Giấy báo Nợ ngân hàng, phản ánh thanh toán 50.000.000đ công nợ cho Công ty TNHH Nội thất Thành Đạt. Căn cứ: Phụ lục I, II Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì Giấy báo Nợ là tiền giảm, không phải tiền tăng."
+        },
+        {
+          "id": "d3-doc-8",
+          "voucherNo": "PT-12/12-01",
+          "date": "12/12/2026",
+          "title": "Phiếu thu tiền mặt",
+          "issuer": "Công ty TNHH Minh Phát",
+          "receiver": "Công ty CP Phú Thịnh – Người nộp: Đỗ Minh Khoa",
+          "description": "Thu tiền mặt Công ty CP Phú Thịnh thanh toán một phần công nợ mua hàng kỳ trước.",
+          "amount": 10000000,
+          "amountInWords": "Mười triệu đồng chẵn",
+          "signatures": [
+            "Người lập phiếu: Phạm Thu Hà",
+            "Kế toán trưởng: Trần Thị Bích Ngọc",
+            "Thủ quỹ: Đặng Thị Mai",
+            "Người nộp tiền: Đỗ Minh Khoa"
+          ],
+          "correctGroup": "Phiếu thu",
+          "relatedTransactionOptions": [
+            "Chi tiền mặt thanh toán cước vận chuyển",
+            "Thu nợ khách hàng bằng tiền mặt nhập quỹ",
+            "Bán hàng hóa ghi nhận doanh thu mới"
+          ],
+          "correctRelatedTransaction": "Thu nợ khách hàng bằng tiền mặt nhập quỹ",
+          "isCompleteAndValid": true,
+          "hint": "Phiếu thu có đủ 4 chữ ký và nội dung là thu hồi nợ cũ.",
+          "explanation": "Chứng từ hợp lệ thuộc nhóm Phiếu thu, đủ 4 chữ ký bắt buộc, phản ánh nghiệp vụ thu nợ khách hàng bằng tiền mặt (không ghi thêm doanh thu). Căn cứ: Điều 16, Điều 19 Luật Kế toán 88/2015/QH13 và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai vì đây là thu tiền mặt từ công nợ cũ."
+        }
+      ],
+      "stage2Cases": [
+        {
+          "id": "d3-s2-1",
+          "voucherNo": "PC-12/12-02",
+          "voucherType": "Phiếu chi tiền mặt",
+          "date": "15/12/2026",
+          "partnerName": "Cửa hàng Vật tư Minh Đức",
+          "partnerTaxCode": "0317112233",
+          "description": "Chi tiền mặt mua vật liệu đóng gói phục vụ kho hàng ngày 12/12/2026.",
+          "amountNumber": 3500000,
+          "amountText": "Ba triệu năm trăm nghìn đồng chẵn",
+          "preparedBy": "Phạm Thu Hà (Đã ký)",
+          "chiefAccountantSign": "…………",
+          "directorSign": "Võ Hoàng Nam (Đã ký)",
+          "isValid": false,
+          "errorTypeOptions": [
+            "Chứng từ hoàn toàn hợp lệ",
+            "Ghi sai ngày lập chứng từ (ngày tương lai 15/12/2026) và thiếu chữ ký Kế toán trưởng",
+            "Vi phạm ngưỡng thanh toán không dùng tiền mặt từ 5 triệu đồng",
+            "Sai lệch số tiền bằng số và bằng chữ"
+          ],
+          "correctErrorType": "Ghi sai ngày lập chứng từ (ngày tương lai 15/12/2026) và thiếu chữ ký Kế toán trưởng",
+          "actionOptions": [
+            "Không chi tiền và không ghi sổ; lập lại phiếu chi đúng ngày 12/12/2026 và trình đủ chữ ký Kế toán trưởng",
+            "Dùng bút sửa ngày 15 thành ngày 12 rồi chi tiền ngay",
+            "Vẫn ghi sổ trước rồi đợi đến ngày 15/12/2026 mới trình ký"
+          ],
+          "correctAction": "Không chi tiền và không ghi sổ; lập lại phiếu chi đúng ngày 12/12/2026 và trình đủ chữ ký Kế toán trưởng",
+          "hint": "Đối chiếu ngày lập phiếu chi với ngày làm việc hiện tại (12/12/2026) và kiểm tra đủ chữ ký duyệt chi.",
+          "explanation": "Phiếu chi KHÔNG hợp lệ do ghi sai ngày lập (15/12/2026 trong khi nghiệp vụ phát sinh 12/12/2026) và thiếu chữ ký Kế toán trưởng; phải lập lại phiếu chi mới đúng ngày và đủ chữ ký. Căn cứ: Điều 16 và Điều 19 Luật Kế toán 88/2015/QH13 (chứng từ phải lập đúng thời điểm phát sinh, cấm tẩy xóa, chứng từ chi tiền phải có chữ ký KTT và người duyệt chi). Hai phương án kia vi phạm Luật Kế toán."
+        },
+        {
+          "id": "d3-s2-2",
+          "voucherNo": "HĐ-0009101 & HĐ-0009102",
+          "voucherType": "Hóa đơn GTGT đầu vào (chia nhỏ trong cùng ngày)",
+          "date": "12/12/2026",
+          "partnerName": "Công ty CP Văn phòng phẩm Sao Mai",
+          "partnerTaxCode": "0312987654",
+          "description": "Cùng ngày 12/12/2026, nhân viên mua hàng tách làm 2 hóa đơn của cùng nhà cung cấp Sao Mai: HĐ-0009101 trị giá 3.240.000đ và HĐ-0009102 trị giá 2.700.000đ (tổng 5.940.000đ đã gồm GTGT 8%), đề nghị chi thanh toán cả hai bằng tiền mặt.",
+          "amountNumber": 5940000,
+          "amountText": "Năm triệu chín trăm bốn mươi nghìn đồng chẵn",
+          "preparedBy": "Chữ ký số Công ty CP Văn phòng phẩm Sao Mai",
+          "chiefAccountantSign": "Chưa duyệt chi",
+          "directorSign": "Chưa duyệt chi",
+          "isValid": false,
+          "errorTypeOptions": [
+            "Chứng từ hợp lệ vì mỗi hóa đơn đều dưới 5 triệu đồng",
+            "Chia nhỏ hóa đơn trong cùng ngày của cùng một người bán có tổng từ 5 triệu đồng trở lên nhưng đề nghị trả tiền mặt",
+            "Sai thuế suất GTGT văn phòng phẩm",
+            "Thiếu mã số thuế người bán"
+          ],
+          "correctErrorType": "Chia nhỏ hóa đơn trong cùng ngày của cùng một người bán có tổng từ 5 triệu đồng trở lên nhưng đề nghị trả tiền mặt",
+          "actionOptions": [
+            "Duyệt chi tiền mặt bình thường vì từng hóa đơn nhỏ hơn 5 triệu đồng",
+            "Không duyệt chi tiền mặt; yêu cầu chuyển sang thanh toán chuyển khoản không dùng tiền mặt để đủ điều kiện khấu trừ GTGT và chi phí được trừ TNDN",
+            "Hủy toàn bộ hợp đồng mua văn phòng phẩm"
+          ],
+          "correctAction": "Không duyệt chi tiền mặt; yêu cầu chuyển sang thanh toán chuyển khoản không dùng tiền mặt để đủ điều kiện khấu trừ GTGT và chi phí được trừ TNDN",
+          "hint": "Cộng tổng giá trị các hóa đơn mua nhiều lần trong CÙNG MỘT NGÀY của CÙNG MỘT NGƯỜI BÁN và đối chiếu ngưỡng 5 triệu đồng.",
+          "explanation": "Không được duyệt chi tiền mặt vì mua nhiều lần trong cùng một ngày của cùng một nhà cung cấp có tổng thanh toán 5.940.000đ (≥ 5.000.000đ) vẫn bắt buộc phải có chứng từ thanh toán không dùng tiền mặt. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP (khấu trừ GTGT) và Điều 9 Nghị định 320/2025/NĐ-CP, Thông tư 20/2026/TT-BTC (chi phí được trừ TNDN). Phương án duyệt chi tiền mặt sai vì sẽ bị loại cả khấu trừ GTGT lẫn chi phí TNDN."
+        },
+        {
+          "id": "d3-s2-3",
+          "voucherNo": "HĐ-0005190",
+          "voucherType": "Hóa đơn GTGT dịch vụ vận chuyển (đầu vào)",
+          "date": "12/12/2026",
+          "partnerName": "Công ty TNHH Vận tải Miền Tây",
+          "partnerTaxCode": "1602114455",
+          "description": "Cước vận chuyển lô 20 ghế giám đốc về kho. Giá chưa thuế: 2.000.000đ; Thuế suất GTGT: 8%; Tiền thuế GTGT: 160.000đ; Tổng thanh toán: 2.160.000đ (thanh toán tiền mặt theo PC-12/12-01). MST người mua: 0315482910.",
+          "amountNumber": 2160000,
+          "amountText": "Hai triệu một trăm sáu mươi nghìn đồng chẵn",
+          "preparedBy": "Chữ ký số Công ty TNHH Vận tải Miền Tây",
+          "chiefAccountantSign": "Trần Thị Bích Ngọc (Đã ký)",
+          "directorSign": "Võ Hoàng Nam (Đã ký)",
+          "isValid": true,
+          "errorTypeOptions": [
+            "Không được khấu trừ GTGT vì thanh toán bằng tiền mặt",
+            "Sai thuế suất vì dịch vụ vận tải phải chịu 10%",
+            "Chứng từ hoàn toàn hợp lệ, đủ điều kiện ghi sổ giá gốc hàng hóa và khấu trừ thuế GTGT đầu vào 8%",
+            "Thiếu chữ ký người mua trên hóa đơn điện tử"
+          ],
+          "correctErrorType": "Chứng từ hoàn toàn hợp lệ, đủ điều kiện ghi sổ giá gốc hàng hóa và khấu trừ thuế GTGT đầu vào 8%",
+          "actionOptions": [
+            "Từ chối khấu trừ 160.000đ thuế GTGT đầu vào",
+            "Phê duyệt hợp lệ, hạch toán 2.000.000đ vào giá gốc hàng hóa (TK 156) và 160.000đ vào TK 1331",
+            "Hạch toán toàn bộ 2.160.000đ vào chi phí quản lý doanh nghiệp (TK 642)"
+          ],
+          "correctAction": "Phê duyệt hợp lệ, hạch toán 2.000.000đ vào giá gốc hàng hóa (TK 156) và 160.000đ vào TK 1331",
+          "hint": "Kiểm tra tổng thanh toán so với ngưỡng 5 triệu đồng và bản chất chi phí vận chuyển hàng mua về kho.",
+          "explanation": "Hóa đơn HỢP LỆ vì tổng thanh toán 2.160.000đ dưới ngưỡng 5 triệu đồng nên trả tiền mặt vẫn đủ điều kiện khấu trừ GTGT 8% và phần chưa thuế 2.000.000đ cộng vào giá gốc hàng hóa nhập kho (TK 156). Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP, Nghị định 174/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Hai phương án khác sai về ngưỡng tiền mặt và tài khoản ghi nhận."
+        }
+      ],
+      "stage3Transactions": [
+        {
+          "id": "d3-tx-1",
+          "voucherNo": "HĐ-0002310",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Mua 20 ghế giám đốc nhập kho chưa thanh toán (giá chưa thuế)",
+          "description": "Ghi nhận giá trị hàng hóa chưa thuế GTGT theo hóa đơn HĐ-0002310 và PNK-12/12-01 mua 20 ghế giám đốc nhập kho chưa thanh toán cho Công ty TNHH Nội thất Thành Đạt. Giá chưa thuế: 40.000.000đ; thuế GTGT 8% (3.200.000đ, tách ở nghiệp vụ sau); tổng thanh toán: 43.200.000đ.",
+          "amount": 40000000,
+          "amountChoices": [
+            43200000,
+            40000000,
+            3200000
+          ],
+          "correctDebit": "156",
+          "correctCredit": "331",
+          "difficulty": "basic",
+          "hint": "Doanh nghiệp nộp thuế GTGT theo phương pháp khấu trừ ghi nhận hàng hóa nhập kho theo giá chưa thuế.",
+          "explanation": "Nợ TK 156 / Có TK 331: 40.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 156 – Hàng hóa; TK 331 – Phải trả cho người bán). Phương án 43.200.000đ sai vì gộp thuế GTGT được khấu trừ; 3.200.000đ là phần thuế GTGT."
+        },
+        {
+          "id": "d3-tx-2",
+          "voucherNo": "HĐ-0002310",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Thuế GTGT đầu vào 8% của lô 20 ghế giám đốc nhập kho",
+          "description": "Ghi nhận phần thuế GTGT đầu vào 8% theo hóa đơn HĐ-0002310 mua 20 ghế giám đốc chưa thanh toán (hợp đồng trả chậm chuyển khoản 20 ngày). Giá chưa thuế trên hóa đơn là 40.000.000đ, tổng thanh toán 43.200.000đ.",
+          "amount": 3200000,
+          "amountChoices": [
+            4000000,
+            43200000,
+            3200000
+          ],
+          "correctDebit": "1331",
+          "correctCredit": "331",
+          "difficulty": "basic",
+          "hint": "Tính 8% trên giá chưa thuế 40.000.000đ và ghi vào TK 1331.",
+          "explanation": "Nợ TK 1331 / Có TK 331: 3.200.000đ (40.000.000 × 8%). Căn cứ: Nghị định 174/2025/NĐ-CP, Nghị định 181/2025/NĐ-CP, Nghị định 144/2026/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 4.000.000đ tính nhầm thuế suất 10%; 43.200.000đ là tổng thanh toán."
+        },
+        {
+          "id": "d3-tx-3",
+          "voucherNo": "HĐ-0005190",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Vận tải Miền Tây",
+          "title": "Chi phí vận chuyển hàng mua về kho trả tiền mặt (giá chưa thuế)",
+          "description": "Ghi nhận cước vận chuyển lô 20 ghế giám đốc về kho theo HĐ-0005190 (đã trả tiền mặt theo PC-12/12-01). Giá chưa thuế: 2.000.000đ; thuế GTGT 8% (160.000đ, tách ở nghiệp vụ sau); tổng thanh toán: 2.160.000đ.",
+          "amount": 2000000,
+          "amountChoices": [
+            2000000,
+            2160000,
+            160000
+          ],
+          "correctDebit": "156",
+          "correctCredit": "111",
+          "difficulty": "advanced",
+          "hint": "Chi phí vận chuyển hàng mua về nhập kho được tính vào giá gốc hàng hóa (TK 156), không ghi vào chi phí bán hàng.",
+          "explanation": "Nợ TK 156 / Có TK 111: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (chi phí thu mua, vận chuyển hàng hóa về kho tính vào giá gốc TK 156). Phương án 2.160.000đ sai vì gộp thuế GTGT đầu vào đủ điều kiện khấu trừ; 160.000đ là tiền thuế."
+        },
+        {
+          "id": "d3-tx-4",
+          "voucherNo": "HĐ-0005190",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Vận tải Miền Tây",
+          "title": "Thuế GTGT đầu vào 8% cước vận chuyển hàng mua trả tiền mặt",
+          "description": "Ghi nhận thuế GTGT đầu vào 8% theo hóa đơn HĐ-0005190 cước vận chuyển lô 20 ghế giám đốc về kho đã thanh toán tiền mặt (giá chưa thuế 2.000.000đ, tổng thanh toán 2.160.000đ < 5 triệu đồng).",
+          "amount": 160000,
+          "amountChoices": [
+            200000,
+            160000,
+            2160000
+          ],
+          "correctDebit": "1331",
+          "correctCredit": "111",
+          "difficulty": "basic",
+          "hint": "Hóa đơn dưới 5 triệu đồng trả tiền mặt vẫn được khấu trừ thuế GTGT đầu vào 8%.",
+          "explanation": "Nợ TK 1331 / Có TK 111: 160.000đ (2.000.000 × 8%). Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP (hóa đơn dưới 5 triệu đồng trả tiền mặt được khấu trừ GTGT), Nghị định 174/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 200.000đ tính nhầm thuế suất 10%."
+        },
+        {
+          "id": "d3-tx-5",
+          "voucherNo": "HĐ-0002315",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Chiết khấu thương mại được hưởng trên lô hàng đã nhập kho (giá chưa thuế)",
+          "description": "Ghi giảm giá trị hàng hóa tồn kho do hưởng chiết khấu thương mại 5% trên lô 20 ghế giám đốc (hàng vẫn còn trong kho) theo hóa đơn điều chỉnh HĐ-0002315, trừ trực tiếp vào công nợ phải trả Công ty TNHH Nội thất Thành Đạt. Giảm giá chưa thuế: 2.000.000đ; giảm thuế GTGT 8%: 160.000đ; tổng giảm công nợ: 2.160.000đ.",
+          "amount": 2000000,
+          "amountChoices": [
+            2160000,
+            160000,
+            2000000
+          ],
+          "correctDebit": "331",
+          "correctCredit": "156",
+          "difficulty": "advanced",
+          "hint": "Chiết khấu thương mại hàng mua còn tồn kho làm giảm nợ phải trả người bán (Nợ 331) và giảm giá gốc hàng hóa (Có 156).",
+          "explanation": "Nợ TK 331 / Có TK 156: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (chiết khấu thương mại mua hàng tương ứng hàng còn tồn kho ghi giảm trị giá hàng tồn kho TK 156 và giảm công nợ TK 331). Không ghi vào TK 515 vì đây là chiết khấu thương mại, không phải chiết khấu thanh toán."
+        },
+        {
+          "id": "d3-tx-6",
+          "voucherNo": "HĐ-0002315",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Điều chỉnh giảm thuế GTGT đầu vào 8% do hưởng chiết khấu thương mại",
+          "description": "Ghi giảm phần thuế GTGT đầu vào 8% tương ứng khoản chiết khấu thương mại 2.000.000đ (chưa thuế) theo hóa đơn điều chỉnh HĐ-0002315, trừ vào công nợ phải trả Công ty TNHH Nội thất Thành Đạt (tổng giảm công nợ 2.160.000đ).",
+          "amount": 160000,
+          "amountChoices": [
+            160000,
+            200000,
+            2000000
+          ],
+          "correctDebit": "331",
+          "correctCredit": "1331",
+          "difficulty": "advanced",
+          "hint": "Khi được giảm giá hàng mua, phần thuế GTGT đầu vào tương ứng cũng phải ghi giảm (Có TK 1331).",
+          "explanation": "Nợ TK 331 / Có TK 1331: 160.000đ (2.000.000 × 8%). Căn cứ: Nghị định 70/2025/NĐ-CP, Thông tư 32/2025/TT-BTC và Phụ lục II Thông tư 99/2025/TT-BTC (điều chỉnh giảm thuế GTGT đầu vào được khấu trừ ghi Có TK 1331). Phương án 200.000đ tính nhầm thuế suất 10%."
+        },
+        {
+          "id": "d3-tx-7",
+          "voucherNo": "GBN-12/12-01",
+          "date": "12/12/2026",
+          "partner": "Công ty CP Văn phòng phẩm Sao Mai",
+          "title": "Chuyển khoản thanh toán dứt điểm công nợ cho người bán Sao Mai",
+          "description": "Chuyển khoản từ tài khoản tiền gửi không kỳ hạn số tiền 15.000.000đ thanh toán dứt điểm công nợ cũ cho Công ty CP Văn phòng phẩm Sao Mai theo Giấy báo Nợ GBN-12/12-01.",
+          "amount": 15000000,
+          "amountChoices": [
+            50000000,
+            15000000,
+            20000000
+          ],
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "difficulty": "basic",
+          "hint": "Thanh toán nợ người bán làm giảm TK 331 (ghi Nợ) và giảm TK 112 (ghi Có).",
+          "explanation": "Nợ TK 331 / Có TK 112: 15.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 331 – Phải trả cho người bán; TK 112 – Tiền gửi không kỳ hạn). Hai số tiền còn lại không khớp chứng từ GBN-12/12-01."
+        },
+        {
+          "id": "d3-tx-8",
+          "voucherNo": "GBN-12/12-02",
+          "date": "12/12/2026",
+          "partner": "Công ty TNHH Nội thất Thành Đạt",
+          "title": "Chuyển khoản thanh toán một phần công nợ cho người bán Thành Đạt",
+          "description": "Chuyển khoản từ tài khoản tiền gửi không kỳ hạn số tiền 50.000.000đ thanh toán một phần công nợ cho Công ty TNHH Nội thất Thành Đạt theo Giấy báo Nợ GBN-12/12-02.",
+          "amount": 50000000,
+          "amountChoices": [
+            43200000,
+            82000000,
+            50000000
+          ],
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "difficulty": "basic",
+          "hint": "Ghi giảm nợ phải trả người bán và giảm tiền gửi không kỳ hạn đúng số tiền trên Giấy báo Nợ.",
+          "explanation": "Nợ TK 331 / Có TK 112: 50.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC. Số 82.000.000đ là dư nợ đầu ngày của Thành Đạt, 43.200.000đ là hóa đơn mua mới; số thực chi theo GBN-12/12-02 là 50.000.000đ."
+        },
+        {
+          "id": "d3-tx-9",
+          "voucherNo": "PT-12/12-01",
+          "date": "12/12/2026",
+          "partner": "Công ty CP Phú Thịnh",
+          "title": "Thu nợ khách hàng bằng tiền mặt nhập quỹ",
+          "description": "Thu tiền mặt số tiền 10.000.000đ do khách hàng Công ty CP Phú Thịnh thanh toán một phần công nợ mua hàng kỳ trước theo Phiếu thu PT-12/12-01.",
+          "amount": 10000000,
+          "amountChoices": [
+            10000000,
+            15000000,
+            45900000
+          ],
+          "correctDebit": "111",
+          "correctCredit": "131",
+          "difficulty": "basic",
+          "hint": "Thu hồi công nợ cũ bằng tiền mặt làm tăng TK 111 và giảm TK 131, không ghi doanh thu.",
+          "explanation": "Nợ TK 111 / Có TK 131: 10.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (TK 111 – Tiền mặt; TK 131 – Phải thu của khách hàng). Không hạch toán Có TK 511 vì đây là thu hồi nợ kỳ trước."
+        }
+      ],
+      "stage4Tasks": [
+        {
+          "id": "d3-s4-1",
+          "voucherNo": "HĐ-0002310",
+          "date": "12/12/2026",
+          "summary": "Mua 20 ghế giám đốc nhập kho chưa thanh toán — giá chưa thuế 40.000.000đ",
+          "hintText": "Ghi sổ Nợ TK 156 / Có TK 331 – 40.000.000đ.",
+          "correctDebit": "156",
+          "correctCredit": "331",
+          "correctAmount": 40000000,
+          "explanation": "Ghi sổ Nợ TK 156 / Có TK 331: 40.000.000đ. Căn cứ: Điều 13 và Phụ lục II, III Thông tư 99/2025/TT-BTC (khớp nghiệp vụ d3-tx-1)."
+        },
+        {
+          "id": "d3-s4-2",
+          "voucherNo": "HĐ-0002310",
+          "date": "12/12/2026",
+          "summary": "Thuế GTGT đầu vào 8% lô 20 ghế giám đốc — 3.200.000đ",
+          "hintText": "Ghi sổ Nợ TK 1331 / Có TK 331 – 3.200.000đ.",
+          "correctDebit": "1331",
+          "correctCredit": "331",
+          "correctAmount": 3200000,
+          "explanation": "Ghi sổ Nợ TK 1331 / Có TK 331: 3.200.000đ. Căn cứ: Nghị định 174/2025/NĐ-CP và Phụ lục II, III Thông tư 99/2025/TT-BTC (khớp nghiệp vụ d3-tx-2)."
+        },
+        {
+          "id": "d3-s4-3",
+          "voucherNo": "HĐ-0005190",
+          "date": "12/12/2026",
+          "summary": "Chi phí vận chuyển hàng mua về kho trả tiền mặt (giá chưa thuế) — 2.000.000đ",
+          "hintText": "Ghi sổ Nợ TK 156 / Có TK 111 – 2.000.000đ.",
+          "correctDebit": "156",
+          "correctCredit": "111",
+          "correctAmount": 2000000,
+          "explanation": "Ghi sổ Nợ TK 156 / Có TK 111: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (chi phí vận chuyển hàng mua tính vào giá gốc TK 156, khớp d3-tx-3)."
+        },
+        {
+          "id": "d3-s4-4",
+          "voucherNo": "HĐ-0005190",
+          "date": "12/12/2026",
+          "summary": "Thuế GTGT đầu vào 8% cước vận chuyển hàng mua (trả tiền mặt < 5tr) — 160.000đ",
+          "hintText": "Ghi sổ Nợ TK 1331 / Có TK 111 – 160.000đ.",
+          "correctDebit": "1331",
+          "correctCredit": "111",
+          "correctAmount": 160000,
+          "explanation": "Ghi sổ Nợ TK 1331 / Có TK 111: 160.000đ. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-4)."
+        },
+        {
+          "id": "d3-s4-5",
+          "voucherNo": "HĐ-0002315",
+          "date": "12/12/2026",
+          "summary": "Chiết khấu thương mại 5% giảm giá gốc hàng tồn kho (giá chưa thuế) — 2.000.000đ",
+          "hintText": "Ghi sổ Nợ TK 331 / Có TK 156 – 2.000.000đ.",
+          "correctDebit": "331",
+          "correctCredit": "156",
+          "correctAmount": 2000000,
+          "explanation": "Ghi sổ Nợ TK 331 / Có TK 156: 2.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (giảm giá gốc hàng mua tồn kho, khớp d3-tx-5)."
+        },
+        {
+          "id": "d3-s4-6",
+          "voucherNo": "HĐ-0002315",
+          "date": "12/12/2026",
+          "summary": "Giảm thuế GTGT đầu vào 8% do chiết khấu thương mại — 160.000đ",
+          "hintText": "Ghi sổ Nợ TK 331 / Có TK 1331 – 160.000đ.",
+          "correctDebit": "331",
+          "correctCredit": "1331",
+          "correctAmount": 160000,
+          "explanation": "Ghi sổ Nợ TK 331 / Có TK 1331: 160.000đ. Căn cứ: Nghị định 70/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-6)."
+        },
+        {
+          "id": "d3-s4-7",
+          "voucherNo": "GBN-12/12-01",
+          "date": "12/12/2026",
+          "summary": "Chuyển khoản trả dứt điểm công nợ Công ty CP Văn phòng phẩm Sao Mai — 15.000.000đ",
+          "hintText": "Ghi sổ Nợ TK 331 / Có TK 112 – 15.000.000đ.",
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "correctAmount": 15000000,
+          "explanation": "Ghi sổ Nợ TK 331 / Có TK 112: 15.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-7)."
+        },
+        {
+          "id": "d3-s4-8",
+          "voucherNo": "GBN-12/12-02",
+          "date": "12/12/2026",
+          "summary": "Chuyển khoản trả một phần công nợ Công ty TNHH Nội thất Thành Đạt — 50.000.000đ",
+          "hintText": "Ghi sổ Nợ TK 331 / Có TK 112 – 50.000.000đ.",
+          "correctDebit": "331",
+          "correctCredit": "112",
+          "correctAmount": 50000000,
+          "explanation": "Ghi sổ Nợ TK 331 / Có TK 112: 50.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-8)."
+        },
+        {
+          "id": "d3-s4-9",
+          "voucherNo": "PT-12/12-01",
+          "date": "12/12/2026",
+          "summary": "Thu tiền mặt công nợ Công ty CP Phú Thịnh — 10.000.000đ",
+          "hintText": "Ghi sổ Nợ TK 111 / Có TK 131 – 10.000.000đ.",
+          "correctDebit": "111",
+          "correctCredit": "131",
+          "correctAmount": 10000000,
+          "explanation": "Ghi sổ Nợ TK 111 / Có TK 131: 10.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (khớp d3-tx-9)."
+        }
+      ],
+      "stage5Cases": [
+        {
+          "id": "d3-s5-1",
+          "title": "Đối chiếu quỹ tiền mặt cuối ngày 12/12/2026",
+          "context": "Cuối ngày 12/12/2026, kiểm kê thực tế két sắt quỹ tiền mặt đối chiếu với sổ kế toán TK 111 (đầu ngày 79.400.000đ; thu trong ngày 10.000.000đ; chi cước vận chuyển 2.160.000đ).",
+          "accountLabel": "TK 111 – Tiền mặt",
+          "ledgerBalance": 87240000,
+          "voucherTotal": 87540000,
+          "externalBalance": 87540000,
+          "externalSourceLabel": "Biên bản kiểm kê quỹ tiền mặt thực tế",
+          "comparisonRows": [
+            {
+              "label": "Số dư đầu ngày 12/12/2026 (nối từ cuối ngày 09/12)",
+              "ledgerValue": "79.400.000đ",
+              "externalValue": "79.400.000đ",
+              "note": "Khớp biên bản bàn giao"
+            },
+            {
+              "label": "Thu nợ khách hàng (PT-12/12-01)",
+              "ledgerValue": "+10.000.000đ",
+              "externalValue": "+10.000.000đ",
+              "note": "Khớp"
+            },
+            {
+              "label": "Chi cước vận chuyển (PC-12/12-01)",
+              "ledgerValue": "-2.160.000đ",
+              "externalValue": "-2.160.000đ",
+              "note": "Khớp"
+            },
+            {
+              "label": "Số dư cuối ngày 12/12/2026",
+              "ledgerValue": "87.240.000đ",
+              "externalValue": "87.540.000đ",
+              "note": "Thực tế thừa 300.000đ chưa rõ nguyên nhân"
+            }
+          ],
+          "correctDifference": 300000,
+          "causeOptions": [
+            "Thiếu quỹ tiền mặt 300.000đ do chi nhầm",
+            "Thừa quỹ tiền mặt 300.000đ chưa rõ nguyên nhân",
+            "Quên ghi sổ Phiếu chi PC-12/12-02 trị giá 3.500.000đ"
+          ],
+          "correctCause": "Thừa quỹ tiền mặt 300.000đ chưa rõ nguyên nhân",
+          "resolutionOptions": [
+            "Thủ quỹ giữ riêng 300.000đ ngoài sổ để dự phòng khi thiếu quỹ",
+            "Ghi nhận ngay vào doanh thu bán hàng Nợ TK 111 / Có TK 511: 300.000đ",
+            "Lập biên bản kiểm kê, ghi Nợ TK 111 / Có TK 3381: 300.000đ chờ xử lý và báo Kế toán trưởng"
+          ],
+          "correctResolution": "Lập biên bản kiểm kê, ghi Nợ TK 111 / Có TK 3381: 300.000đ chờ xử lý và báo Kế toán trưởng",
+          "hint": "Nhập trị tuyệt đối dương (87.540.000 − 87.240.000 = 300.000đ). Kiểm kê thừa quỹ chưa rõ nguyên nhân treo vào TK nào theo Thông tư 99?",
+          "explanation": "Chênh lệch thừa quỹ 300.000đ (87.540.000 − 87.240.000); lập biên bản kiểm kê và ghi Nợ TK 111 / Có TK 3381: 300.000đ chờ giải quyết. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (hướng dẫn TK 111 khi kiểm kê thừa chưa rõ nguyên nhân ghi Nợ TK 111 / Có TK 3381 – Tài sản thừa chờ giải quyết). Hai phương án còn lại sai nguyên tắc kiểm soát quỹ và doanh thu."
+        },
+        {
+          "id": "d3-s5-2",
+          "title": "Đối chiếu sổ phụ ngân hàng cuối ngày 12/12/2026",
+          "context": "Cuối ngày 12/12/2026, tải sổ phụ Ngân hàng Vietcombank đối chiếu với TK 112 (đầu ngày 326.590.000đ; chi chuyển khoản trong ngày 65.000.000đ).",
+          "accountLabel": "TK 112 – Tiền gửi không kỳ hạn",
+          "ledgerBalance": 261590000,
+          "voucherTotal": 261710000,
+          "externalBalance": 261710000,
+          "externalSourceLabel": "Sổ phụ Ngân hàng Vietcombank cuối ngày 12/12/2026",
+          "comparisonRows": [
+            {
+              "label": "Số dư đầu ngày 12/12/2026 (nối từ cuối ngày 09/12)",
+              "ledgerValue": "326.590.000đ",
+              "externalValue": "326.590.000đ",
+              "note": "Khớp sổ phụ"
+            },
+            {
+              "label": "Chi trả nợ Sao Mai (GBN-12/12-01) & Thành Đạt (GBN-12/12-02)",
+              "ledgerValue": "-65.000.000đ",
+              "externalValue": "-65.000.000đ",
+              "note": "Khớp"
+            },
+            {
+              "label": "Lãi tiền gửi không kỳ hạn ngân hàng tự động ghi Có",
+              "ledgerValue": "Chưa ghi sổ (0đ)",
+              "externalValue": "+120.000đ",
+              "note": "Ngân hàng đã cộng lãi cuối ngày"
+            },
+            {
+              "label": "Số dư cuối ngày 12/12/2026",
+              "ledgerValue": "261.590.000đ",
+              "externalValue": "261.710.000đ",
+              "note": "Chênh lệch 120.000đ lãi tiền gửi chưa ghi sổ"
+            }
+          ],
+          "correctDifference": 120000,
+          "causeOptions": [
+            "Lãi tiền gửi không kỳ hạn 120.000đ ngân hàng đã ghi Có nhưng kế toán chưa ghi sổ",
+            "Ngân hàng trừ nhầm phí chuyển khoản 120.000đ",
+            "Công ty CP Văn phòng phẩm Sao Mai hoàn trả 120.000đ"
+          ],
+          "correctCause": "Lãi tiền gửi không kỳ hạn 120.000đ ngân hàng đã ghi Có nhưng kế toán chưa ghi sổ",
+          "resolutionOptions": [
+            "Căn cứ sổ phụ ngân hàng ghi bổ sung Nợ TK 112 / Có TK 515: 120.000đ",
+            "Ghi tăng doanh thu bán hàng Nợ TK 112 / Có TK 511: 120.000đ",
+            "Bỏ qua không ghi sổ vì số tiền nhỏ"
+          ],
+          "correctResolution": "Căn cứ sổ phụ ngân hàng ghi bổ sung Nợ TK 112 / Có TK 515: 120.000đ",
+          "hint": "Nhập trị tuyệt đối dương (261.710.000 − 261.590.000 = 120.000đ). Lãi tiền gửi không kỳ hạn hạch toán vào doanh thu nào?",
+          "explanation": "Chênh lệch 120.000đ do lãi tiền gửi không kỳ hạn chưa ghi sổ; ghi bổ sung Nợ TK 112 / Có TK 515: 120.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 (ghi bổ sung khi bỏ sót) và Phụ lục II Thông tư 99/2025/TT-BTC (TK 515 – Doanh thu hoạt động tài chính). Ghi vào TK 511 sai vì đây không phải doanh thu bán hàng; bỏ qua làm lệch số dư tiền."
+        },
+        {
+          "id": "d3-s5-3",
+          "title": "Đối chiếu công nợ phải trả người bán (TK 331) – Lỗi ghi trùng",
+          "context": "Đối chiếu biên bản xác nhận công nợ cuối ngày 12/12/2026 với các nhà cung cấp trên TK 331 (đầu ngày 97.000.000đ; tăng nợ mua hàng 43.200.000đ; giảm nợ chiết khấu & thanh toán 67.160.000đ).",
+          "accountLabel": "TK 331 – Phải trả cho người bán",
+          "ledgerBalance": 73040000,
+          "voucherTotal": 71040000,
+          "externalBalance": 71040000,
+          "externalSourceLabel": "Biên bản đối chiếu công nợ Công ty TNHH Nội thất Thành Đạt",
+          "comparisonRows": [
+            {
+              "label": "Công ty CP Văn phòng phẩm Sao Mai (15.000.000 − 15.000.000)",
+              "ledgerValue": "0đ",
+              "externalValue": "0đ",
+              "note": "Đã tất toán khớp"
+            },
+            {
+              "label": "Công ty TNHH Nội thất Thành Đạt (82tr + 43,2tr − 2,16tr − 50tr)",
+              "ledgerValue": "73.040.000đ",
+              "externalValue": "71.040.000đ",
+              "note": "Kiểm tra sổ phát hiện ghi trùng 1 phiếu mua phụ kiện 2.000.000đ ngày 10/12/2026"
+            },
+            {
+              "label": "Tổng công nợ phải trả cuối ngày 12/12/2026",
+              "ledgerValue": "73.040.000đ",
+              "externalValue": "71.040.000đ",
+              "note": "Sổ kế toán đang ghi thừa 2.000.000đ"
+            }
+          ],
+          "correctDifference": 2000000,
+          "causeOptions": [
+            "Chưa trừ khoản chiết khấu thương mại 2.160.000đ",
+            "Lỗi ghi trùng một bút toán mua phụ kiện 2.000.000đ ngày 10/12/2026 làm sổ TK 331 cao hơn thực tế",
+            "Ngân hàng chưa chuyển 50.000.000đ cho Thành Đạt"
+          ],
+          "correctCause": "Lỗi ghi trùng một bút toán mua phụ kiện 2.000.000đ ngày 10/12/2026 làm sổ TK 331 cao hơn thực tế",
+          "resolutionOptions": [
+            "Dùng bút xóa gạch bỏ dòng ghi trùng ngày 10/12/2026",
+            "Lập chứng từ ghi số âm (ghi đỏ) để điều chỉnh giảm đúng phần ghi trùng 2.000.000đ",
+            "Chuyển thêm 2.000.000đ cho Thành Đạt để khớp sổ kế toán"
+          ],
+          "correctResolution": "Lập chứng từ ghi số âm (ghi đỏ) để điều chỉnh giảm đúng phần ghi trùng 2.000.000đ",
+          "hint": "Khi phát hiện ghi trùng bút toán trên sổ kế toán (số ghi sổ lớn hơn số đúng), Luật Kế toán quy định sửa sổ bằng phương pháp nào?",
+          "explanation": "Chênh lệch thừa 2.000.000đ (73.040.000 − 71.040.000) do ghi trùng bút toán ngày 10/12/2026; phải sửa bằng phương pháp ghi số âm để điều chỉnh giảm 2.000.000đ về đúng số dư 71.040.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 và Điều 28 khoản 1 điểm b Thông tư 99/2025/TT-BTC (cấm tẩy xóa; ghi trùng hoặc ghi thừa số tiền thì sửa bằng phương pháp ghi số âm và lưu dấu vết). Hai phương án kia sai nghiêm trọng."
+        }
+      ],
+      "stage6Metrics": [
+        {
+          "id": "d3-m-1",
+          "label": "Số dư cuối ngày TK 156 – Hàng hóa (sau chiết khấu thương mại)",
+          "formulaHint": "Dữ kiện: Tồn đầu ngày 180.000.000đ | Mua 20 ghế (chưa thuế) 40.000.000đ | Cước vận chuyển (chưa thuế) 2.000.000đ | Chiết khấu thương mại 2.000.000đ",
+          "options": [
+            222000000,
+            220000000,
+            218000000
+          ],
+          "correctValue": 220000000,
+          "explanation": "Số dư cuối ngày TK 156 = 180.000.000 + 40.000.000 + 2.000.000 − 2.000.000 = 220.000.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (cước vận chuyển cộng vào giá gốc TK 156; chiết khấu thương mại hàng còn tồn kho trừ vào giá gốc TK 156). Phương án 222.000.000đ quên trừ chiết khấu; 218.000.000đ quên cộng cước vận chuyển."
+        },
+        {
+          "id": "d3-m-2",
+          "label": "Số dư cuối ngày TK 331 – Phải trả cho người bán (sau đối chiếu & sửa lỗi ghi trùng)",
+          "formulaHint": "Dữ kiện: Dư đầu ngày 97.000.000đ | Tăng nợ HĐ-0002310: 43.200.000đ | Giảm do CKTM: 2.160.000đ | Trả nợ CK: 65.000.000đ | Sửa ghi trùng Chặng 5: 2.000.000đ",
+          "options": [
+            73040000,
+            71040000,
+            75040000
+          ],
+          "correctValue": 71040000,
+          "explanation": "Số dư cuối ngày TK 331 sau đối chiếu = 97.000.000 + 43.200.000 − 2.160.000 − 65.000.000 − 2.000.000 = 71.040.000đ. Căn cứ: Điều 27 Luật Kế toán 88/2015/QH13 và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 73.040.000đ chưa trừ lỗi ghi trùng 2.000.000đ."
+        },
+        {
+          "id": "d3-m-3",
+          "label": "Số dư cuối ngày TK 1331 – Thuế GTGT được khấu trừ của hàng hóa, dịch vụ",
+          "formulaHint": "Dữ kiện: Dư đầu ngày 14.300.000đ | Thuế 8% HĐ-0002310: 3.200.000đ | Thuế 8% cước vận chuyển: 160.000đ | Giảm thuế do CKTM: 160.000đ",
+          "options": [
+            17660000,
+            17340000,
+            17500000
+          ],
+          "correctValue": 17500000,
+          "explanation": "Số dư cuối ngày TK 1331 = 14.300.000 + 3.200.000 + 160.000 − 160.000 = 17.500.000đ. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP và Phụ lục II Thông tư 99/2025/TT-BTC. Phương án 17.660.000đ quên trừ 160.000đ giảm thuế do chiết khấu thương mại."
+        },
+        {
+          "id": "d3-m-4",
+          "label": "Số dư cuối ngày TK 111 – Tiền mặt (sau đối chiếu kiểm kê thừa quỹ)",
+          "formulaHint": "Dữ kiện: Dư đầu ngày 79.400.000đ | Thu nợ PT-12/12-01: 10.000.000đ | Chi cước vận chuyển: 2.160.000đ | Kiểm kê Chặng 5: thừa quỹ 300.000đ",
+          "options": [
+            87540000,
+            87240000,
+            86940000
+          ],
+          "correctValue": 87540000,
+          "explanation": "Số dư cuối ngày TK 111 sau đối chiếu = 79.400.000 + 10.000.000 − 2.160.000 + 300.000 = 87.540.000đ. Căn cứ: Phụ lục II Thông tư 99/2025/TT-BTC (điều chỉnh tăng TK 111 theo biên bản kiểm kê thừa quỹ Nợ 111 / Có 3381: 300.000đ). Phương án 87.240.000đ chưa cộng phần thừa quỹ; 86.940.000đ trừ nhầm ngược dấu."
+        }
+      ],
+      "stage6Questions": [
+        {
+          "id": "d3-q-1",
+          "question": "Kế toán trưởng hỏi về đề nghị tách mua văn phòng phẩm thành 2 hóa đơn cùng ngày 12/12/2026 (3.240.000đ và 2.700.000đ, tổng 5.940.000đ) của cùng nhà cung cấp Sao Mai rồi thanh toán tiền mặt. Giải trình nào đúng quy định hiện hành?",
+          "contextNote": "Tình huống phát sinh tại Chặng 2 (HĐ-0009101 & HĐ-0009102) tại Công ty TNHH Minh Phát.",
+          "options": [
+            "Được chi tiền mặt và được khấu trừ thuế bình thường vì từng hóa đơn riêng lẻ đều dưới 5 triệu đồng.",
+            "Không được chi tiền mặt nếu muốn khấu trừ GTGT và tính chi phí được trừ TNDN, vì mua nhiều lần trong cùng một ngày của cùng một người bán có tổng từ 5 triệu đồng trở lên vẫn bắt buộc thanh toán không dùng tiền mặt.",
+            "Chỉ bị loại khấu trừ thuế GTGT, còn chi phí TNDN vẫn được trừ toàn bộ 5.940.000đ."
+          ],
+          "correctIndex": 1,
+          "hint": "Xem quy định về mua nhiều lần trong cùng một ngày của cùng một người bán theo NĐ 181/2025 và NĐ 320/2025.",
+          "explanation": "Mua hàng hóa, dịch vụ nhiều lần trong cùng một ngày của cùng một người bán có tổng giá trị từ 5 triệu đồng trở lên (đã gồm GTGT) bắt buộc phải có chứng từ thanh toán không dùng tiền mặt mới được khấu trừ thuế GTGT và tính vào chi phí được trừ TNDN. Căn cứ: Điều 26 Nghị định 181/2025/NĐ-CP, Điều 9 Nghị định 320/2025/NĐ-CP và Thông tư 20/2026/TT-BTC. Hai phương án còn lại đều hiểu sai quy định cộng gộp trong ngày."
+        },
+        {
+          "id": "d3-q-2",
+          "question": "Trưởng phòng kinh doanh đề xuất giao cho thủ kho Trần Mai kiêm luôn nhiệm vụ mua hàng và ghi sổ kế toán chi tiết hàng tồn kho để 'rút ngắn quy trình nhập kho'. Bạn giải trình với Kế toán trưởng thế nào?",
+          "contextNote": "Công ty TNHH Minh Phát là doanh nghiệp TNHH hai thành viên trở lên.",
+          "options": [
+            "Đồng ý vì thủ kho nắm rõ số lượng hàng hóa nên ghi sổ sẽ nhanh hơn.",
+            "Đồng ý nhưng chỉ áp dụng cho mặt hàng văn phòng phẩm giá trị nhỏ.",
+            "Không đồng ý vì thủ kho và người mua tài sản không được kiêm làm kế toán trong cùng đơn vị; cần tách biệt để đảm bảo kiểm soát nội bộ."
+          ],
+          "correctIndex": 2,
+          "hint": "Xem quy định về những người không được làm kế toán tại Điều 52 Luật Kế toán 2015.",
+          "explanation": "Không được phép để thủ kho kiêm nhiệm mua hàng và làm kế toán kho vì vi phạm nguyên tắc bất kiêm nhiệm. Căn cứ: Khoản 4 Điều 52 Luật Kế toán 88/2015/QH13 (người đang là thủ kho, thủ quỹ, người mua, bán tài sản trong cùng một đơn vị kế toán không được làm kế toán, trừ DNTN, TNHH một thành viên do cá nhân làm chủ và DN siêu nhỏ không có vốn nhà nước). Hai phương án đồng ý đều trái quy định pháp luật."
+        }
+      ]
+    }
+  ],
+  "activeWorkDayId": "day-3"
+}

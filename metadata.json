@@ -1,0 +1,6 @@
+{
+  "name": "Kế Toán Viên Tập Sự – Virtual Accounting Office",
+  "description": "Trò chơi mô phỏng nghề nghiệp kế toán tương tác dành cho sinh viên Trung cấp và Cao đẳng ngành Kế toán: tiếp nhận chứng từ, kiểm tra, định khoản, ghi sổ, đối chiếu và lập báo cáo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
